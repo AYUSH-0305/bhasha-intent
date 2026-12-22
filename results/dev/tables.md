@@ -120,10 +120,10 @@ Threshold 0.76, chosen on English and Hindi dev for 95% accuracy.
 
 | Language | Zero-shot, all | Zero-shot, clean | In-language, all | In-language, clean |
 | --- | --- | --- | --- | --- |
-| English | 0.818 | 0.806 |
-| Hindi | 0.806 | 0.777 |
-| Tamil | 0.650 | 0.628 |
-| Telugu | 0.698 | 0.676 |
-| Bengali | 0.705 | 0.688 |
-| Kannada | 0.668 | 0.652 |
-| Malayalam | 0.638 | 0.602 |
+| English | 0.818 | 0.806 | not measured | not measured |
+| Hindi | 0.806 | 0.777 | not measured | not measured |
+| Tamil | 0.650 | 0.628 | not measured | not measured |
+| Telugu | 0.698 | 0.676 | not measured | not measured |
+| Bengali | 0.705 | 0.688 | not measured | not measured |
+| Kannada | 0.668 | 0.652 | not measured | not measured |
+| Malayalam | 0.638 | 0.602 | not measured | not measured |

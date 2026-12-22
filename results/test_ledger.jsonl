@@ -1,0 +1,6 @@
+{"time": "2026-12-22T21:05:46+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["e5-small"]}
+{"time": "2026-12-22T21:05:56+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["labse"]}
+{"time": "2026-12-22T21:05:39+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["majority"]}
+{"time": "2026-12-22T21:06:24+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["minilm"]}
+{"time": "2026-12-22T21:05:40+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["tfidf"]}
+{"time": "2026-12-22T21:05:38+00:00", "commit": "b4aa5d6", "config": "full", "config_digest": "cd33bc603538", "models": ["tfidf-folded"]}
