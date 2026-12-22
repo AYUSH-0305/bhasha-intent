@@ -31,17 +31,24 @@ jobs:
         with:
           version: 0.13.13
       - run: uv sync --locked --no-dev
-      - uses: actions/cache@v5
+      - id: vectors
+        uses: actions/cache/restore@v6
         with:
           path: data/cache/embeddings
           key: embeddings-${{ matrix.model }}-${{ hashFiles('src/bhasha/encode.py', 'src/bhasha/data.py') }}
       - run: lscpu | tee "results/cpu-${{ matrix.model }}.txt"
       - run: uv run --no-dev bhasha embed --model ${{ matrix.model }}
+      - if: steps.vectors.outputs.cache-hit != 'true' && hashFiles('data/cache/embeddings/**') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: data/cache/embeddings
+          key: ${{ steps.vectors.outputs.cache-primary-key }}
       - run: uv run --no-dev bhasha tune --model ${{ matrix.model }}
       - run: uv run --no-dev bhasha run --split ${{ inputs.stage }} --model ${{ matrix.model }}
       - uses: actions/upload-artifact@v7
         with:
           name: ${{ inputs.stage }}-${{ matrix.model }}
+          if-no-files-found: error
           path: |
             results/tuning/${{ matrix.model }}.json
             results/${{ inputs.stage }}/predictions
