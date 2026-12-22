@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src
+!artifacts
+!web
+!results/test/summary.json
+web/node_modules
+web/dist
+**/__pycache__

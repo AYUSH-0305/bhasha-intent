@@ -58,3 +58,35 @@ jobs:
           /tmp/notebook/bin/jupyter nbconvert --to notebook --execute --output-dir /tmp \
             notebooks/finetune_transformer.ipynb
           test -s notebooks/smoke_results/test/predictions/finetuned.npz
+
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t bhasha-intent .
+      - run: docker run -d --name api -p 8000:8000 bhasha-intent
+      - name: Ask the container a Tamil question and load the page
+        run: |
+          timeout 90 sh -c 'until curl -sf localhost:8000/api/health; do sleep 2; done'
+          curl -sf localhost:8000/ | grep -q 'id="root"'
+          curl -sf localhost:8000/api/predict -H 'Content-Type: application/json' \
+            -d '{"text": "நாளை மழை பெய்யுமா"}' | tee /dev/stderr | grep -q weather_query
+      - if: failure()
+        run: docker logs api
