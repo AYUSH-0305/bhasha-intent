@@ -11,10 +11,12 @@ from bhasha.config import ExperimentConfig, Tuning, choose_encoder, load_config
 from bhasha.data import SOURCES, load_corpus
 from bhasha.datareport import write_report
 from bhasha.encode import ENCODERS, cache_embeddings
+from bhasha.errors import write_errors
 from bhasha.experiment import Experiment, record_test_use
 from bhasha.latency import measure
 from bhasha.models import FittedEmbedding
 from bhasha.paths import ARTIFACTS, CONFIGS, ROOT
+from bhasha.predictions import Predictions
 from bhasha.report import Summary, choose_threshold, served_groups, summarise, write_summary
 
 
@@ -65,6 +67,10 @@ class Pipeline:
     def report(self, split: str) -> None:
         summary = summarise(self.experiment.corpus, self.config, self.encoder, split, self.results)
         print(f"wrote {write_summary(summary, self.results)}")
+
+    def errors(self) -> None:
+        predictions = Predictions.load(self.predictions("dev", self.encoder))
+        write_errors(self.experiment.corpus, predictions, self.results / "dev")
 
     def export(self) -> None:
         """Train and save the two heads that the API serves."""
@@ -117,6 +123,7 @@ class Pipeline:
             self.run(split, models)
             self.report(split)
         if self.config.encoders:
+            self.errors()
             self.export()
             self.examples()
         self.figures()
@@ -132,7 +139,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="bhasha", description=__doc__)
     parser.add_argument("--config", type=Path, default=CONFIGS / "full.yaml")
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("data-report", "export", "examples", "figures", "reproduce"):
+    for name in ("data-report", "errors", "export", "examples", "figures", "reproduce"):
         commands.add_parser(name)
     latency = commands.add_parser("latency")
     latency.add_argument("--threads", type=int, default=4)
@@ -157,6 +164,8 @@ def main() -> None:
             pipeline.run(arguments.split, models)
         case "report":
             pipeline.report(arguments.split)
+        case "errors":
+            pipeline.errors()
         case "export":
             pipeline.export()
         case "examples":
