@@ -127,5 +127,5 @@ def write_report(corpus: Corpus, raw: Path, results: Path) -> None:
     report = build_report(corpus, {language: read_records(language, raw) for language in LOCALES})
     results.mkdir(parents=True, exist_ok=True)
     path = results / "data_report.json"
-    path.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"wrote {path}")

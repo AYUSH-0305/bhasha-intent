@@ -3,6 +3,7 @@
 import json
 import unicodedata
 from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -92,11 +93,14 @@ class SentenceEncoder:
             raise RuntimeError(f"{name} tokenizer has no padding token")
         self._padding = Padding(pad_id=self._tokenizer.token_to_id(pad) or 0, pad_token=pad)
 
-    def encode(self, texts: Sequence[str], batch_size: int = 64) -> FloatArray:
+    def encode(self, texts: Sequence[str], batch_size: int = 32, workers: int = 1) -> FloatArray:
         # Similar lengths share a batch, so short sentences are not padded to the longest one.
         order = sorted(range(len(texts)), key=lambda i: len(texts[i]))
         chunks = [order[i : i + batch_size] for i in range(0, len(order), batch_size)]
-        encoded = [self._encode_batch([texts[i] for i in chunk]) for chunk in chunks]
+        with ThreadPoolExecutor(workers) as pool:
+            encoded = list(
+                pool.map(lambda chunk: self._encode_batch([texts[i] for i in chunk]), chunks)
+            )
         result = np.empty((len(texts), encoded[0].shape[1]), dtype=np.float32)
         for chunk, vectors in zip(chunks, encoded, strict=True):
             result[chunk] = vectors
@@ -127,9 +131,7 @@ def embedding_path(encoder: str, language: str, cache: Path = CACHE) -> Path:
     return cache / "embeddings" / encoder / f"{language}.npy"
 
 
-def cache_embeddings(
-    corpus: Corpus, encoder: str, cache: Path = CACHE, threads: int | None = None
-) -> None:
+def cache_embeddings(corpus: Corpus, encoder: str, cache: Path = CACHE, workers: int = 1) -> None:
     """Embed every utterance once. Frozen vectors use no labels, so all splits can be embedded.
 
     Languages are saved one at a time, so an interrupted run resumes where it stopped.
@@ -140,7 +142,7 @@ def cache_embeddings(
         for language in corpus.texts:
             embedding_path(encoder, language, cache).unlink(missing_ok=True)
         stamp.parent.mkdir(parents=True, exist_ok=True)
-        stamp.write_text(fingerprint, encoding="utf-8")
+        stamp.write_text(fingerprint, encoding="utf-8", newline="\n")
     missing = [
         language
         for language in corpus.texts
@@ -148,9 +150,11 @@ def cache_embeddings(
     ]
     if not missing:
         return
-    model = SentenceEncoder(encoder, threads)
+    # Many single-threaded batches side by side: about twice the throughput of one multi-threaded
+    # batch on a CPU that mixes fast and slow cores.
+    model = SentenceEncoder(encoder, threads=1)
     for language in missing:
-        vectors = model.encode(corpus.texts[language]).astype(np.float16)
+        vectors = model.encode(corpus.texts[language], workers=workers).astype(np.float16)
         path = embedding_path(encoder, language, cache)
         partial = path.with_suffix(".part.npy")
         np.save(partial, vectors)

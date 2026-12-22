@@ -18,4 +18,5 @@ tuning:
 bootstrap_resamples: 50
 abstain_accuracy: 0.5
 jobs: 1
-encoder_threads: 3
+encoder_workers: 6
+demo_ids: []

@@ -20,4 +20,6 @@ tuning:
 bootstrap_resamples: 1000
 abstain_accuracy: 0.95
 jobs: 2
-encoder_threads: 3
+encoder_workers: 6
+# Dev sentences shown in the demo, picked for variety before any model had been scored on them.
+demo_ids: [318, 173, 17, 12217, 10453, 12168, 67, 1268]

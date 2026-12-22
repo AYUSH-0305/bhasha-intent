@@ -17,7 +17,7 @@ INTENTS = ("alarm_set", "play_music", "weather_query")
 class KeywordEncoder:
     """One dimension per keyword, so each test sentence has a known answer."""
 
-    def encode(self, texts: Sequence[str], batch_size: int = 64) -> FloatArray:
+    def encode(self, texts: Sequence[str]) -> FloatArray:
         words = ("alarm", "இசை", "weather")
         return np.array([[float(w in text) for w in words] for text in texts], dtype=np.float32)
 

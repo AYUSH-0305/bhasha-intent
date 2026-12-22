@@ -8,3 +8,10 @@
 | 4 | Encoders run as int8 ONNX, no PyTorch in the main project | sentence-transformers + PyTorch | Fits a 16 GB laptop, small image, same weights for research and serving. |
 | 5 | Predictions are stored, metrics derived | Store metrics only | New metrics never need a rerun; the notebook only has to write predictions. |
 | 6 | Error reading on dev, not test | Read test errors | Keeps the test split out of every human decision. |
+| 7 | Learning curves are run on test only; dev is used for tuning, thresholds and error reading | Curves on both splits | Nothing is chosen from the curves, and it halves the training time. |
+| 8 | TF-IDF: multinomial logistic regression on the 20,000 most frequent n-grams, three seeds | Full vocabulary, five seeds | A fit took over a minute on the laptop. liblinear is deprecated in scikit-learn 1.10. |
+| 9 | Few-shot fits start from the source-only weights | Cold start | The loss is convex, so the optimum is the same; a test checks this. |
+| 10 | Text is NFC-normalised before encoding | Raw text | 12.7% of Bengali utterances are not NFC (`results/data_report.json`), and typed input may differ. |
+| 11 | LaBSE's final dense layer is applied from the original repository | Use the ONNX output as is | The export stops at the transformer, so its first token is not yet the LaBSE sentence vector. |
+| 12 | Encoding runs many single-threaded batches side by side | One multi-threaded batch | About twice as fast on a CPU with performance and efficiency cores. |
+| 13 | Demo sentences were picked before any model was scored on them | Pick after seeing predictions | Avoids showing only successes. |

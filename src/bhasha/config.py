@@ -44,7 +44,8 @@ class ExperimentConfig(Strict):
     bootstrap_resamples: int = Field(gt=0)
     abstain_accuracy: float = Field(gt=0, lt=1)
     jobs: int = Field(gt=0)
-    encoder_threads: int = Field(gt=0)
+    encoder_workers: int = Field(gt=0)
+    demo_ids: list[int]
 
     @model_validator(mode="after")
     def budgets_fit_pool(self) -> "ExperimentConfig":
@@ -81,7 +82,7 @@ class Tuning(Strict):
     def save(self, folder: Path) -> None:
         folder.mkdir(parents=True, exist_ok=True)
         text = json.dumps(self.model_dump(), indent=1)
-        (folder / f"{self.model}.json").write_text(text + "\n", encoding="utf-8")
+        (folder / f"{self.model}.json").write_text(text + "\n", encoding="utf-8", newline="\n")
 
     @classmethod
     def load(cls, folder: Path, model: str) -> "Tuning":

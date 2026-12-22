@@ -14,13 +14,12 @@ from joblib import Parallel, delayed
 
 from bhasha.config import ExperimentConfig, Tuning
 from bhasha.data import SOURCES, TARGETS, Corpus, IntArray, split_train
-from bhasha.encode import FloatArray
+from bhasha.encode import ENCODERS, FloatArray
 from bhasha.metrics import fit_temperature, macro_f1, probabilities
 from bhasha.models import Block, FittedModel, Model, build_model
 from bhasha.paths import CACHE, ROOT
 from bhasha.predictions import Predictions, RunKey
 
-SOURCE_SETS: dict[str, tuple[str, ...]] = {"en+hi": SOURCES, "en": ("en",), "hi": ("hi",)}
 # The rehearsal plays out the real problem with languages the team does have labels for.
 REHEARSAL_SOURCE, REHEARSAL_TARGET = SOURCES
 
@@ -120,23 +119,31 @@ class Experiment:
 
     # Training and scoring
 
-    def jobs(self, choice: Tuning, overlap: bool) -> list[Job]:
+    def served_jobs(self, choice: Tuning) -> list[Job]:
+        """The settings that the demo can serve. Dev needs only these, for abstention thresholds
+        and error reading; everything else is chosen in tuning."""
+        every = tuple(self.corpus.texts)
+        jobs = [Job("zero_shot", "en+hi", 0, 0, self.source_blocks(SOURCES), every)]
+        if choice.model in ENCODERS or not self.config.encoders:
+            jobs += [self.all_targets_job(choice, seed) for seed in self.config.seeds]
+        return jobs
+
+    def research_jobs(self, choice: Tuning, overlap: bool) -> list[Job]:
+        """Source ablation, in-language ceilings and learning curves."""
         train = self.corpus.rows("train")
         every = tuple(self.corpus.texts)
-        seeds = self.config.seeds_for(choice.model)
         jobs = [
-            Job("zero_shot", name, 0, 0, self.source_blocks(languages), every)
-            for name, languages in SOURCE_SETS.items()
+            Job("zero_shot", language, 0, 0, self.source_blocks((language,)), every)
+            for language in SOURCES
         ]
         jobs += [
             Job("in_language", language, len(train), 0, (Block(language, train),), (language,))
             for language in every
         ]
-        jobs += [self.all_targets_job(choice, seed) for seed in seeds]
         full_source = tuple(Block(language, train) for language in SOURCES)
         for language in TARGETS:
             for n in self.config.budgets:
-                for seed in seeds:
+                for seed in self.config.seeds_for(choice.model):
                     rows = self.split.draw(n, seed)
                     weighted = Block(language, rows, choice.weight[n])
                     variants = [
@@ -162,7 +169,9 @@ class Experiment:
     def run(self, choice: Tuning, split: str, overlap: bool) -> Predictions:
         name = choice.model
         rows = self.corpus.rows(split)
-        jobs = self.jobs(choice, overlap)
+        jobs = self.served_jobs(choice)
+        if split == "test":
+            jobs += self.research_jobs(choice, overlap)
         start = self.model(name).fit(self.source_blocks(SOURCES), choice.c)
         parts = self._parallel(
             [delayed(self._run_job)(name, choice.c, job, rows, start) for job in jobs]

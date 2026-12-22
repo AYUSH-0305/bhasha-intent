@@ -53,6 +53,7 @@ class Prediction(BaseModel):
     """`abstained` is true when the best intent is below the model's confidence threshold."""
 
     abstained: bool
+    threshold: float
     intents: list[ScoredIntent]
 
 
@@ -68,6 +69,7 @@ class Health(BaseModel):
 def _to_prediction(answer: Answer) -> Prediction:
     return Prediction(
         abstained=answer.abstained,
+        threshold=answer.threshold,
         intents=[ScoredIntent(intent=name, confidence=value) for name, value in answer.ranked],
     )
 

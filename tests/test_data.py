@@ -69,7 +69,7 @@ def test_no_training_job_contains_a_held_out_row(corpus: Corpus) -> None:
         trials=[],
     )
     train = set(corpus.rows("train"))
-    for job in experiment.jobs(choice, overlap=True):
+    for job in [*experiment.served_jobs(choice), *experiment.research_jobs(choice, overlap=True)]:
         rows = {language: set[int]() for language in corpus.texts}
         for block in job.blocks:
             rows[block.language] |= set(block.rows)

@@ -15,7 +15,7 @@ HEAD_NAMES = ("zero_shot", "all_targets")
 
 
 class Encoder(Protocol):
-    def encode(self, texts: Sequence[str], batch_size: int = 64) -> FloatArray: ...
+    def encode(self, texts: Sequence[str]) -> FloatArray: ...
 
 
 @dataclass(frozen=True)
@@ -23,7 +23,11 @@ class Answer:
     """Intents by falling confidence. `abstained` means the top one is below the threshold."""
 
     ranked: tuple[tuple[str, float], ...]
-    abstained: bool
+    threshold: float
+
+    @property
+    def abstained(self) -> bool:
+        return self.ranked[0][1] < self.threshold
 
 
 class Classifier:
@@ -48,7 +52,7 @@ class Classifier:
             answers.append(
                 Answer(
                     ranked=tuple((served.intents[i], float(row[i])) for i in best),
-                    abstained=bool(row[best[0]] < served.card.threshold),
+                    threshold=served.card.threshold,
                 )
             )
         return answers

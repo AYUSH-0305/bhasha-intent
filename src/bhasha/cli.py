@@ -1,6 +1,7 @@
 """Command line. `bhasha reproduce` runs every stage; finished stages are skipped."""
 
 import argparse
+import json
 from collections.abc import Sequence
 from functools import cached_property
 from pathlib import Path
@@ -11,6 +12,7 @@ from bhasha.data import SOURCES, load_corpus
 from bhasha.datareport import write_report
 from bhasha.encode import ENCODERS, cache_embeddings
 from bhasha.experiment import Experiment, record_test_use
+from bhasha.latency import measure
 from bhasha.models import FittedEmbedding
 from bhasha.paths import ARTIFACTS, CONFIGS, ROOT
 from bhasha.report import Summary, choose_threshold, served_groups, summarise, write_summary
@@ -36,7 +38,7 @@ class Pipeline:
     def embed(self, models: Sequence[str]) -> None:
         for name in models:
             if name in ENCODERS:
-                cache_embeddings(self.experiment.corpus, name, threads=self.config.encoder_threads)
+                cache_embeddings(self.experiment.corpus, name, workers=self.config.encoder_workers)
 
     def tune(self, models: Sequence[str]) -> None:
         for name in models:
@@ -89,6 +91,23 @@ class Pipeline:
             ServedHead(card, fitted.head, self.experiment.corpus.intents).save(ARTIFACTS, regime)
             print(f"exported {regime}: {card}")
 
+    def examples(self) -> None:
+        """Write the demo's sentences, all from the dev split, with their MASSIVE labels."""
+        corpus = self.experiment.corpus
+        row_of = {int(corpus.ids[row]): row for row in corpus.rows("dev")}
+        chosen = [
+            {
+                "id": identifier,
+                "intent": corpus.intents[corpus.labels[row_of[identifier]]],
+                "texts": {name: texts[row_of[identifier]] for name, texts in corpus.texts.items()},
+            }
+            for identifier in self.config.demo_ids
+        ]
+        path = ROOT / "web" / "src" / "examples.json"
+        path.write_text(
+            json.dumps(chosen, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n"
+        )
+
     def reproduce(self) -> None:
         models = list(self.config.models)
         self.data_report()
@@ -99,6 +118,7 @@ class Pipeline:
             self.report(split)
         if self.config.encoders:
             self.export()
+            self.examples()
         self.figures()
 
     def figures(self) -> None:
@@ -112,8 +132,10 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="bhasha", description=__doc__)
     parser.add_argument("--config", type=Path, default=CONFIGS / "full.yaml")
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("data-report", "export", "figures", "reproduce"):
+    for name in ("data-report", "export", "examples", "figures", "reproduce"):
         commands.add_parser(name)
+    latency = commands.add_parser("latency")
+    latency.add_argument("--threads", type=int, default=4)
     for name in ("embed", "tune", "run", "report"):
         command = commands.add_parser(name)
         if name != "report":
@@ -137,8 +159,12 @@ def main() -> None:
             pipeline.report(arguments.split)
         case "export":
             pipeline.export()
+        case "examples":
+            pipeline.examples()
         case "figures":
             pipeline.figures()
+        case "latency":
+            measure(pipeline.experiment.corpus, ARTIFACTS, pipeline.results, arguments.threads)
         case "reproduce":
             pipeline.reproduce()
 
