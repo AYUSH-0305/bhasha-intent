@@ -39,3 +39,22 @@ jobs:
         with:
           name: smoke-results
           path: data/cache/smoke
+
+  notebook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: 0.13.13
+      - name: Execute the fine-tuning notebook for a few steps on the CPU
+        env:
+          SMOKE: "1"
+          BHASHA_ROOT: ${{ github.workspace }}
+        run: |
+          uv venv --python 3.12 /tmp/notebook
+          uv pip install --python /tmp/notebook torch --index-url https://download.pytorch.org/whl/cpu
+          uv pip install --python /tmp/notebook transformers sentencepiece protobuf scipy pyyaml nbconvert ipykernel
+          /tmp/notebook/bin/jupyter nbconvert --to notebook --execute --output-dir /tmp \
+            notebooks/finetune_transformer.ipynb
+          test -s notebooks/smoke_results/test/predictions/finetuned.npz
