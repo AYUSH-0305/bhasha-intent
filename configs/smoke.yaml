@@ -1,0 +1,21 @@
+# Tiny offline run for CI, on the sentences in tests/fixtures. Its scores mean nothing.
+name: smoke
+data_dir: tests/fixtures
+results_dir: data/cache/smoke
+split_seed: 13
+pool_size: 60
+budgets: [20, 40]
+seeds: [0, 1]
+tfidf_seeds: [0, 1]
+models: [majority, tfidf, tfidf-folded]
+overlap_ablation: false
+tuning:
+  c_grid:
+    tfidf: [1.0, 10.0]
+    embedding: [0.01]
+  weight_grid: [1.0, 5.0]
+  seeds: [0]
+bootstrap_resamples: 50
+abstain_accuracy: 0.5
+jobs: 1
+encoder_threads: 3
