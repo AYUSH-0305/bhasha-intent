@@ -16,3 +16,4 @@
 | 12 | Encoding runs many single-threaded batches side by side | One multi-threaded batch | About twice as fast on a CPU with performance and efficiency cores. |
 | 13 | Demo sentences were picked before any model was scored on them | Pick after seeing predictions | Avoids showing only successes. |
 | 14 | The full experiment runs on GitHub's free CPU runners, one job per model | Run everything on the laptop | The laptop had under 1 GB of free memory and fits failed to allocate. Same code and commands; latency is still measured on the laptop, and vectors from both machines are compared. |
+| 15 | Widened the tuning grids once (C up to 1, target weight up to 100) before any test scoring | Keep the first grids | In the first dev run E5-small chose the largest C and TF-IDF the largest weight, so the best value could have been outside. |
