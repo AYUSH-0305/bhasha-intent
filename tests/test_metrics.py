@@ -38,19 +38,20 @@ def test_bootstrap_draws_equal_metrics_on_the_resampled_rows() -> None:
 
 def test_bootstrap_interval_contains_the_point_and_is_repeatable() -> None:
     runs = np.stack([NOISY, TRUTH])
-    first, second = (Bootstrap(TRUTH, 8, 200).scores(runs) for _ in range(2))
+    first, second = (Bootstrap(TRUTH, 8, 200).sample(runs).scores() for _ in range(2))
     assert first == second
     assert first.macro_f1.low < first.macro_f1.value < first.macro_f1.high
 
 
 def test_difference_between_identical_predictions_is_exactly_zero() -> None:
-    interval = Bootstrap(TRUTH, 8, 50).difference(NOISY[None], NOISY[None]).macro_f1
+    sample = Bootstrap(TRUTH, 8, 50).sample(NOISY[None])
+    interval = sample.minus(sample).macro_f1
     assert (interval.value, interval.low, interval.high) == (0, 0, 0)
 
 
 def test_bootstrap_rejects_wrong_length() -> None:
     with pytest.raises(ValueError, match="3 predictions for 400 labels"):
-        Bootstrap(TRUTH, 8, 5).scores(np.zeros((1, 3), dtype=np.int64))
+        Bootstrap(TRUTH, 8, 5).sample(np.zeros((1, 3), dtype=np.int64))
 
 
 def test_calibration_error_of_known_cases() -> None:

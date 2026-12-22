@@ -14,8 +14,10 @@ from bhasha.data import LANGUAGE_NAMES, SOURCES, TARGETS, Corpus
 from bhasha.datareport import clean_mask
 from bhasha.metrics import (
     Bootstrap,
+    Sample,
     coverage_curve,
     expected_calibration_error,
+    macro_f1,
     reliability,
     threshold_for_accuracy,
 )
@@ -42,12 +44,10 @@ class Summary:
         for part, path in zip(self.parts, files, strict=True):
             if not np.array_equal(part.ids, corpus.ids[rows]):
                 raise ValueError(f"{path} does not cover the {split} split in order")
-        n_classes = len(corpus.intents)
+        self.n_classes = len(corpus.intents)
         self.clean = clean_mask(corpus, split)
-        self.bootstrap = Bootstrap(self.truth, n_classes, config.bootstrap_resamples)
-        self.clean_bootstrap = Bootstrap(
-            self.truth[self.clean], n_classes, config.bootstrap_resamples
-        )
+        self.bootstrap = Bootstrap(self.truth, self.n_classes, config.bootstrap_resamples)
+        self._samples: dict[Group, Sample] = {}
         self.groups: dict[Group, tuple[Predictions, list[int]]] = {}
         for part in self.parts:
             members: dict[Group, list[int]] = defaultdict(list)
@@ -58,6 +58,12 @@ class Summary:
     def predictions(self, group: Group) -> NDArray[np.uint8]:
         part, runs = self.groups[group]
         return part.pred[runs]
+
+    def sample(self, group: Group) -> Sample:
+        """Cached, because each setting appears in several comparisons."""
+        if group not in self._samples:
+            self._samples[group] = self.bootstrap.sample(self.predictions(group))
+        return self._samples[group]
 
     def confidence(self, group: Group, raw: bool = False) -> NDArray[np.float32]:
         part, runs = self.groups[group]
@@ -79,10 +85,15 @@ class Summary:
                         )
                     ),
                     "seeds": len(predicted),
-                    **asdict(self.bootstrap.scores(predicted)),
-                    "macro_f1_clean": self.clean_bootstrap.scores(
-                        predicted[:, self.clean]
-                    ).macro_f1.value,
+                    **asdict(self.sample(group).scores()),
+                    "macro_f1_clean": float(
+                        np.mean(
+                            [
+                                macro_f1(self.truth[self.clean], row[self.clean], self.n_classes)
+                                for row in predicted
+                            ]
+                        )
+                    ),
                     "ece": _mean_ece(conf, correct),
                     "ece_uncalibrated": _mean_ece(raw, correct),
                 }
@@ -92,7 +103,7 @@ class Summary:
     def contrast(self, name: str, first: Group, second: Group) -> dict[str, Any] | None:
         if first not in self.groups or second not in self.groups:
             return None
-        difference = self.bootstrap.difference(self.predictions(first), self.predictions(second))
+        difference = self.sample(first).minus(self.sample(second))
         return {
             "contrast": name,
             "model": first[0],
@@ -151,8 +162,8 @@ class Summary:
                 )
                 if ceiling is None or any(group not in self.groups for group in groups):
                     continue
-                zero, *few = (self.bootstrap.point(self.predictions(g))[1] for g in groups)
-                top = self.bootstrap.point(self.predictions(ceiling))[1]
+                zero, *few = (self.sample(g).point[1] for g in groups)
+                top = self.sample(ceiling).point[1]
                 rows.append(
                     {
                         "model": model,

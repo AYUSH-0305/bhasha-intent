@@ -4,7 +4,6 @@ from dataclasses import dataclass
 
 import numpy as np
 from numpy.typing import NDArray
-from scipy import sparse
 from scipy.optimize import minimize_scalar
 from scipy.special import logsumexp, softmax
 
@@ -55,15 +54,14 @@ class Bootstrap:
         ).astype(np.float32)
         self._support = self._weight @ self._one_hot(truth)
 
-    def _one_hot(self, classes: Ints) -> sparse.csr_matrix:
-        size = len(classes)
-        ones = np.ones(size, dtype=np.float32)
-        return sparse.csr_matrix((ones, (np.arange(size), classes)), (size, self._n_classes))
+    def _one_hot(self, classes: Ints) -> NDArray[np.float32]:
+        # Dense, because a BLAS product beats a sparse one at this size.
+        return np.eye(self._n_classes, dtype=np.float32)[classes]
 
     def _draws_for_run(self, predicted: Ints) -> Floats:
-        correct = predicted == self._truth
-        hits = self._weight[:, correct] @ self._one_hot(self._truth[correct])
-        guesses = self._weight @ self._one_hot(predicted)
+        guessed = self._one_hot(predicted)
+        hits = self._weight @ (guessed * (predicted == self._truth)[:, None])
+        guesses = self._weight @ guessed
         present = self._support > 0
         f1 = np.divide(2 * hits, self._support + guesses, out=np.zeros_like(guesses), where=present)
         return np.stack(
@@ -91,15 +89,24 @@ class Bootstrap:
             axis=0,
         )
 
-    def scores(self, predictions: Ints) -> "Scores":
+    def sample(self, predictions: Ints) -> "Sample":
         draws = self.draws(predictions)
-        return Scores.from_draws(self.point(predictions), draws)
+        return Sample(self.point(predictions), draws)
 
-    def difference(self, first: Ints, second: Ints) -> "Scores":
-        """`first` minus `second`, resampled together."""
-        return Scores.from_draws(
-            self.point(first) - self.point(second), self.draws(first) - self.draws(second)
-        )
+
+@dataclass(frozen=True)
+class Sample:
+    """Accuracy and macro-F1 of one setting: the value, and the value in every resample."""
+
+    point: Floats
+    draws: Floats
+
+    def scores(self) -> "Scores":
+        return Scores.from_draws(self.point, self.draws)
+
+    def minus(self, other: "Sample") -> "Scores":
+        """Paired difference. Both samples must come from the same `Bootstrap`."""
+        return Scores.from_draws(self.point - other.point, self.draws - other.draws)
 
 
 @dataclass(frozen=True)
