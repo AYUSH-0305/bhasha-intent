@@ -203,6 +203,13 @@ def _table(header: list[str], body: list[list[str]]) -> str:
     return "\n".join("| " + " | ".join(line) + " |" for line in lines)
 
 
+def _all_and_clean(summary: Row, model: str, regime: str, source: str, language: str) -> list[str]:
+    row = pick(summary, model=model, regime=regime, source=source, language=language)
+    if row is None:
+        return ["not measured"] * 2
+    return [f"{row['macro_f1']['value']:.3f}", f"{row['macro_f1_clean']:.3f}"]
+
+
 def tables(summary: Row) -> str:
     chosen, budgets = summary["selected_encoder"], summary["budgets"]
     models = models_in(summary)
@@ -341,16 +348,8 @@ def tables(summary: Row) -> str:
             [
                 [
                     label,
-                    *(
-                        f"{value:.3f}"
-                        for regime, source in (("zero_shot", "en+hi"), ("in_language", lang))
-                        if (
-                            row := pick(
-                                summary, model=chosen, regime=regime, source=source, language=lang
-                            )
-                        )
-                        for value in (row["macro_f1"]["value"], row["macro_f1_clean"])
-                    ),
+                    *_all_and_clean(summary, chosen, "zero_shot", "en+hi", lang),
+                    *_all_and_clean(summary, chosen, "in_language", lang, lang),
                 ]
                 for lang, label in LANGUAGE_NAMES.items()
             ],
