@@ -47,6 +47,16 @@ def _percentiles(timings: list[float]) -> dict[str, float | int]:
     }
 
 
+def _cpu_name() -> str:
+    """The model name. `platform.processor()` only gives the architecture on Linux."""
+    cpuinfo = Path("/proc/cpuinfo")
+    if cpuinfo.exists():
+        for line in cpuinfo.read_text(encoding="utf-8").splitlines():
+            if line.startswith("model name"):
+                return line.partition(":")[2].strip()
+    return platform.processor()
+
+
 def measure(corpus: Corpus, artifacts: Path, results: Path, threads: int) -> None:
     classifier = Classifier.load(artifacts, threads)
     with socket.socket() as probe:
@@ -71,7 +81,7 @@ def measure(corpus: Corpus, artifacts: Path, results: Path, threads: int) -> Non
         connection = http.client.HTTPConnection("127.0.0.1", port)
         _time_requests(connection, "/api/predict", singles[:WARM_UP])
         report = {
-            "cpu": platform.processor(),
+            "cpu": _cpu_name(),
             "logical_cpus": os.cpu_count(),
             "system": platform.platform(),
             "inference_threads": threads,

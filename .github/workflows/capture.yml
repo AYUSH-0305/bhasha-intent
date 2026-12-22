@@ -1,0 +1,40 @@
+# Measures API latency and photographs every state of the page on a machine that runs nothing else.
+# Download the artifact, then commit results/latency.json and docs/screenshots.
+name: Capture
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: 0.13.13
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: uv sync --locked --no-dev
+      - run: uv run --no-dev bhasha latency --threads 4
+      - run: npm ci && npm run build && npx playwright install --with-deps chromium
+        working-directory: web
+      - name: Photograph the page served by the API
+        run: |
+          uv run --no-dev uvicorn --factory bhasha.api:create_app --port 8000 &
+          timeout 90 sh -c 'until curl -sf localhost:8000/api/health; do sleep 2; done'
+          mkdir -p docs/screenshots
+          cd web && npm run screenshots
+      - uses: actions/upload-artifact@v7
+        with:
+          name: capture
+          if-no-files-found: error
+          path: |
+            results/latency.json
+            docs/screenshots
