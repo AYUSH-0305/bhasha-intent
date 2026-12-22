@@ -55,7 +55,8 @@ class Pipeline:
         if split == "test" and pending:
             record_test_use(self.results / "test_ledger.jsonl", self.config, pending)
         for name in pending:
-            overlap = self.config.overlap_ablation and name == self.encoder
+            # Only the test split has the ablation, and only then must every encoder be tuned.
+            overlap = split == "test" and self.config.overlap_ablation and name == self.encoder
             choice = Tuning.load(self.tuning, name)
             self.experiment.run(choice, split, overlap).save(self.predictions(split, name))
             print(f"scored {name} on {split}", flush=True)
