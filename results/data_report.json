@@ -1,0 +1,348 @@
+{
+ "ids_shared_between_splits": 0,
+ "class_balance": {
+  "train": {
+   "utterances": 11514,
+   "intents_present": 60,
+   "largest": [
+    [
+     "calendar_set",
+     810
+    ],
+    [
+     "play_music",
+     639
+    ],
+    [
+     "weather_query",
+     573
+    ],
+    [
+     "calendar_query",
+     566
+    ],
+    [
+     "general_quirky",
+     555
+    ]
+   ],
+   "smallest": [
+    [
+     "general_greet",
+     25
+    ],
+    [
+     "iot_hue_lighton",
+     22
+    ],
+    [
+     "audio_volume_other",
+     18
+    ],
+    [
+     "music_dislikeness",
+     14
+    ],
+    [
+     "cooking_query",
+     4
+    ]
+   ],
+   "majority_share": 0.07034914017717561
+  },
+  "dev": {
+   "utterances": 2033,
+   "intents_present": 59,
+   "largest": [
+    [
+     "calendar_set",
+     131
+    ],
+    [
+     "weather_query",
+     126
+    ],
+    [
+     "play_music",
+     123
+    ],
+    [
+     "general_quirky",
+     105
+    ],
+    [
+     "calendar_query",
+     102
+    ]
+   ],
+   "smallest": [
+    [
+     "iot_wemo_off",
+     5
+    ],
+    [
+     "cooking_query",
+     2
+    ],
+    [
+     "general_greet",
+     2
+    ],
+    [
+     "music_dislikeness",
+     2
+    ],
+    [
+     "audio_volume_other",
+     0
+    ]
+   ],
+   "majority_share": 0.06443679291687161
+  },
+  "test": {
+   "utterances": 2974,
+   "intents_present": 59,
+   "largest": [
+    [
+     "calendar_set",
+     209
+    ],
+    [
+     "play_music",
+     176
+    ],
+    [
+     "general_quirky",
+     169
+    ],
+    [
+     "weather_query",
+     156
+    ],
+    [
+     "qa_factoid",
+     141
+    ]
+   ],
+   "smallest": [
+    [
+     "music_settings",
+     6
+    ],
+    [
+     "music_dislikeness",
+     4
+    ],
+    [
+     "iot_hue_lighton",
+     3
+    ],
+    [
+     "general_greet",
+     1
+    ],
+    [
+     "cooking_query",
+     0
+    ]
+   ],
+   "majority_share": 0.07027572293207801
+  }
+ },
+ "languages": {
+  "en": {
+   "locale": "en-US",
+   "words_median": 6.0,
+   "words_p95": 13.0,
+   "words_max": 61,
+   "characters_median": 32.0,
+   "characters_p95": 65.0,
+   "latin_letters_share": 1.0,
+   "not_nfc_share": 0.0,
+   "distinct_texts_share": 0.9944918588463169,
+   "repeated_text": {
+    "dev": {
+     "repeated": 11,
+     "repeated_with_other_intent": 1
+    },
+    "test": {
+     "repeated": 22,
+     "repeated_with_other_intent": 2
+    }
+   },
+   "judgments": null
+  },
+  "hi": {
+   "locale": "hi-IN",
+   "words_median": 7.0,
+   "words_p95": 14.0,
+   "words_max": 76,
+   "characters_median": 33.0,
+   "characters_p95": 68.0,
+   "latin_letters_share": 0.08359058168391743,
+   "not_nfc_share": 0.036983233460444284,
+   "distinct_texts_share": 0.9646510501785606,
+   "repeated_text": {
+    "dev": {
+     "repeated": 114,
+     "repeated_with_other_intent": 6
+    },
+    "test": {
+     "repeated": 133,
+     "repeated_with_other_intent": 7
+    }
+   },
+   "judgments": {
+    "judgments": 49563,
+    "majority_says_intent_wrong": 0.016766539555716966,
+    "any_judge_says_intent_wrong": 0.20700926094062103,
+    "mean_grammar_0_to_4": 3.4903456207251375,
+    "mean_spelling_0_to_2": 1.9166918870931946
+   }
+  },
+  "ta": {
+   "locale": "ta-IN",
+   "words_median": 5.0,
+   "words_p95": 10.0,
+   "words_max": 45,
+   "characters_median": 39.0,
+   "characters_p95": 81.0,
+   "latin_letters_share": 0.010350463047031052,
+   "not_nfc_share": 0.0070818957690212455,
+   "distinct_texts_share": 0.9636220567762241,
+   "repeated_text": {
+    "dev": {
+     "repeated": 109,
+     "repeated_with_other_intent": 4
+    },
+    "test": {
+     "repeated": 147,
+     "repeated_with_other_intent": 7
+    }
+   },
+   "judgments": {
+    "judgments": 49557,
+    "majority_says_intent_wrong": 0.05477876641849767,
+    "any_judge_says_intent_wrong": 0.3524605048120574,
+    "mean_grammar_0_to_4": 3.5646629134128376,
+    "mean_spelling_0_to_2": 1.8877252456766955
+   }
+  },
+  "te": {
+   "locale": "te-IN",
+   "words_median": 5.0,
+   "words_p95": 11.0,
+   "words_max": 48,
+   "characters_median": 35.0,
+   "characters_p95": 72.0,
+   "latin_letters_share": 0.03086980207009261,
+   "not_nfc_share": 0.003147509230676109,
+   "distinct_texts_share": 0.9796017190242722,
+   "repeated_text": {
+    "dev": {
+     "repeated": 62,
+     "repeated_with_other_intent": 2
+    },
+    "test": {
+     "repeated": 90,
+     "repeated_with_other_intent": 4
+    }
+   },
+   "judgments": {
+    "judgments": 49563,
+    "majority_says_intent_wrong": 0.0036317414200108954,
+    "any_judge_says_intent_wrong": 0.08474063313358755,
+    "mean_grammar_0_to_4": 3.712406432217582,
+    "mean_spelling_0_to_2": 1.8575348546294614
+   }
+  },
+  "bn": {
+   "locale": "bn-BD",
+   "words_median": 6.0,
+   "words_p95": 12.0,
+   "words_max": 50,
+   "characters_median": 31.0,
+   "characters_p95": 68.0,
+   "latin_letters_share": 0.05411294715816234,
+   "not_nfc_share": 0.12698989165304764,
+   "distinct_texts_share": 0.9638036438472247,
+   "repeated_text": {
+    "dev": {
+     "repeated": 96,
+     "repeated_with_other_intent": 5
+    },
+    "test": {
+     "repeated": 157,
+     "repeated_with_other_intent": 2
+    }
+   },
+   "judgments": {
+    "judgments": 49563,
+    "majority_says_intent_wrong": 0.012166333757036499,
+    "any_judge_says_intent_wrong": 0.08413534289691907,
+    "mean_grammar_0_to_4": 3.693016968302968,
+    "mean_spelling_0_to_2": 1.9512337832657425
+   }
+  },
+  "kn": {
+   "locale": "kn-IN",
+   "words_median": 5.0,
+   "words_p95": 10.0,
+   "words_max": 41,
+   "characters_median": 36.0,
+   "characters_p95": 73.0,
+   "latin_letters_share": 0.04781792869681012,
+   "not_nfc_share": 0.009321469644694632,
+   "distinct_texts_share": 0.9706434235215786,
+   "repeated_text": {
+    "dev": {
+     "repeated": 94,
+     "repeated_with_other_intent": 3
+    },
+    "test": {
+     "repeated": 116,
+     "repeated_with_other_intent": 2
+    }
+   },
+   "judgments": {
+    "judgments": 49563,
+    "majority_says_intent_wrong": 0.000726348284002179,
+    "any_judge_says_intent_wrong": 0.040191271714787244,
+    "mean_grammar_0_to_4": 3.9321671408106855,
+    "mean_spelling_0_to_2": 1.9784718439158242
+   }
+  },
+  "ml": {
+   "locale": "ml-IN",
+   "words_median": 5.0,
+   "words_p95": 10.0,
+   "words_max": 24,
+   "characters_median": 40.0,
+   "characters_p95": 81.0,
+   "latin_letters_share": 0.02221415168573331,
+   "not_nfc_share": 0.00623448943768537,
+   "distinct_texts_share": 0.9613824829005508,
+   "repeated_text": {
+    "dev": {
+     "repeated": 120,
+     "repeated_with_other_intent": 4
+    },
+    "test": {
+     "repeated": 158,
+     "repeated_with_other_intent": 4
+    }
+   },
+   "judgments": {
+    "judgments": 49558,
+    "majority_says_intent_wrong": 0.0016948126626717512,
+    "any_judge_says_intent_wrong": 0.042249258519460084,
+    "mean_grammar_0_to_4": 3.8380281690140845,
+    "mean_spelling_0_to_2": 1.9543968683159127
+   }
+  }
+ },
+ "repeated_in_any_language": {
+  "dev": 302,
+  "test": 404
+ }
+}

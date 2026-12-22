@@ -1,0 +1,276 @@
+{"id": "0", "partition": "test", "intent": "alarm_set", "utt": "এই সপ্তাহে পাঁচটায় আমাকে ঘুম থেকে জাগাও"}
+{"id": "1", "partition": "train", "intent": "alarm_set", "utt": "আমাকে শুক্রবার সকাল ন-টায় জাগিয়ে দেবেন"}
+{"id": "2", "partition": "train", "intent": "alarm_set", "utt": "এখন থেকে দুই ঘন্টার জন্য একটি অ্যালার্ম সেট করুন"}
+{"id": "11", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "দয়া করে আলো বন্ধ করুন"}
+{"id": "12", "partition": "train", "intent": "iot_hue_lightoff", "utt": "ঘুমানোর সময়"}
+{"id": "13", "partition": "train", "intent": "iot_hue_lightoff", "utt": "এখন ঘুমানোর সময় শাবানা"}
+{"id": "15", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বাথরুমের আলো বন্ধ করুন"}
+{"id": "18", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বসার ঘরের আলো নিভিয়ে দাও"}
+{"id": "19", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বেডরুমের আলো নিভিয়ে দাও"}
+{"id": "34", "partition": "train", "intent": "play_music", "utt": "আমি বাপ্পা মজুমদারের গান আবার শুনে চাই"}
+{"id": "35", "partition": "train", "intent": "play_music", "utt": "আমি ঐ গানটা আবার চালাতে চাই"}
+{"id": "66", "partition": "train", "intent": "play_music", "utt": "জেমসের বাবা বাজান"}
+{"id": "67", "partition": "dev", "intent": "play_music", "utt": "আর্টসেলের অলস অনুভুতির দেয়াল শুনতে চাই"}
+{"id": "68", "partition": "dev", "intent": "play_music", "utt": "আমাকে স্বাধীন মিউজিক এর তোর প্রেমেতে অন্ধ হলাম প্লে করান"}
+{"id": "72", "partition": "train", "intent": "play_music", "utt": "প্রিয় থেকে সঙ্গীত বাজানো শুরু"}
+{"id": "73", "partition": "train", "intent": "play_music", "utt": "আমার সেরা সঙ্গীত প্লে করুন"}
+{"id": "93", "partition": "train", "intent": "alarm_set", "utt": "বারো জন্য একটি অ্যালার্ম সেট করুন"}
+{"id": "94", "partition": "train", "intent": "alarm_set", "utt": "এখন থেকে চল্লিশ মিনিটের মধ্যে একটি অ্যালার্ম সেট করুন"}
+{"id": "95", "partition": "train", "intent": "alarm_set", "utt": "প্রতি রবিবার আটটার জন্য alarm সেট করুন"}
+{"id": "96", "partition": "train", "intent": "weather_query", "utt": "বৃষ্টি পড়ছে"}
+{"id": "97", "partition": "train", "intent": "weather_query", "utt": "বৃষ্টি হবে কি"}
+{"id": "98", "partition": "train", "intent": "weather_query", "utt": "বর্তমানে কি তুষারপাত হচ্ছে"}
+{"id": "99", "partition": "dev", "intent": "weather_query", "utt": "সপ্তাহের পূর্বাভাস কি"}
+{"id": "100", "partition": "test", "intent": "weather_query", "utt": "সপ্তাহের আবহাওয়া সংক্রান্ত পূর্বাভাস কি"}
+{"id": "101", "partition": "train", "intent": "weather_query", "utt": "এই সপ্তাহের আবহাওয়া কি"}
+{"id": "102", "partition": "test", "intent": "weather_query", "utt": "এই সপ্তাহের আবহাওয়া কেমন"}
+{"id": "103", "partition": "test", "intent": "weather_query", "utt": "এই সপ্তাহের আবহাওয়া সম্পর্কে বলুন"}
+{"id": "107", "partition": "dev", "intent": "play_music", "utt": "স্বর্গ মত ব্যাথা চালান"}
+{"id": "108", "partition": "train", "intent": "play_music", "utt": "আমার পছন্দের একটি গান বাজাও"}
+{"id": "109", "partition": "dev", "intent": "play_music", "utt": "তুমি কি সাড়া দিবে পরে নাও"}
+{"id": "110", "partition": "train", "intent": "play_music", "utt": "মাইলস বাজান"}
+{"id": "111", "partition": "train", "intent": "play_music", "utt": "কিছু কোল্ডপ্লে চালাও"}
+{"id": "112", "partition": "dev", "intent": "play_music", "utt": "কিছু অর্ণব বাজাও"}
+{"id": "139", "partition": "train", "intent": "play_music", "utt": "আমার জ্যাজ প্লেলিস্টটি বাজাও"}
+{"id": "140", "partition": "train", "intent": "play_music", "utt": "আমার জ্যাজ প্লেলিস্ট শুরু কর"}
+{"id": "141", "partition": "train", "intent": "play_music", "utt": "আমার প্রিয় প্লেলিস্ট বাজান"}
+{"id": "146", "partition": "train", "intent": "play_music", "utt": "তুমি কি কিছু জ্যাজ বাজাতে পারো"}
+{"id": "147", "partition": "dev", "intent": "play_music", "utt": "আমি জ্যাজ শুনতে চাই"}
+{"id": "148", "partition": "dev", "intent": "play_music", "utt": "অলি আমি জ্যাজ শুনতে পছন্দ করব"}
+{"id": "151", "partition": "test", "intent": "play_music", "utt": "এটা আবার বাজান"}
+{"id": "172", "partition": "train", "intent": "alarm_set", "utt": "সকাল দশটায় এলার্ম সেট করুন"}
+{"id": "173", "partition": "dev", "intent": "alarm_set", "utt": "আগামীকাল ছয়টায় অ্যালার্ম সেট করুন"}
+{"id": "174", "partition": "test", "intent": "alarm_set", "utt": "বৃহস্পতিবার সকাল সাতটায় ঘুম থেকে উঠুন"}
+{"id": "179", "partition": "train", "intent": "weather_query", "utt": "আমাকে আবহাওয়া সম্পর্কে বলুন"}
+{"id": "180", "partition": "train", "intent": "weather_query", "utt": "এখন আবহাওয়া কেমন"}
+{"id": "181", "partition": "train", "intent": "weather_query", "utt": "এখন কি বৃষ্টি পড়ছে"}
+{"id": "182", "partition": "test", "intent": "play_music", "utt": "আমার রক প্লেলিস্টটি বাজাও"}
+{"id": "183", "partition": "train", "intent": "play_music", "utt": "আমার কুমার শানু প্লেলিস্টটি চালু কর"}
+{"id": "184", "partition": "train", "intent": "play_music", "utt": "আমার প্লেলিস্ট থেকে জেমস বাজাও"}
+{"id": "185", "partition": "test", "intent": "play_music", "utt": "আমার প্লেলিস্ট চালু করুন এবং সারিতে তৃতীয় গান চালান"}
+{"id": "186", "partition": "train", "intent": "play_music", "utt": "আমার প্রিয় প্লেলিস্ট থেকে শেষ গান চালান"}
+{"id": "206", "partition": "train", "intent": "weather_query", "utt": "ঢাকা এর আবহাওয়া কেমন"}
+{"id": "207", "partition": "train", "intent": "weather_query", "utt": "আমাকে সাভারের আবহাওয়া সম্পর্কে বলো"}
+{"id": "216", "partition": "test", "intent": "weather_query", "utt": "আজকের আবহাওয়া কেমন"}
+{"id": "217", "partition": "dev", "intent": "weather_query", "utt": "বাইরে কি বৃষ্টি পড়ছে"}
+{"id": "218", "partition": "train", "intent": "weather_query", "utt": "ঢাকার বাইরে কি বৃষ্টি হচ্ছে"}
+{"id": "219", "partition": "test", "intent": "weather_query", "utt": "আমাকে কি আগামীকাল একটি ছাতা আনতে হবে"}
+{"id": "220", "partition": "test", "intent": "play_music", "utt": "আমার রক লিস্ট থেকে গান বাজাও"}
+{"id": "224", "partition": "train", "intent": "iot_hue_lightoff", "utt": "olly আলো বন্ধ করুন"}
+{"id": "225", "partition": "train", "intent": "iot_hue_lightoff", "utt": "আলো বন্ধ"}
+{"id": "232", "partition": "dev", "intent": "alarm_set", "utt": "সকাল ছয়টায় একটি অ্যালার্ম সেট করুন"}
+{"id": "233", "partition": "train", "intent": "alarm_set", "utt": "বিকেল চারটার জন্য একটি অ্যালার্ম সেট করুন"}
+{"id": "234", "partition": "train", "intent": "alarm_set", "utt": "olly বিকেল তিনটেয় অনুষ্ঠান যাওয়ার জন্য আমাকে সতর্ক করান"}
+{"id": "235", "partition": "train", "intent": "alarm_set", "utt": "আমাকে কনসার্টে যেতে রাত তিনটায় সতর্ক করুন"}
+{"id": "239", "partition": "train", "intent": "weather_query", "utt": "ঢাকায় কি বৃষ্টি পড়ছে"}
+{"id": "240", "partition": "train", "intent": "weather_query", "utt": "আজ কি বৃষ্টি হবে"}
+{"id": "241", "partition": "train", "intent": "weather_query", "utt": "বাহিরে কি হচ্ছে"}
+{"id": "249", "partition": "train", "intent": "play_music", "utt": "কিছু হিপহপ বাজাও"}
+{"id": "250", "partition": "test", "intent": "play_music", "utt": "আমি এখন jazz মত অনুভব করছি আপনি কেমন আছেন"}
+{"id": "251", "partition": "dev", "intent": "play_music", "utt": "ওলি এখন ডেথ মেটাল বাজাও"}
+{"id": "252", "partition": "train", "intent": "play_music", "utt": "ডেথ মেটাল এখন"}
+{"id": "254", "partition": "test", "intent": "play_music", "utt": "অলি আমার প্রিয় jazz শিল্পী এর একটি ভাল track বাজান"}
+{"id": "257", "partition": "train", "intent": "play_music", "utt": "ওলি আমার পছন্দের পিয়ানোবাদকের একটা মিউজিক শোনাও"}
+{"id": "265", "partition": "train", "intent": "iot_hue_lightoff", "utt": "অলি শুভ রাত্রি আলো বন্ধ করুন"}
+{"id": "277", "partition": "train", "intent": "weather_query", "utt": "ঢাকার আবহাওয়া কি"}
+{"id": "278", "partition": "train", "intent": "weather_query", "utt": "ঢাকার আবহাওয়া কেমন"}
+{"id": "279", "partition": "test", "intent": "weather_query", "utt": "আজকে ঢাকার পূর্বাভাস কি"}
+{"id": "283", "partition": "train", "intent": "weather_query", "utt": "আপনি কি রবিবার সূর্যের আশা করেন"}
+{"id": "284", "partition": "train", "intent": "weather_query", "utt": "সন্ধ্যায় কি বৃষ্টি হবে"}
+{"id": "285", "partition": "train", "intent": "weather_query", "utt": "আগামীকাল কি আবহাওয়া ঝড়ো থাকবে"}
+{"id": "296", "partition": "test", "intent": "play_music", "utt": "আসিফের প্লেলিস্ট চালাও"}
+{"id": "297", "partition": "test", "intent": "play_music", "utt": "কোল্ডপ্লের গানগুলো শাফেল কর"}
+{"id": "299", "partition": "test", "intent": "weather_query", "utt": "আবহাওয়া কি"}
+{"id": "300", "partition": "train", "intent": "weather_query", "utt": "আজকের পূর্বাভাস কি"}
+{"id": "301", "partition": "train", "intent": "weather_query", "utt": "আবহাওয়া কেমন"}
+{"id": "318", "partition": "dev", "intent": "weather_query", "utt": "আগামীকাল কি বৃষ্টি হতে চলেছে"}
+{"id": "319", "partition": "test", "intent": "weather_query", "utt": "এখন থেকে দুই দিনের মধ্যে নাগপুর আবহাওয়া আমাকে বলুন"}
+{"id": "320", "partition": "train", "intent": "weather_query", "utt": "আমি কি আগামীকাল একটা ছাতা পাব"}
+{"id": "325", "partition": "train", "intent": "weather_query", "utt": "সুখী"}
+{"id": "326", "partition": "train", "intent": "weather_query", "utt": "সন্ধ্যা"}
+{"id": "327", "partition": "train", "intent": "weather_query", "utt": "রবিবার"}
+{"id": "335", "partition": "train", "intent": "weather_query", "utt": "আমি রাজশাহীর আবহাওয়া জানতে চাই"}
+{"id": "336", "partition": "train", "intent": "weather_query", "utt": "কুমিল্লায় কি তুষারপাত হচ্ছে"}
+{"id": "343", "partition": "train", "intent": "weather_query", "utt": "আগামীকাল আবহাওয়া কেমন হবে"}
+{"id": "345", "partition": "dev", "intent": "weather_query", "utt": "আগামীকালের তাপমাত্রা কেমন থাকবে"}
+{"id": "346", "partition": "dev", "intent": "weather_query", "utt": "আগামীকালের আবহাওয়ার গণনা পূর্বাভাস কি"}
+{"id": "347", "partition": "train", "intent": "weather_query", "utt": "আগামীকালের আবহাওয়ার পূর্বাভাস কি"}
+{"id": "349", "partition": "train", "intent": "weather_query", "utt": "আগামীকাল কি তুষারপাত হবে"}
+{"id": "361", "partition": "train", "intent": "play_music", "utt": "আধুনিক বাংলা মিউজিক থেকে কফি হাউজ চালান"}
+{"id": "363", "partition": "train", "intent": "play_music", "utt": "আমার প্লেলিস্ট থেকে যেকোন একটা গান বাজাও"}
+{"id": "368", "partition": "dev", "intent": "weather_query", "utt": "চট্টগ্রামের আবহাওয়া কেমন"}
+{"id": "369", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বাতিটি নিভাও"}
+{"id": "370", "partition": "train", "intent": "iot_hue_lightoff", "utt": "আমি আলো বন্ধ করতে চাই আপনি কি আমার জন্য এটি করতে পারেন"}
+{"id": "374", "partition": "train", "intent": "weather_query", "utt": "আমাকে বলুন আবহাওয়া সম্পর্কে এগুলি কি সত্য"}
+{"id": "375", "partition": "dev", "intent": "weather_query", "utt": "বগুড়া কি এখন রোদ আছে"}
+{"id": "380", "partition": "train", "intent": "play_music", "utt": "জেমসের পদ্ম পাতার জল বাজাও"}
+{"id": "381", "partition": "train", "intent": "play_music", "utt": "আমার মিউজিক অ্যাপটি ওপেন করে আর্কের সুইটি গানটি বাজাও"}
+{"id": "382", "partition": "train", "intent": "play_music", "utt": "বিরক্ত হয়ে গান গেম খেলুন"}
+{"id": "383", "partition": "train", "intent": "iot_hue_lightoff", "utt": "গ্যারেজের আলো বন্ধ করুন"}
+{"id": "396", "partition": "train", "intent": "play_music", "utt": "জেমসের তোর প্রেমেতে অন্ধ হলাম বাজান"}
+{"id": "401", "partition": "train", "intent": "play_music", "utt": "সঙ্গীত দয়া করে"}
+{"id": "416", "partition": "train", "intent": "alarm_set", "utt": "আমার জন্য সকাল আটটার একটি অ্যালার্ম সেট করুন"}
+{"id": "417", "partition": "train", "intent": "alarm_set", "utt": "বিকাল চারটার একটি alarm তৈরি করুন"}
+{"id": "418", "partition": "train", "intent": "alarm_set", "utt": "সকাল পৌনে নয়টা জন্য আমাকে ঘুম থেকে উঠার অ্যালার্ম দিন"}
+{"id": "427", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বসার ঘরের আলো বন্ধ করুন"}
+{"id": "428", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বেডরুমের আলো বন্ধ করুন"}
+{"id": "429", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বাথরুম বন্ধ আলো"}
+{"id": "431", "partition": "dev", "intent": "weather_query", "utt": "শুক্রবার আবহাওয়া কেমন থাকবে"}
+{"id": "436", "partition": "train", "intent": "play_music", "utt": "খারাপ ধর্ম ফোল্ডার খেলা"}
+{"id": "446", "partition": "train", "intent": "play_music", "utt": "শিরনামহীন চালাও"}
+{"id": "447", "partition": "train", "intent": "play_music", "utt": "পুরানো দিনের ক্রিসমাস গান বাজাও"}
+{"id": "461", "partition": "train", "intent": "play_music", "utt": "আমি ক্লাসিক্যাল গান শুনতে চাই"}
+{"id": "462", "partition": "train", "intent": "play_music", "utt": "আমি জ্যাজ শুনতে চাই"}
+{"id": "469", "partition": "train", "intent": "iot_hue_lightoff", "utt": "আলো বন্ধ করুন"}
+{"id": "470", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বাতি বন্ধ করুন"}
+{"id": "529", "partition": "train", "intent": "iot_hue_lightoff", "utt": "সুইচ অফ করে"}
+{"id": "530", "partition": "train", "intent": "iot_hue_lightoff", "utt": "দূরবর্তী সেন্সর দ্বারা"}
+{"id": "533", "partition": "test", "intent": "alarm_set", "utt": "সকাল নয়টার জন্য একটি অ্যালার্ম সেট করুন"}
+{"id": "534", "partition": "dev", "intent": "alarm_set", "utt": "সকাল দশটার জন্য ঘুম থেকে ওঠার কল সেট করুন"}
+{"id": "535", "partition": "train", "intent": "alarm_set", "utt": "আমার একটা মনে করানো অ্যালার্ম দরকার"}
+{"id": "536", "partition": "dev", "intent": "alarm_set", "utt": "দুপুর তিনটা এর জন্য একটি অ্যালার্ম তৈরি করুন। মি"}
+{"id": "537", "partition": "train", "intent": "alarm_set", "utt": "সকাল নয়টার জন্য একটি অ্যালার্ম চালু করুন"}
+{"id": "538", "partition": "dev", "intent": "alarm_set", "utt": "দুপুর একটার অ্যালার্ম সেট করুন"}
+{"id": "553", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বেডরুমের আলো নিভিয়ে দাও"}
+{"id": "554", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বসার ঘরে আলো বন্ধ করুন"}
+{"id": "579", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বারান্দায় একটি আলো নিভিয়ে দাও"}
+{"id": "580", "partition": "train", "intent": "iot_hue_lightoff", "utt": "দয়া করে লাইট বন্ধ করুন"}
+{"id": "581", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বাতি নিভিয়ে দাও"}
+{"id": "601", "partition": "dev", "intent": "alarm_set", "utt": "এলার্ম শুরু করুন"}
+{"id": "602", "partition": "train", "intent": "alarm_set", "utt": "শুরু করতে অ্যালার্ম সেট করুন"}
+{"id": "603", "partition": "train", "intent": "alarm_set", "utt": "মধ্যরাতে শুরু করতে অ্যালার্ম পরিবর্তন করুন"}
+{"id": "610", "partition": "dev", "intent": "alarm_set", "utt": "আমি দয়া করে আগামীকাল সকাল ছয়টায় উঠতে চাই"}
+{"id": "611", "partition": "train", "intent": "alarm_set", "utt": "পরের দিন সকাল সাতটা পর্যন্ত অ্যালার্ম সেট করুন"}
+{"id": "612", "partition": "test", "intent": "alarm_set", "utt": "অনুগ্রহ করে পরের শনিবার সকাল আটটায় ঘুম থেকে ওঠার অ্যালার্ম বাজান"}
+{"id": "651", "partition": "test", "intent": "iot_hue_lightoff", "utt": "রুমের আলো বন্ধ করুন"}
+{"id": "652", "partition": "train", "intent": "iot_hue_lightoff", "utt": "নিয়ন্ত্রণ আলোগুলি ঘরের আলো বন্ধ করে দাও"}
+{"id": "721", "partition": "train", "intent": "alarm_set", "utt": "আগামীকাল ভোর চারটার সময় একটি অ্যালার্ম তৈরি করুন"}
+{"id": "722", "partition": "train", "intent": "alarm_set", "utt": "পাঁচ ঘন্টা পর আমাকে জাগানোর জন্য একটি অ্যালার্ম করুন"}
+{"id": "723", "partition": "train", "intent": "alarm_set", "utt": "তিন ঘন্টা পরে আমাকে জাগানোর জন্য একটি অ্যালার্ম নির্ধারণ করুন"}
+{"id": "730", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বাতিগুলো বন্ধ করুন"}
+{"id": "872", "partition": "train", "intent": "iot_hue_lightoff", "utt": "শোবার ঘরের আলো নিভিয়ে দাও"}
+{"id": "873", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বেডরুমের আলো বন্ধ করুন"}
+{"id": "874", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বসার ঘরে আলো বন্ধ করুন"}
+{"id": "884", "partition": "test", "intent": "alarm_set", "utt": "সকাল আটটার জন্য অ্যালার্ম সেট করুন"}
+{"id": "885", "partition": "dev", "intent": "alarm_set", "utt": "সকাল আটটার অ্যালার্ম সেট করুন"}
+{"id": "914", "partition": "test", "intent": "iot_hue_lightoff", "utt": "দয়া করে আলো বন্ধ করুন"}
+{"id": "915", "partition": "train", "intent": "iot_hue_lightoff", "utt": "আমার রুমের আলো নিভিয়ে দাও"}
+{"id": "939", "partition": "test", "intent": "alarm_set", "utt": "সকাল সাতটার জন্য আমার অ্যালার্ম সেট কর"}
+{"id": "940", "partition": "test", "intent": "alarm_set", "utt": "আমার সকালের অ্যালার্ম চালু কর"}
+{"id": "941", "partition": "train", "intent": "alarm_set", "utt": "আমার অ্যালার্ম সেট করুন"}
+{"id": "955", "partition": "train", "intent": "alarm_set", "utt": "সকাল পাঁচটার সময় জন্য অ্যালার্ম সেট করুন"}
+{"id": "956", "partition": "train", "intent": "alarm_set", "utt": "আগামীকাল সকাল সাড়ে ছয়টার জন্য আমার অ্যালার্ম সেট কর"}
+{"id": "957", "partition": "train", "intent": "alarm_set", "utt": "আমি ছয়টার জন্য অ্যালার্ম সেট করতে চাই"}
+{"id": "977", "partition": "train", "intent": "iot_hue_lightoff", "utt": "আপনি কি দয়া করে এই ঘরের আলো নিভিয়ে দিতে পারেন"}
+{"id": "978", "partition": "train", "intent": "iot_hue_lightoff", "utt": "দয়া করে আলো বন্ধ করুন"}
+{"id": "997", "partition": "test", "intent": "iot_hue_lightoff", "utt": "বসার ঘরের আলো নিভিয়ে দাও"}
+{"id": "998", "partition": "train", "intent": "iot_hue_lightoff", "utt": "এই ঘরের আলো নিভিয়ে দাও"}
+{"id": "1132", "partition": "train", "intent": "alarm_set", "utt": "এলার্ম লাগান"}
+{"id": "1133", "partition": "train", "intent": "alarm_set", "utt": "সাড়ে পাঁচটায় অ্যালার্ম সেট করুন"}
+{"id": "1134", "partition": "train", "intent": "alarm_set", "utt": "সকাল পাঁচটায় alarm রাখুন"}
+{"id": "1154", "partition": "train", "intent": "iot_hue_lightoff", "utt": "রান্না ঘরের আলো বন্ধ করুন"}
+{"id": "1155", "partition": "train", "intent": "iot_hue_lightoff", "utt": "বসার ঘরে আলো বন্ধ করুন"}
+{"id": "1376", "partition": "train", "intent": "iot_hue_lightoff", "utt": "দয়া করে বাথরুমের আলো নিভিয়ে দিন"}
+{"id": "1624", "partition": "train", "intent": "alarm_set", "utt": "সময় সেট করুন"}
+{"id": "1626", "partition": "train", "intent": "alarm_set", "utt": "অ্যালার্ম টোন সেট করুন"}
+{"id": "1719", "partition": "test", "intent": "alarm_set", "utt": "শুধুমাত্র সোমবার সকাল ছয়টার অ্যালার্ম সেট করুন"}
+{"id": "1720", "partition": "train", "intent": "alarm_set", "utt": "মার্চ মাসের প্রতিটি মঙ্গলবার সকাল আটটায় অ্যালার্ম সেট করুন"}
+{"id": "1945", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "বাতিটি নিভাও"}
+{"id": "2187", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "তুমি কি আমার বসার ঘরের আলো নিভিয়ে দিতে পারো"}
+{"id": "2246", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "পায়খানার আলো বন্ধ করুন"}
+{"id": "2464", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "olly আলোগুলি বন্ধ কর"}
+{"id": "2600", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "আমার বিছানা বাতি বন্ধ করুন দয়া করে"}
+{"id": "2710", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "বিদ্যুৎ প্রবাহ বন্ধ করুন"}
+{"id": "3094", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "আলো বন্ধ করে দাও"}
+{"id": "3201", "partition": "train", "intent": "calendar_set", "utt": "অন্য কিছু হলে আমাকে মনে করিয়ে দিন"}
+{"id": "3212", "partition": "test", "intent": "calendar_set", "utt": "তখন আমাকে কিছু করতে সকালে মনে করিয়ে দিন"}
+{"id": "3600", "partition": "test", "intent": "calendar_set", "utt": "আমাকে দশ মিনিট পর মনে করাও"}
+{"id": "3601", "partition": "train", "intent": "calendar_set", "utt": "দুপুর একটা এ আমাকে মনে করিয়ে দিন মি"}
+{"id": "4539", "partition": "train", "intent": "email_sendemail", "utt": "আমি চাইনি যে আপনি সেই বার্তাটি পাঠান তবুও যতক্ষণ না আমি পাঠাতে বলি ততক্ষণ অপেক্ষা করুন"}
+{"id": "4589", "partition": "test", "intent": "calendar_set", "utt": "খেলার জন্য একটি নোটিফিকেশন সেট করুন"}
+{"id": "4890", "partition": "test", "intent": "calendar_set", "utt": "বাংলাদেশে আবহাওয়া দুর্যোগ সম্পর্কে নোটিফিকেশন সেট করুন"}
+{"id": "5945", "partition": "train", "intent": "calendar_set", "utt": "আমার বন্ধুকে আগামীকাল এসাইনমেন্ট পেতে মনে করিয়ে দিন"}
+{"id": "6418", "partition": "train", "intent": "calendar_set", "utt": "আমার মিটিং সম্পর্কে রশিদ বিঃদ্রঃ নোট খুলুন"}
+{"id": "6511", "partition": "train", "intent": "calendar_set", "utt": "অনুস্মারক"}
+{"id": "6539", "partition": "test", "intent": "calendar_set", "utt": "আজকে আমার খাদ্যের শুরু হিসাবে চিহ্নিত করুন"}
+{"id": "6540", "partition": "dev", "intent": "calendar_set", "utt": "আজকের দিনটিকে আমার ফাঁকি দেওয়ার দিন হিসাবে চিহ্নিত করা দরকার"}
+{"id": "6725", "partition": "test", "intent": "calendar_set", "utt": "বিকেলের জন্য আমার সময়সূচী সম্পর্কে আমাকে মনে করিয়ে দিন"}
+{"id": "6730", "partition": "train", "intent": "calendar_set", "utt": "বৃহস্পতিবার বিকেলে কাদেরের সাথে একটি চ্যাট নির্ধারণ করুন"}
+{"id": "6732", "partition": "test", "intent": "calendar_set", "utt": "আমার শ্বশুর সাথে রবিবারের মিটিং রিমাইন্ডার যোগ করুন"}
+{"id": "6741", "partition": "dev", "intent": "calendar_set", "utt": "সকাল দশটায় প্রতিদিনের stand-up আমার ক্যালেন্ডারে রাখুন"}
+{"id": "6742", "partition": "train", "intent": "calendar_set", "utt": "শুক্রবার বিকাল তিনটায় সপ্তাহে দু-বার আমার meeting সেট করুন"}
+{"id": "6743", "partition": "train", "intent": "calendar_set", "utt": "ক্যালেন্ডারে সাপ্তাহিক এক পিএম কল যোগ করুন"}
+{"id": "6744", "partition": "test", "intent": "calendar_set", "utt": "আগামীকাল সকাল দশটার জন্য মুনীরা রুবি সাথে দেখা করুন"}
+{"id": "6745", "partition": "train", "intent": "calendar_set", "utt": "আমার ক্যালেন্ডারে প্রতিদিন বিকালে পাঁচটায় কল যোগ করুন।"}
+{"id": "6756", "partition": "train", "intent": "calendar_set", "utt": "পরের সপ্তাহে বই পড়তে মনে করিয়ে দিন"}
+{"id": "6757", "partition": "train", "intent": "calendar_set", "utt": "আগামীকাল সাবরিনাকে কল করার জন্য অনুস্মারক দিন"}
+{"id": "6758", "partition": "train", "intent": "calendar_set", "utt": "আমার অনুস্মারক যোগ করুন নতুন সিনেমা দেখতে আজ রাত নয়টায়"}
+{"id": "6763", "partition": "train", "intent": "calendar_set", "utt": "পরে সেই ইমেল পাঠাতে আমাকে মনে করিয়ে দিন"}
+{"id": "6765", "partition": "train", "intent": "calendar_set", "utt": "আমাকে পরে ফাইলটি পাঠাতে বলুন"}
+{"id": "6766", "partition": "train", "intent": "calendar_set", "utt": "প্রতি সোমবার এবং মঙ্গলবার আমাকে জিমে যেতে মনে করিয়ে দিন"}
+{"id": "6767", "partition": "train", "intent": "calendar_set", "utt": "প্রতি সপ্তাহ কেনাকাটা করতে আমাকে মনে করিয়ে দিন"}
+{"id": "6768", "partition": "train", "intent": "calendar_set", "utt": "প্রত্যেক মাসে ভাড়া মেটাতে আমাকে মনে করান"}
+{"id": "6770", "partition": "train", "intent": "calendar_set", "utt": "শান্তনু রহমান শুভ সাথে একটি মিটিং সেট করুন"}
+{"id": "6771", "partition": "dev", "intent": "calendar_set", "utt": "চেলসির সাথে একটি মিটিং বুক করুন"}
+{"id": "6772", "partition": "train", "intent": "calendar_set", "utt": "আমার ক্যালেন্ডারে একটি ইভেন্ট যোগ করুন"}
+{"id": "6773", "partition": "train", "intent": "calendar_set", "utt": "আমার ক্যালেন্ডারে একটি নতুন ইভেন্ট যোগ করুন"}
+{"id": "6787", "partition": "train", "intent": "calendar_set", "utt": "আগামীকাল সন্ধ্যা ছ-টায় শামীম আক্তারের সাথে একটি মিটিং তৈরি করুন"}
+{"id": "6788", "partition": "train", "intent": "calendar_set", "utt": "সাবরিনার সাথে এই সন্ধ্যায় বৈঠকের জন্য ইভেন্ট যোগ করুন"}
+{"id": "6803", "partition": "train", "intent": "calendar_set", "utt": "এই রবিবার আমাকে আমার দাদীকে ডাকতে মনে করিয়ে দিন"}
+{"id": "6804", "partition": "train", "intent": "calendar_set", "utt": "আমাকে প্রতিদিন রাত একটার আগে ঘুমাতে যাওয়ার কথা মনে করিয়ে দিও"}
+{"id": "6809", "partition": "train", "intent": "calendar_set", "utt": "আমি আমার প্রেমিকের সাথে আগামী সপ্তাহে লীলির বিয়েতে যোগ দেব দয়া করে এটি আমার ক্যালেন্ডারে যোগ করুন"}
+{"id": "6810", "partition": "train", "intent": "calendar_set", "utt": "আপনি কি আমাকে দুই ঘন্টার মধ্যে জিম ক্লাসের কথা মনে করিয়ে দিতে পারেন"}
+{"id": "6811", "partition": "train", "intent": "calendar_set", "utt": "olly আপনি কি আমাকে দু-ঘণ্টার মধ্যে জিম ক্লাসের জন্য মনে করিয়ে দিতে পারবেন"}
+{"id": "6812", "partition": "train", "intent": "calendar_set", "utt": "আমাকে ত্রিশ মিনিট মধ্যে পাস্তা দেখতে মনে করিয়ে দিও"}
+{"id": "6813", "partition": "train", "intent": "calendar_set", "utt": "আপনি কি বৃহস্পতিবার আবর্জনা বার করতে মনে করাতে পারবেন"}
+{"id": "6814", "partition": "train", "intent": "calendar_set", "utt": "olly আমার মায়ের জন্মদিনের এক সপ্তাহ আগে আমাকে মনে করান"}
+{"id": "6821", "partition": "dev", "intent": "calendar_set", "utt": "অলি আমাকে রংপুর পার্কে পিকনিকের কথা মনে করিয়ে দেয়"}
+{"id": "6823", "partition": "dev", "intent": "calendar_set", "utt": "অলি আমি এই সপ্তাহান্তে আউটডোর সিনেমাহল এ যেতে চাই আমাকে মনে করিয়ে দিন"}
+{"id": "6858", "partition": "dev", "intent": "calendar_set", "utt": "নিম্নলিখিত ব্যক্তিদের সাথে ক্যালেন্ডারে নিম্নলিখিত ইভেন্ট সেট আপ করুন"}
+{"id": "6908", "partition": "dev", "intent": "calendar_set", "utt": "আমি প্রতিদিন সকাল ন-টার একটি রিমাইন্ডার চাই"}
+{"id": "6914", "partition": "dev", "intent": "calendar_set", "utt": "প্রতি সোমবার ক্যালেন্ডারে সোমবারের মিটিং রাখুন"}
+{"id": "7177", "partition": "train", "intent": "email_sendemail", "utt": "অনুগ্রহ করে একটি মেইল ​​পাঠান মিস্টার তন্ময় বলেছেন যে আমি তার সাথে দেখা দুই হাজার সতেরো সালের পয়লা ফেব্রুয়ারি বিকাল পাচঁটায় তাঁর সঙ্গে দেখা যাচ্ছি। মি এই অফিস"}
+{"id": "7178", "partition": "train", "intent": "email_sendemail", "utt": "অনুগ্রহ করে রহমান শুভকে অফিসে একটি ভয়েসমেল পাঠান তার সাথে সাতাশে ফেব্রুয়ারীর বিকেল পাঁচটায় মিটিং করার জন্য"}
+{"id": "7793", "partition": "train", "intent": "email_sendemail", "utt": "আজ ব্রাঞ্চ সম্পর্কে সুলেখাকে একটি ইমেল পাঠান"}
+{"id": "8100", "partition": "test", "intent": "email_sendemail", "utt": "আমার সাক্ষাৎকার পুনঃনির্ধারণ করতে ইমেইল করুন"}
+{"id": "8101", "partition": "dev", "intent": "email_sendemail", "utt": "জলি আমার অ্যাপয়েন্টমেন্ট পুনঃনির্ধারণ করতে ইমেল করুন"}
+{"id": "13024", "partition": "dev", "intent": "email_sendemail", "utt": "বন্ধুকে ইমেইল করুন"}
+{"id": "15748", "partition": "train", "intent": "email_sendemail", "utt": "আসমাকে ইমেইল পাঠান যে সে গত বিকেলে বনে ছিল"}
+{"id": "15749", "partition": "train", "intent": "email_sendemail", "utt": "মিনালকে উত্তর দিন যে আমি আমার পথে আছি"}
+{"id": "15750", "partition": "train", "intent": "email_sendemail", "utt": "রোহণকে লিখুন একটি বার্তা লিখুন যে আমার দেরী হবে"}
+{"id": "15755", "partition": "train", "intent": "email_sendemail", "utt": "আমার ভাইকে ইমেইল পাঠাও"}
+{"id": "15756", "partition": "test", "intent": "email_sendemail", "utt": "আমার দলকে ইমেইল করুন"}
+{"id": "15758", "partition": "train", "intent": "email_sendemail", "utt": "হেই জিশান কে ইমেইল করুন আমাদের মিটিং সম্পর্কে"}
+{"id": "15759", "partition": "train", "intent": "email_sendemail", "utt": "দয়া করে অনুস্মারক সহ রাহুলকে ইমেল পাঠান"}
+{"id": "15760", "partition": "train", "intent": "email_sendemail", "utt": "সর্বশেষ সংবাদ সম্পর্কে পায়েলকে ইমেইল করুন"}
+{"id": "15764", "partition": "train", "intent": "email_sendemail", "utt": "আরে দয়া করে শেষ পাপেলের ইমেলের উত্তর দিন"}
+{"id": "15765", "partition": "test", "intent": "email_sendemail", "utt": "পারভেজের ইমেইলের উত্তর দিন"}
+{"id": "15766", "partition": "train", "intent": "email_sendemail", "utt": "আপনি কি অনুগ্রহ করে এই উত্তরটি সজীবকে ফেরৎ পাঠাতে পারেন"}
+{"id": "15768", "partition": "train", "intent": "email_sendemail", "utt": "দিবাকর dibakartoday dot com একটি ইমেইল তৈরি করুন"}
+{"id": "15778", "partition": "dev", "intent": "email_sendemail", "utt": "সাদিয়াকে মিলিয়াকে বলছে ইমেল পাঠান যে আমি দেরি করব দয়া করে রাতের খাবারের জন্য অপেক্ষা করবেন না"}
+{"id": "15779", "partition": "train", "intent": "email_sendemail", "utt": "কনট্রাক্ট প্রোজেক্ট শেষ দয়া করে আমাকে ইনভয়েজ পাঠান এর সাথে মুক্তাকে ইমেইল করুন"}
+{"id": "15780", "partition": "train", "intent": "email_sendemail", "utt": "কনাকে ইমেল করুন আপনি কেমন আছেন আপনি আমাকে শেষ প্রজেক্ট চিয়ার্স টমাসজের আপডেট পাঠাতে পারেন"}
+{"id": "15781", "partition": "train", "intent": "email_sendemail", "utt": "হেই গুগল মোশারফ কে ইমেইল করুন যে আপনি কেমন আছেন আপনি কি আমাকে শেষ প্রকল্প মহানগর এর আপডেটগুলি পাঠাতে পারেন"}
+{"id": "15795", "partition": "dev", "intent": "email_sendemail", "utt": "আপনি সাগরকে একটি ইমেইল পাঠাতে পারেন দয়া করে"}
+{"id": "15796", "partition": "test", "intent": "email_sendemail", "utt": "ইমেল শাবানা"}
+{"id": "15802", "partition": "test", "intent": "email_sendemail", "utt": "জেসনকে একটি ইমেলের উত্তর দিন যে আমি আজ রাতে আসবেন না"}
+{"id": "15803", "partition": "train", "intent": "email_sendemail", "utt": "মায়ের জন্মদিন সম্পর্কে আমার বোনকে ইমেইল করুন স্নেহা পার্কে পার্টির আয়োজন করার বিষয়ে আমাদের চিন্তা করা উচিত"}
+{"id": "15804", "partition": "train", "intent": "email_sendemail", "utt": "জনিকে সফটবল খেলা নিয়ে ইমেইল পাঠাও যে জামাল আমাদের মুখমুখির হওয়ার আগে নাস্তা করা দরকার"}
+{"id": "15805", "partition": "dev", "intent": "email_sendemail", "utt": "রিফাত কে ইমেইল করুন আগামীকাল মিটিং সম্পর্কে রিফাত আমরা কি বিকেলে মিটিং করতে পারি"}
+{"id": "15825", "partition": "test", "intent": "email_sendemail", "utt": "বাবাকে উত্তর দিন লিখুন আমার দেরি হবে"}
+{"id": "15826", "partition": "train", "intent": "email_sendemail", "utt": "সবাইকে উত্তর দিন আমি আমার পথে আছি"}
+{"id": "15827", "partition": "train", "intent": "email_sendemail", "utt": "কন্টাক্ট এ যান এবং তালিকায় একটি নতুন ইমেইল যোগ করুন"}
+{"id": "15828", "partition": "test", "intent": "email_sendemail", "utt": "পরিচিতিগুলিতে যোগ করার জন্য এখানে একটি নতুন ইমেল ঠিকানা রয়েছে"}
+{"id": "15829", "partition": "test", "intent": "email_sendemail", "utt": "যোগাযোগ যান এবং একটি নতুন ইমেল ঠিকানা লিখুন"}
+{"id": "15830", "partition": "train", "intent": "email_sendemail", "utt": "এটা পাঠান"}
+{"id": "15831", "partition": "train", "intent": "email_sendemail", "utt": "একটি নতুন ইমেইল শুরু করুন"}
+{"id": "15832", "partition": "train", "intent": "email_sendemail", "utt": "নিম্নোক্ত কন্ট্যাক্টে একটি ইমেইল পাঠান"}
+{"id": "15833", "partition": "train", "intent": "email_sendemail", "utt": "ইমেইলে যান এবং ম্যাসেজ পাঠান"}
+{"id": "15835", "partition": "train", "intent": "email_sendemail", "utt": "দয়া করে আমার সাম্প্রতিক ইমেইলের উত্তর দিন"}
+{"id": "15836", "partition": "dev", "intent": "email_sendemail", "utt": "আমার অতি সাম্প্রতিক ইমেইল খুলুন এবং উত্তর দিন"}
+{"id": "15840", "partition": "train", "intent": "email_sendemail", "utt": "রতনকে একটি ইমেইল পাঠান"}
+{"id": "15842", "partition": "train", "intent": "email_sendemail", "utt": "একটি ইমেইলে লিখুন প্রাপক আজাদ"}
+{"id": "15846", "partition": "train", "intent": "email_sendemail", "utt": "এটা কিভাবে আমাদের কাছে এসেছে"}
+{"id": "15848", "partition": "train", "intent": "email_sendemail", "utt": "আমার মাকে ইমেইল করুন"}
+{"id": "15858", "partition": "dev", "intent": "email_sendemail", "utt": "ইমেইলের মাধ্যমে এই বিষয়বস্তু পাঠান"}
+{"id": "15861", "partition": "dev", "intent": "email_sendemail", "utt": "মাকে একটি ইমেইল পাঠান বিষয় আবহাওয়া বডি এই সপ্তাহে আবহাওয়া কেমন আছে"}

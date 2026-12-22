@@ -1,0 +1,276 @@
+{"id": "0", "partition": "test", "intent": "alarm_set", "utt": "wake me up at five am this week"}
+{"id": "1", "partition": "train", "intent": "alarm_set", "utt": "wake me up at nine am on friday"}
+{"id": "2", "partition": "train", "intent": "alarm_set", "utt": "set an alarm for two hours from now"}
+{"id": "11", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "turn the lights off please"}
+{"id": "12", "partition": "train", "intent": "iot_hue_lightoff", "utt": "time to sleep"}
+{"id": "13", "partition": "train", "intent": "iot_hue_lightoff", "utt": "time to sleep olly"}
+{"id": "15", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off the light in the bathroom"}
+{"id": "18", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn the lights off in the bedroom"}
+{"id": "19", "partition": "test", "intent": "iot_hue_lightoff", "utt": "olly turn the lights off in the bedroom"}
+{"id": "34", "partition": "train", "intent": "play_music", "utt": "i want to listen arijit singh song once again"}
+{"id": "35", "partition": "train", "intent": "play_music", "utt": "i want to play that music one again"}
+{"id": "66", "partition": "train", "intent": "play_music", "utt": "please play yesterday from beatles"}
+{"id": "67", "partition": "dev", "intent": "play_music", "utt": "i'd like to hear queen's barcelona"}
+{"id": "68", "partition": "dev", "intent": "play_music", "utt": "play me barcelona by queen"}
+{"id": "72", "partition": "train", "intent": "play_music", "utt": "start playing music from favorites"}
+{"id": "73", "partition": "train", "intent": "play_music", "utt": "please play my best music"}
+{"id": "93", "partition": "train", "intent": "alarm_set", "utt": "set an alarm for twelve"}
+{"id": "94", "partition": "train", "intent": "alarm_set", "utt": "set an alarm forty minutes from now"}
+{"id": "95", "partition": "train", "intent": "alarm_set", "utt": "set alarm for eight every weekday"}
+{"id": "96", "partition": "train", "intent": "weather_query", "utt": "is it raining"}
+{"id": "97", "partition": "train", "intent": "weather_query", "utt": "is it going to rain"}
+{"id": "98", "partition": "train", "intent": "weather_query", "utt": "is it currently snowing"}
+{"id": "99", "partition": "dev", "intent": "weather_query", "utt": "what's the weeks forecast"}
+{"id": "100", "partition": "test", "intent": "weather_query", "utt": "what's the week's forecast"}
+{"id": "101", "partition": "train", "intent": "weather_query", "utt": "what's this weeks weather"}
+{"id": "102", "partition": "test", "intent": "weather_query", "utt": "what's this week's weather"}
+{"id": "103", "partition": "test", "intent": "weather_query", "utt": "tell me the weather this week"}
+{"id": "107", "partition": "dev", "intent": "play_music", "utt": "play hurts like heaven"}
+{"id": "108", "partition": "train", "intent": "play_music", "utt": "play a song i like"}
+{"id": "109", "partition": "dev", "intent": "play_music", "utt": "put on cannibal queen"}
+{"id": "110", "partition": "train", "intent": "play_music", "utt": "play daft punk"}
+{"id": "111", "partition": "train", "intent": "play_music", "utt": "put on some coldplay"}
+{"id": "112", "partition": "dev", "intent": "play_music", "utt": "play some david bowie"}
+{"id": "139", "partition": "train", "intent": "play_music", "utt": "play my jazz playlist"}
+{"id": "140", "partition": "train", "intent": "play_music", "utt": "start my jazz playlist"}
+{"id": "141", "partition": "train", "intent": "play_music", "utt": "play my favorite playlist"}
+{"id": "146", "partition": "train", "intent": "play_music", "utt": "can you play some jazz"}
+{"id": "147", "partition": "dev", "intent": "play_music", "utt": "i like to listen to jazz"}
+{"id": "148", "partition": "dev", "intent": "play_music", "utt": "olly i like to listen to jazz"}
+{"id": "151", "partition": "test", "intent": "play_music", "utt": "play it again please"}
+{"id": "172", "partition": "train", "intent": "alarm_set", "utt": "set alarm at ten am"}
+{"id": "173", "partition": "dev", "intent": "alarm_set", "utt": "set alarm tomorrow at six am"}
+{"id": "174", "partition": "test", "intent": "alarm_set", "utt": "set wake up thursday seven am"}
+{"id": "179", "partition": "train", "intent": "weather_query", "utt": "tell me the weather"}
+{"id": "180", "partition": "train", "intent": "weather_query", "utt": "what is the weather now"}
+{"id": "181", "partition": "train", "intent": "weather_query", "utt": "is it raining now"}
+{"id": "182", "partition": "test", "intent": "play_music", "utt": "play my rock playlist"}
+{"id": "183", "partition": "train", "intent": "play_music", "utt": "turn on my michael jackson playlist"}
+{"id": "184", "partition": "train", "intent": "play_music", "utt": "play michael jackson from my playlist"}
+{"id": "185", "partition": "test", "intent": "play_music", "utt": "turn on my playlist and play third song in the queue"}
+{"id": "186", "partition": "train", "intent": "play_music", "utt": "play last song from my favorite playlist"}
+{"id": "206", "partition": "train", "intent": "weather_query", "utt": "how's the weather like in beijing"}
+{"id": "207", "partition": "train", "intent": "weather_query", "utt": "tell me the weather in shanghai"}
+{"id": "216", "partition": "test", "intent": "weather_query", "utt": "how is the weather like today"}
+{"id": "217", "partition": "dev", "intent": "weather_query", "utt": "is it raining outside"}
+{"id": "218", "partition": "train", "intent": "weather_query", "utt": "is it raining outside olly"}
+{"id": "219", "partition": "test", "intent": "weather_query", "utt": "should i bring an umbrella tomorrow"}
+{"id": "220", "partition": "test", "intent": "play_music", "utt": "play music from my rock list"}
+{"id": "224", "partition": "train", "intent": "iot_hue_lightoff", "utt": "olly lights off"}
+{"id": "225", "partition": "train", "intent": "iot_hue_lightoff", "utt": "lights off"}
+{"id": "232", "partition": "dev", "intent": "alarm_set", "utt": "set an alarm at six in the morning"}
+{"id": "233", "partition": "train", "intent": "alarm_set", "utt": "set an alarm for four in the afternoon"}
+{"id": "234", "partition": "train", "intent": "alarm_set", "utt": "olly alert me at three p. m. to go to the concert"}
+{"id": "235", "partition": "train", "intent": "alarm_set", "utt": "alert me at three p. m. to go to the concert"}
+{"id": "239", "partition": "train", "intent": "weather_query", "utt": "is it raining in barcelona"}
+{"id": "240", "partition": "train", "intent": "weather_query", "utt": "will it rain today"}
+{"id": "241", "partition": "train", "intent": "weather_query", "utt": "what's going on outside"}
+{"id": "249", "partition": "train", "intent": "play_music", "utt": "play me some hihop"}
+{"id": "250", "partition": "test", "intent": "play_music", "utt": "i feel like jazz right now how about you"}
+{"id": "251", "partition": "dev", "intent": "play_music", "utt": "olly death metal now"}
+{"id": "252", "partition": "train", "intent": "play_music", "utt": "death metal now"}
+{"id": "254", "partition": "test", "intent": "play_music", "utt": "olly play a good track from my favorite jazz player"}
+{"id": "257", "partition": "train", "intent": "play_music", "utt": "olly play music from my favorite pianist"}
+{"id": "265", "partition": "train", "intent": "iot_hue_lightoff", "utt": "olly good night lights off"}
+{"id": "277", "partition": "train", "intent": "weather_query", "utt": "what is the weather in paris"}
+{"id": "278", "partition": "train", "intent": "weather_query", "utt": "what is the weather like in toronto"}
+{"id": "279", "partition": "test", "intent": "weather_query", "utt": "what is today's forecast for berlin"}
+{"id": "283", "partition": "train", "intent": "weather_query", "utt": "do you expect sun on sunday"}
+{"id": "284", "partition": "train", "intent": "weather_query", "utt": "is it going to rain in the evening"}
+{"id": "285", "partition": "train", "intent": "weather_query", "utt": "is it going to be windy tomorrow"}
+{"id": "296", "partition": "test", "intent": "play_music", "utt": "play a nirvana playlist"}
+{"id": "297", "partition": "test", "intent": "play_music", "utt": "shuffle songs by coldplay"}
+{"id": "299", "partition": "test", "intent": "weather_query", "utt": "what is the weather"}
+{"id": "300", "partition": "train", "intent": "weather_query", "utt": "what is the forecast for today"}
+{"id": "301", "partition": "train", "intent": "weather_query", "utt": "what is the weather like"}
+{"id": "318", "partition": "dev", "intent": "weather_query", "utt": "is it going to rain tomorrow"}
+{"id": "319", "partition": "test", "intent": "weather_query", "utt": "tell me the weather in barcelona in two days from now"}
+{"id": "320", "partition": "train", "intent": "weather_query", "utt": "shall i get an umbrella tomorrow"}
+{"id": "325", "partition": "train", "intent": "weather_query", "utt": "happy"}
+{"id": "326", "partition": "train", "intent": "weather_query", "utt": "evening"}
+{"id": "327", "partition": "train", "intent": "weather_query", "utt": "sunday"}
+{"id": "335", "partition": "train", "intent": "weather_query", "utt": "i wish to know the weather in s. f."}
+{"id": "336", "partition": "train", "intent": "weather_query", "utt": "is it snowing in california"}
+{"id": "343", "partition": "train", "intent": "weather_query", "utt": "how will be the weather tomorrow"}
+{"id": "345", "partition": "dev", "intent": "weather_query", "utt": "what will be the temperature out there tomorrow"}
+{"id": "346", "partition": "dev", "intent": "weather_query", "utt": "what is tomorrows weather predictions"}
+{"id": "347", "partition": "train", "intent": "weather_query", "utt": "what is tomorrow's weather predictions"}
+{"id": "349", "partition": "train", "intent": "weather_query", "utt": "will there be snow tomorrow"}
+{"id": "361", "partition": "train", "intent": "play_music", "utt": "play the track eight from google play music"}
+{"id": "363", "partition": "train", "intent": "play_music", "utt": "play a song randomly from my playlist"}
+{"id": "368", "partition": "dev", "intent": "weather_query", "utt": "what's the weather like in new york city"}
+{"id": "369", "partition": "test", "intent": "iot_hue_lightoff", "utt": "switch off the lights"}
+{"id": "370", "partition": "train", "intent": "iot_hue_lightoff", "utt": "i want the light switched off can you do it for me"}
+{"id": "374", "partition": "train", "intent": "weather_query", "utt": "tell me if the following is true about the weather"}
+{"id": "375", "partition": "dev", "intent": "weather_query", "utt": "is it sunny in gonbad now"}
+{"id": "380", "partition": "train", "intent": "play_music", "utt": "please play games by disturbed"}
+{"id": "381", "partition": "train", "intent": "play_music", "utt": "please open my music application and play games by disturbed"}
+{"id": "382", "partition": "train", "intent": "play_music", "utt": "please play the song games by disturbed"}
+{"id": "383", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off the garage light"}
+{"id": "396", "partition": "train", "intent": "play_music", "utt": "play why do you sing by kirk franklin"}
+{"id": "401", "partition": "train", "intent": "play_music", "utt": "music please"}
+{"id": "416", "partition": "train", "intent": "alarm_set", "utt": "set an alarm for me at eight am"}
+{"id": "417", "partition": "train", "intent": "alarm_set", "utt": "make an alarm for four p. m."}
+{"id": "418", "partition": "train", "intent": "alarm_set", "utt": "make me a wake up alarm for eight forty five am"}
+{"id": "427", "partition": "test", "intent": "iot_hue_lightoff", "utt": "turn off the lights in the bathroom"}
+{"id": "428", "partition": "test", "intent": "iot_hue_lightoff", "utt": "turn off the bathroom lights"}
+{"id": "429", "partition": "train", "intent": "iot_hue_lightoff", "utt": "lights off bathroom"}
+{"id": "431", "partition": "dev", "intent": "weather_query", "utt": "what's the weather like on friday"}
+{"id": "436", "partition": "train", "intent": "play_music", "utt": "play bad religion folder"}
+{"id": "446", "partition": "train", "intent": "play_music", "utt": "play metallica"}
+{"id": "447", "partition": "train", "intent": "play_music", "utt": "play old-fashioned christmas music"}
+{"id": "461", "partition": "train", "intent": "play_music", "utt": "i want to listen classical music"}
+{"id": "462", "partition": "train", "intent": "play_music", "utt": "i want to listen jazz"}
+{"id": "469", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off light"}
+{"id": "470", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off lamp"}
+{"id": "529", "partition": "train", "intent": "iot_hue_lightoff", "utt": "by switch off"}
+{"id": "530", "partition": "train", "intent": "iot_hue_lightoff", "utt": "by remote sensor"}
+{"id": "533", "partition": "test", "intent": "alarm_set", "utt": "set an alarm for nine am"}
+{"id": "534", "partition": "dev", "intent": "alarm_set", "utt": "set a wake up call for ten am"}
+{"id": "535", "partition": "train", "intent": "alarm_set", "utt": "i need a reminder alarm at one"}
+{"id": "536", "partition": "dev", "intent": "alarm_set", "utt": "make an alarm for three p. m."}
+{"id": "537", "partition": "train", "intent": "alarm_set", "utt": "turn on an alarm for nine am"}
+{"id": "538", "partition": "dev", "intent": "alarm_set", "utt": "set an alarm for one p. m."}
+{"id": "553", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn the lights off in the living room"}
+{"id": "554", "partition": "train", "intent": "iot_hue_lightoff", "utt": "please set the lights off in the living room"}
+{"id": "579", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off one light on porch"}
+{"id": "580", "partition": "train", "intent": "iot_hue_lightoff", "utt": "please turn off the light"}
+{"id": "581", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn the lamp off"}
+{"id": "601", "partition": "dev", "intent": "alarm_set", "utt": "start alarm"}
+{"id": "602", "partition": "train", "intent": "alarm_set", "utt": "set alarm to begin"}
+{"id": "603", "partition": "train", "intent": "alarm_set", "utt": "change alarm to start at midnight"}
+{"id": "610", "partition": "dev", "intent": "alarm_set", "utt": "i want to wake up at six am tomorrow please"}
+{"id": "611", "partition": "train", "intent": "alarm_set", "utt": "please set the alarm for next morning to seven am"}
+{"id": "612", "partition": "test", "intent": "alarm_set", "utt": "please ring the wake up alarm at eight am next saturday"}
+{"id": "651", "partition": "test", "intent": "iot_hue_lightoff", "utt": "turn off room lights"}
+{"id": "652", "partition": "train", "intent": "iot_hue_lightoff", "utt": "control lights turn off room lights"}
+{"id": "721", "partition": "train", "intent": "alarm_set", "utt": "create an alarm at four o'clock tomorrow morning"}
+{"id": "722", "partition": "train", "intent": "alarm_set", "utt": "make an alarm to wake me up after five hours"}
+{"id": "723", "partition": "train", "intent": "alarm_set", "utt": "schedule an alarm to wake me up after three hours"}
+{"id": "730", "partition": "test", "intent": "iot_hue_lightoff", "utt": "turn the lights off"}
+{"id": "872", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off light in bedroom"}
+{"id": "873", "partition": "train", "intent": "iot_hue_lightoff", "utt": "shutoff light in the kitchen"}
+{"id": "874", "partition": "train", "intent": "iot_hue_lightoff", "utt": "switch the light off in bedroom"}
+{"id": "884", "partition": "test", "intent": "alarm_set", "utt": "set alarm for eight am"}
+{"id": "885", "partition": "dev", "intent": "alarm_set", "utt": "alarm set eight am"}
+{"id": "914", "partition": "test", "intent": "iot_hue_lightoff", "utt": "please turn lights off"}
+{"id": "915", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn the lights off to my room"}
+{"id": "939", "partition": "test", "intent": "alarm_set", "utt": "set my alarm for seven am"}
+{"id": "940", "partition": "test", "intent": "alarm_set", "utt": "turn my morning alarm on"}
+{"id": "941", "partition": "train", "intent": "alarm_set", "utt": "set my alarm please"}
+{"id": "955", "partition": "train", "intent": "alarm_set", "utt": "set the alarm for five o'clock in the morning"}
+{"id": "956", "partition": "train", "intent": "alarm_set", "utt": "set my alarm for six thirty in the morning tomorrow"}
+{"id": "957", "partition": "train", "intent": "alarm_set", "utt": "i want the alarm set for six"}
+{"id": "977", "partition": "train", "intent": "iot_hue_lightoff", "utt": "can you please turn off the lights in this room"}
+{"id": "978", "partition": "train", "intent": "iot_hue_lightoff", "utt": "please shut the lights"}
+{"id": "997", "partition": "test", "intent": "iot_hue_lightoff", "utt": "turn the living room's light off"}
+{"id": "998", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn this room light off"}
+{"id": "1132", "partition": "train", "intent": "alarm_set", "utt": "put alarm on"}
+{"id": "1133", "partition": "train", "intent": "alarm_set", "utt": "set alarm at five thirty am"}
+{"id": "1134", "partition": "train", "intent": "alarm_set", "utt": "place alarm at five o'clock morning"}
+{"id": "1154", "partition": "train", "intent": "iot_hue_lightoff", "utt": "shut off the lights in the kitchen"}
+{"id": "1155", "partition": "train", "intent": "iot_hue_lightoff", "utt": "turn off the lights in the bedroom"}
+{"id": "1376", "partition": "train", "intent": "iot_hue_lightoff", "utt": "please turn off the light of the bathroom"}
+{"id": "1624", "partition": "train", "intent": "alarm_set", "utt": "set the time"}
+{"id": "1626", "partition": "train", "intent": "alarm_set", "utt": "set the alarm tone"}
+{"id": "1719", "partition": "test", "intent": "alarm_set", "utt": "set alarm of only monday morning six am"}
+{"id": "1720", "partition": "train", "intent": "alarm_set", "utt": "set alarm of every tuesday of march month morning eight am"}
+{"id": "1945", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "switch off the light"}
+{"id": "2187", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "can you please turn off the light of my bed room"}
+{"id": "2246", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "turn off the closet light"}
+{"id": "2464", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "olly turn off the lights"}
+{"id": "2600", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "turn off my bedside lamp please"}
+{"id": "2710", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "power off the current"}
+{"id": "3094", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "turn off lighting"}
+{"id": "3201", "partition": "train", "intent": "calendar_set", "utt": "remind me if anything else happens"}
+{"id": "3212", "partition": "test", "intent": "calendar_set", "utt": "remind me to do something then"}
+{"id": "3600", "partition": "test", "intent": "calendar_set", "utt": "remind me after ten minutes"}
+{"id": "3601", "partition": "train", "intent": "calendar_set", "utt": "remind me at one p. m."}
+{"id": "4539", "partition": "train", "intent": "email_sendemail", "utt": "i did not want you to send that text yet wait until i say send"}
+{"id": "4589", "partition": "test", "intent": "calendar_set", "utt": "set a notification for sports game"}
+{"id": "4890", "partition": "test", "intent": "calendar_set", "utt": "set notifications on the current weather disasters in america"}
+{"id": "5945", "partition": "train", "intent": "calendar_set", "utt": "remind my friend to get the assignment tomorrow"}
+{"id": "6418", "partition": "train", "intent": "calendar_set", "utt": "open memo add note about my meeting"}
+{"id": "6511", "partition": "train", "intent": "calendar_set", "utt": "reminders"}
+{"id": "6539", "partition": "test", "intent": "calendar_set", "utt": "mark today as the start of my diet"}
+{"id": "6540", "partition": "dev", "intent": "calendar_set", "utt": "today needs to be marked as my cheat day"}
+{"id": "6725", "partition": "test", "intent": "calendar_set", "utt": "remind me about my schedule for the afternoon"}
+{"id": "6730", "partition": "train", "intent": "calendar_set", "utt": "schedule a chat with adam on thursday afternoon"}
+{"id": "6732", "partition": "test", "intent": "calendar_set", "utt": "add meeting reminder for sunday with my parents in law"}
+{"id": "6741", "partition": "dev", "intent": "calendar_set", "utt": "please put to my calendar daily stand-up to ten am"}
+{"id": "6742", "partition": "train", "intent": "calendar_set", "utt": "set regular bi-weekly meeting on fridays three p. m."}
+{"id": "6743", "partition": "train", "intent": "calendar_set", "utt": "add weekly one p. m. call to calendar"}
+{"id": "6744", "partition": "test", "intent": "calendar_set", "utt": "put meeting with pawel for tomorrow ten am"}
+{"id": "6745", "partition": "train", "intent": "calendar_set", "utt": "add to my calendar daily call at five p. m."}
+{"id": "6756", "partition": "train", "intent": "calendar_set", "utt": "remind me to read book next week"}
+{"id": "6757", "partition": "train", "intent": "calendar_set", "utt": "put reminder to call pawel tomorrow"}
+{"id": "6758", "partition": "train", "intent": "calendar_set", "utt": "add to my reminders to watch new movie today at nine p. m."}
+{"id": "6763", "partition": "train", "intent": "calendar_set", "utt": "remind me to send that email later"}
+{"id": "6765", "partition": "train", "intent": "calendar_set", "utt": "tell me later to file the invoice"}
+{"id": "6766", "partition": "train", "intent": "calendar_set", "utt": "remind me to go to the gym every monday and tuesday"}
+{"id": "6767", "partition": "train", "intent": "calendar_set", "utt": "remind me to go shopping every week"}
+{"id": "6768", "partition": "train", "intent": "calendar_set", "utt": "remind me to pay rent every month"}
+{"id": "6770", "partition": "train", "intent": "calendar_set", "utt": "set a meeting with hongbin"}
+{"id": "6771", "partition": "dev", "intent": "calendar_set", "utt": "book a meeting with chelsea"}
+{"id": "6772", "partition": "train", "intent": "calendar_set", "utt": "add an event to my calendar"}
+{"id": "6773", "partition": "train", "intent": "calendar_set", "utt": "add a new event to my calendar"}
+{"id": "6787", "partition": "train", "intent": "calendar_set", "utt": "create meeting with paul tomorrow at six p. m."}
+{"id": "6788", "partition": "train", "intent": "calendar_set", "utt": "add event for this evening meeting with jake"}
+{"id": "6803", "partition": "train", "intent": "calendar_set", "utt": "remind me to call my grandma this sunday"}
+{"id": "6804", "partition": "train", "intent": "calendar_set", "utt": "remind me to go to bed before one am everyday"}
+{"id": "6809", "partition": "train", "intent": "calendar_set", "utt": "i will attend lily's wedding next week with my boyfriend please add it to my calendar"}
+{"id": "6810", "partition": "train", "intent": "calendar_set", "utt": "can you remind me about the gym class in two hours"}
+{"id": "6811", "partition": "train", "intent": "calendar_set", "utt": "olly can you remind me about the gym class in two hours"}
+{"id": "6812", "partition": "train", "intent": "calendar_set", "utt": "remind me to look at the pasta in thirty minutes"}
+{"id": "6813", "partition": "train", "intent": "calendar_set", "utt": "could you remind me to take the bins out on thursday"}
+{"id": "6814", "partition": "train", "intent": "calendar_set", "utt": "olly remind me my mom's birthday a week before"}
+{"id": "6821", "partition": "dev", "intent": "calendar_set", "utt": "olly remind me about the picnic at regent park"}
+{"id": "6823", "partition": "dev", "intent": "calendar_set", "utt": "olly i want to go to the outdoor movie screening this weekend remind me"}
+{"id": "6858", "partition": "dev", "intent": "calendar_set", "utt": "set up the following event in the calendar with the following people"}
+{"id": "6908", "partition": "dev", "intent": "calendar_set", "utt": "i need a reminder every single day at nine am"}
+{"id": "6914", "partition": "dev", "intent": "calendar_set", "utt": "put monday meeting on calendar every monday"}
+{"id": "7177", "partition": "train", "intent": "email_sendemail", "utt": "please send a mail to mr. richard stating that i going to met him on first of february twenty seventeen at five p. m. at this office"}
+{"id": "7178", "partition": "train", "intent": "email_sendemail", "utt": "please send a voicemail to mr. richard office about meting him on first of february twenty seventeen at five p. m."}
+{"id": "7793", "partition": "train", "intent": "email_sendemail", "utt": "send an email to sarah about brunch today"}
+{"id": "8100", "partition": "test", "intent": "email_sendemail", "utt": "email my appointments to reschedule"}
+{"id": "8101", "partition": "dev", "intent": "email_sendemail", "utt": "olly email my appointments to reschedule"}
+{"id": "13024", "partition": "dev", "intent": "email_sendemail", "utt": "email friend"}
+{"id": "15748", "partition": "train", "intent": "email_sendemail", "utt": "send email to martha saying last evening was wild"}
+{"id": "15749", "partition": "train", "intent": "email_sendemail", "utt": "reply to patrick that i am on my way"}
+{"id": "15750", "partition": "train", "intent": "email_sendemail", "utt": "drop a message to jan write i will be late"}
+{"id": "15755", "partition": "train", "intent": "email_sendemail", "utt": "send email to my brother"}
+{"id": "15756", "partition": "test", "intent": "email_sendemail", "utt": "please email my team"}
+{"id": "15758", "partition": "train", "intent": "email_sendemail", "utt": "hey email jan about our meeting"}
+{"id": "15759", "partition": "train", "intent": "email_sendemail", "utt": "please send email to pawel with reminder"}
+{"id": "15760", "partition": "train", "intent": "email_sendemail", "utt": "email to pawel regarding latest news"}
+{"id": "15764", "partition": "train", "intent": "email_sendemail", "utt": "hey please reply to last pawel's email"}
+{"id": "15765", "partition": "test", "intent": "email_sendemail", "utt": "answer to pawel's email"}
+{"id": "15766", "partition": "train", "intent": "email_sendemail", "utt": "could you please send back to pawel this answer"}
+{"id": "15768", "partition": "train", "intent": "email_sendemail", "utt": "create an email to toby at tobytoday dot com"}
+{"id": "15778", "partition": "dev", "intent": "email_sendemail", "utt": "send email to emilia saying i will be late please don't wait with dinner"}
+{"id": "15779", "partition": "train", "intent": "email_sendemail", "utt": "email to matthew with content project finished send me invoice please"}
+{"id": "15780", "partition": "train", "intent": "email_sendemail", "utt": "email to caroline how are you can you send me updates on last project cheers tomasz"}
+{"id": "15781", "partition": "train", "intent": "email_sendemail", "utt": "hey google email to caroline how are you can you send me updates on last project cheers tomasz"}
+{"id": "15795", "partition": "dev", "intent": "email_sendemail", "utt": "can you send an email to chelsea please"}
+{"id": "15796", "partition": "test", "intent": "email_sendemail", "utt": "email chelsea"}
+{"id": "15802", "partition": "test", "intent": "email_sendemail", "utt": "reply an email to jason that i will not come tonight"}
+{"id": "15803", "partition": "train", "intent": "email_sendemail", "utt": "email my sister about mom's birthday jane we should think about arranging the party at the park"}
+{"id": "15804", "partition": "train", "intent": "email_sendemail", "utt": "email james about the softball game james we need to get some refreshments before heading over"}
+{"id": "15805", "partition": "dev", "intent": "email_sendemail", "utt": "email david about the meeting tomorrow david can we have the meeting in the afternoon"}
+{"id": "15825", "partition": "test", "intent": "email_sendemail", "utt": "reply to dad write i will be late"}
+{"id": "15826", "partition": "train", "intent": "email_sendemail", "utt": "respond to all that i am on my way"}
+{"id": "15827", "partition": "train", "intent": "email_sendemail", "utt": "go to contacts and add a new email to the list"}
+{"id": "15828", "partition": "test", "intent": "email_sendemail", "utt": "here is a new email address to be added to the contacts"}
+{"id": "15829", "partition": "test", "intent": "email_sendemail", "utt": "go to contacts and enter a new email address"}
+{"id": "15830", "partition": "train", "intent": "email_sendemail", "utt": "send that"}
+{"id": "15831", "partition": "train", "intent": "email_sendemail", "utt": "start a new email to"}
+{"id": "15832", "partition": "train", "intent": "email_sendemail", "utt": "send to the contact an email as follows"}
+{"id": "15833", "partition": "train", "intent": "email_sendemail", "utt": "go to email and send message to"}
+{"id": "15835", "partition": "train", "intent": "email_sendemail", "utt": "please reply to my most recent email"}
+{"id": "15836", "partition": "dev", "intent": "email_sendemail", "utt": "open my most recent email and reply"}
+{"id": "15840", "partition": "train", "intent": "email_sendemail", "utt": "send an email to ray"}
+{"id": "15842", "partition": "train", "intent": "email_sendemail", "utt": "write an email recipient ray"}
+{"id": "15846", "partition": "train", "intent": "email_sendemail", "utt": "how it's come to us"}
+{"id": "15848", "partition": "train", "intent": "email_sendemail", "utt": "email my mother"}
+{"id": "15858", "partition": "dev", "intent": "email_sendemail", "utt": "send this content via email"}
+{"id": "15861", "partition": "dev", "intent": "email_sendemail", "utt": "send an email to mom subject weather body what is the weather like there this week"}

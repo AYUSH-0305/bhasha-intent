@@ -1,0 +1,276 @@
+{"id": "0", "partition": "test", "intent": "alarm_set", "utt": "இந்த வாரம் காலை ஐந்து மணிக்கு என்னை எழுப்பு"}
+{"id": "1", "partition": "train", "intent": "alarm_set", "utt": "வெள்ளிக்கிழமை காலை ஒன்பது மணிக்கு என்னை எழுப்புங்கள்"}
+{"id": "2", "partition": "train", "intent": "alarm_set", "utt": "இப்போதிலிருந்து இரண்டு மணிநேரத்திற்கு அலாரத்தை அமைக்கவும்"}
+{"id": "11", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "12", "partition": "train", "intent": "iot_hue_lightoff", "utt": "தூங்குற நேரம்"}
+{"id": "13", "partition": "train", "intent": "iot_hue_lightoff", "utt": "தூங்கற நேரம் மனு"}
+{"id": "15", "partition": "train", "intent": "iot_hue_lightoff", "utt": "குளியலறையில் விளக்கை அணைக்கவும்"}
+{"id": "18", "partition": "train", "intent": "iot_hue_lightoff", "utt": "படுக்கையறையில் விளக்குகளை திரும்ப அணைக்கவும்"}
+{"id": "19", "partition": "test", "intent": "iot_hue_lightoff", "utt": "ஓலி படுக்கையறையில் விளக்குகளை திரும்ப அணைக்கவும்"}
+{"id": "34", "partition": "train", "intent": "play_music", "utt": "ஏ. ஆர். ரஹ்மான் பாடலை மீண்டும் ஒருமுறை கேட்க விரும்புகிறேன்"}
+{"id": "35", "partition": "train", "intent": "play_music", "utt": "நான் மீண்டும் அந்த இசையை இசைக்க விரும்புகிறேன்"}
+{"id": "66", "partition": "train", "intent": "play_music", "utt": "ஏ. ஆர். ரஹுமான் பாடிய தக்க தைய்ய தைய்ய தைய்யா தைய்யா பாடலை போடு"}
+{"id": "67", "partition": "dev", "intent": "play_music", "utt": "ஏ. ஆர். ரஹ்மான் பாடிய முஸ்தப்பா முஸ்தப்பா பாடலை கேட்க விரும்புகிறேன்"}
+{"id": "68", "partition": "dev", "intent": "play_music", "utt": "எனக்கு த லோக்கல் டிரைன் தில் மேரா பிளே பண்ணு"}
+{"id": "72", "partition": "train", "intent": "play_music", "utt": "பிடித்தவற்றிலிருந்து இசையை இயக்கத் தொடங்குங்கள்"}
+{"id": "73", "partition": "train", "intent": "play_music", "utt": "தயவுசெய்து எனது சிறந்த இசையை போடவும்"}
+{"id": "93", "partition": "train", "intent": "alarm_set", "utt": "பன்னிரண்டு மணிக்கு அலாரம் அமைக்கவும்"}
+{"id": "94", "partition": "train", "intent": "alarm_set", "utt": "இப்போதிலிருந்து நாற்பது நிமிடங்களுக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "95", "partition": "train", "intent": "alarm_set", "utt": "ஒவ்வொரு வாரமும் எட்டு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "96", "partition": "train", "intent": "weather_query", "utt": "மழை பெய்கிறதா"}
+{"id": "97", "partition": "train", "intent": "weather_query", "utt": "மழை பெய்யப் போகிறதா"}
+{"id": "98", "partition": "train", "intent": "weather_query", "utt": "தற்போது பனி பொழிகிறதா"}
+{"id": "99", "partition": "dev", "intent": "weather_query", "utt": "வாரங்களின் முன்னறிவிப்பு என்ன"}
+{"id": "100", "partition": "test", "intent": "weather_query", "utt": "வாரத்தின் முன்னறிவிப்பு என்ன"}
+{"id": "101", "partition": "train", "intent": "weather_query", "utt": "இந்த வார வானிலை என்ன"}
+{"id": "102", "partition": "test", "intent": "weather_query", "utt": "இந்த வார வானிலை என்ன"}
+{"id": "103", "partition": "test", "intent": "weather_query", "utt": "இந்த வாரம் வானிலை சொல்லு"}
+{"id": "107", "partition": "dev", "intent": "play_music", "utt": "முஸ்தப்பா முஸ்தப்பா பாடலை போடு"}
+{"id": "108", "partition": "train", "intent": "play_music", "utt": "எனக்குப் பிடித்த பாடலைப் பாடுங்கள்"}
+{"id": "109", "partition": "dev", "intent": "play_music", "utt": "ஆராரிராரோ நன் இங்கே பாட மீது"}
+{"id": "110", "partition": "train", "intent": "play_music", "utt": "த லோக்கல் டிரைன் பிளே பண்ணு"}
+{"id": "111", "partition": "train", "intent": "play_music", "utt": "ஏ. ஆர். ரஹ்மான் இன் சில பாடல்களைப் போடு"}
+{"id": "112", "partition": "dev", "intent": "play_music", "utt": "சில இளையராஜா விளையாடு"}
+{"id": "139", "partition": "train", "intent": "play_music", "utt": "என்னுடைய ஜாஸ் பிளேலிஸ்ட்டை போடு"}
+{"id": "140", "partition": "train", "intent": "play_music", "utt": "எனது ஜாஸ் பிளேலிஸ்ட்டைத் தொடங்கு"}
+{"id": "141", "partition": "train", "intent": "play_music", "utt": "எனக்கு பிடித்த பிளேலிஸ்ட்டை பிலே செய்யுங்கள்"}
+{"id": "146", "partition": "train", "intent": "play_music", "utt": "கொஞ்சம் ஜாஸ் செய்ய முடியுமா"}
+{"id": "147", "partition": "dev", "intent": "play_music", "utt": "ஜாஸ்"}
+{"id": "148", "partition": "dev", "intent": "play_music", "utt": "olly நான் ஜாஸ் கேட்க விரும்புகிறேன்"}
+{"id": "151", "partition": "test", "intent": "play_music", "utt": "தயவுசெய்து மீண்டும் இதை போடவும்"}
+{"id": "172", "partition": "train", "intent": "alarm_set", "utt": "காலை பத்து மணிக்கு அலாரம் அமைக்கவும்"}
+{"id": "173", "partition": "dev", "intent": "alarm_set", "utt": "நாளை காலை ஆறு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "174", "partition": "test", "intent": "alarm_set", "utt": "வியாழக்கிழமை காலை ஏழு மணிக்கு எழுப்புங்கள்"}
+{"id": "179", "partition": "train", "intent": "weather_query", "utt": "வானிலை சொல்லு"}
+{"id": "180", "partition": "train", "intent": "weather_query", "utt": "இப்போது வானிலை என்ன"}
+{"id": "181", "partition": "train", "intent": "weather_query", "utt": "இப்போது மழை பெய்கிறது"}
+{"id": "182", "partition": "test", "intent": "play_music", "utt": "என் ராக் பிளேலிஸ்ட்டை விளையாடு"}
+{"id": "183", "partition": "train", "intent": "play_music", "utt": "என்னுடைய ஏ. ஆர். ரஹ்மான் பிளேலிஸ்ட் ஐப் போடு"}
+{"id": "184", "partition": "train", "intent": "play_music", "utt": "என்னுடைய பிளேலிஸ்ட் இல் இருந்து ஏ. ஆர். ரஹ்மான் பாடலைப் போடு"}
+{"id": "185", "partition": "test", "intent": "play_music", "utt": "என்னுடைய பிளேலிஸ்ட் வரிசையில் மூன்றாவது பாடலைப் போடு"}
+{"id": "186", "partition": "train", "intent": "play_music", "utt": "எனக்கு விருப்பமான playlist இல் இருந்து கடைசி பாடலைப் போடு"}
+{"id": "206", "partition": "train", "intent": "weather_query", "utt": "பெய்ஜிங்கில் வானிலை எப்படி இருக்கிறது"}
+{"id": "207", "partition": "train", "intent": "weather_query", "utt": "கோயமுத்தூர் வானிலையை சொல்லு"}
+{"id": "216", "partition": "test", "intent": "weather_query", "utt": "இன்று வானிலை எப்படி இருக்கிறது"}
+{"id": "217", "partition": "dev", "intent": "weather_query", "utt": "வெளியே மழை பெய்கிறதா"}
+{"id": "218", "partition": "train", "intent": "weather_query", "utt": "மதுரையில் வெளியே மழை பெய்கிறதா"}
+{"id": "219", "partition": "test", "intent": "weather_query", "utt": "நான் நாளை குடை கொண்டு வர வேண்டுமா"}
+{"id": "220", "partition": "test", "intent": "play_music", "utt": "எனது ராக் பட்டியலிலிருந்து இசையை இயக்கு"}
+{"id": "224", "partition": "train", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "225", "partition": "train", "intent": "iot_hue_lightoff", "utt": "விளக்குகள் அணைக்கப்படுகின்றன"}
+{"id": "232", "partition": "dev", "intent": "alarm_set", "utt": "காலை ஆறு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "233", "partition": "train", "intent": "alarm_set", "utt": "மதியம் நான்கு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "234", "partition": "train", "intent": "alarm_set", "utt": "ஓலி கச்சேரிக்கு செல்ல மாலை மூன்று மணிக்கு என்னை எச்சரித்தார்"}
+{"id": "235", "partition": "train", "intent": "alarm_set", "utt": "மதியம் மூன்று மணிக்கு என்னை கச்சேரிக்கு செல்வதற்கு எச்சரிக்கவும்"}
+{"id": "239", "partition": "train", "intent": "weather_query", "utt": "டெல்லி மழை பெய்கிறது"}
+{"id": "240", "partition": "train", "intent": "weather_query", "utt": "இன்று மழை பெய்யுமா"}
+{"id": "241", "partition": "train", "intent": "weather_query", "utt": "வெளியே என்ன நடக்கிறது"}
+{"id": "249", "partition": "train", "intent": "play_music", "utt": "எனக்கு சில ஹிப்ஹாப் பிளே பண்ணு"}
+{"id": "250", "partition": "test", "intent": "play_music", "utt": "நான் இப்போது ஜாஸ் போல் உணர்கிறேன்"}
+{"id": "251", "partition": "dev", "intent": "play_music", "utt": "ஒல்லி டெத் உலோகம் இப்போது"}
+{"id": "252", "partition": "train", "intent": "play_music", "utt": "இப்போது மரண உலோகம்"}
+{"id": "254", "partition": "test", "intent": "play_music", "utt": "எனக்குப் பிடித்த பேரிலைச்சலுள்ள நிகழ்ச்சி பிளேயரில் இருந்து ஒல்லி ஒரு நல்ல ட்ராக்கை வாசிக்கிறேன்"}
+{"id": "257", "partition": "train", "intent": "play_music", "utt": "என்னுடைய விருப்பமான பியானோ இசை கலைஞர்"}
+{"id": "265", "partition": "train", "intent": "iot_hue_lightoff", "utt": "ஒல்லி இரவு வணக்கம் விளக்குகள் அணைக்கவும்"}
+{"id": "277", "partition": "train", "intent": "weather_query", "utt": "மும்பை வானிலை என்ன"}
+{"id": "278", "partition": "train", "intent": "weather_query", "utt": "திருவனந்தபுரத்தில் வானிலை எப்படி இருக்கிறது"}
+{"id": "279", "partition": "test", "intent": "weather_query", "utt": "பெர்லினுக்கான இன்றைய முன்னறிவிப்பு என்ன"}
+{"id": "283", "partition": "train", "intent": "weather_query", "utt": "ஞாயிற்றுக்கிழமை வெயிலை எதிர்பார்க்கிறீர்களா"}
+{"id": "284", "partition": "train", "intent": "weather_query", "utt": "மாலையில் மழை பெய்யுமா"}
+{"id": "285", "partition": "train", "intent": "weather_query", "utt": "நாளை காற்று வீசுமா"}
+{"id": "296", "partition": "test", "intent": "play_music", "utt": "நிர்வாணஇசைப்பட்டியல் போடு"}
+{"id": "297", "partition": "test", "intent": "play_music", "utt": "ஏ. ஆர். ரஹ்மான் பாடல்களை கலந்து போடவும்"}
+{"id": "299", "partition": "test", "intent": "weather_query", "utt": "வானிலை என்ன"}
+{"id": "300", "partition": "train", "intent": "weather_query", "utt": "இன்றைய கணிப்பு என்ன"}
+{"id": "301", "partition": "train", "intent": "weather_query", "utt": "வானிலை எப்படி உள்ளது"}
+{"id": "318", "partition": "dev", "intent": "weather_query", "utt": "நாளை மழை பெய்யுமா"}
+{"id": "319", "partition": "test", "intent": "weather_query", "utt": "ஜெய்ப்பூரின் வானிலையை இன்னும் இரண்டு நாட்களுக்கு சொல்லுங்கள்"}
+{"id": "320", "partition": "train", "intent": "weather_query", "utt": "நான் நாளை குடை எடுக்க வேண்டுமா"}
+{"id": "325", "partition": "train", "intent": "weather_query", "utt": "சந்தோஷமாக"}
+{"id": "326", "partition": "train", "intent": "weather_query", "utt": "மாலை"}
+{"id": "327", "partition": "train", "intent": "weather_query", "utt": "ஞாயிறு"}
+{"id": "335", "partition": "train", "intent": "weather_query", "utt": "நான் பெங்களூர் வானிலை அறிய விரும்புகிறேன்"}
+{"id": "336", "partition": "train", "intent": "weather_query", "utt": "ஜெய்ப்பூரில் பனிப்பொழிவு இருக்கிறதா"}
+{"id": "343", "partition": "train", "intent": "weather_query", "utt": "நாளை வானிலை எப்படி இருக்கும்"}
+{"id": "345", "partition": "dev", "intent": "weather_query", "utt": "நாளை அங்கு வெப்பநிலை என்னவாக இருக்கும்"}
+{"id": "346", "partition": "dev", "intent": "weather_query", "utt": "நாளை வானிலை கணிப்புகள் என்ன"}
+{"id": "347", "partition": "train", "intent": "weather_query", "utt": "நாளைய வானிலை கணிப்புகள் என்ன"}
+{"id": "349", "partition": "train", "intent": "weather_query", "utt": "நாளை பனி இருக்கும்"}
+{"id": "361", "partition": "train", "intent": "play_music", "utt": "கூகுள் ப்ளே மியூசிக்கில் இருந்து அந்த அரபிகடலோரம் ஒரு அழகை கண்டேனே போடவும்"}
+{"id": "363", "partition": "train", "intent": "play_music", "utt": "எனது பிளேலிஸ்ட்டில் இருந்து ஒரு பாடலை தோராயமாக இயக்கு"}
+{"id": "368", "partition": "dev", "intent": "weather_query", "utt": "சென்னை நகரில் வானிலை எப்படி இருக்கிறது"}
+{"id": "369", "partition": "test", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "370", "partition": "train", "intent": "iot_hue_lightoff", "utt": "எனக்காக லைட்டை ஆஃப் பண்ணுவியா"}
+{"id": "374", "partition": "train", "intent": "weather_query", "utt": "வானிலை பற்றி பின்வருபவை உண்மையா என்று சொல்லுங்கள்"}
+{"id": "375", "partition": "dev", "intent": "weather_query", "utt": "சூரத்தில் இப்போது வெயில் இருக்கிறதா"}
+{"id": "380", "partition": "train", "intent": "play_music", "utt": "இளையராஜா செய்து மடை திறந்து பாயும் நதி அலை நான்"}
+{"id": "381", "partition": "train", "intent": "play_music", "utt": "தயவு செய்து எனது இசை பயன்பாட்டைத் திறந்து தொந்தரவு செய்து விளையாடுங்கள்"}
+{"id": "382", "partition": "train", "intent": "play_music", "utt": "தயவுசெய்து த லோக்கல் டிரைன் தில் மேரா பாடலைப் போடு"}
+{"id": "383", "partition": "train", "intent": "iot_hue_lightoff", "utt": "கேரேஜ் விளக்கை அணைக்கவும்"}
+{"id": "396", "partition": "train", "intent": "play_music", "utt": "அனிருத் இன் எதிர்நீச்சல் பாடலைப் போடு"}
+{"id": "401", "partition": "train", "intent": "play_music", "utt": "இசையை போடவும்"}
+{"id": "416", "partition": "train", "intent": "alarm_set", "utt": "காலை எட்டு மணிக்கு எனக்கு ஒரு அலாரத்தை அமைக்கவும்"}
+{"id": "417", "partition": "train", "intent": "alarm_set", "utt": "மாலை நான்கு மணிக்கு அலாரம் வைக்கவும்"}
+{"id": "418", "partition": "train", "intent": "alarm_set", "utt": "காலை எட்டு நாற்பத்தைந்து மணிக்கு என்னை எழுப்ப அலாரம் செய்"}
+{"id": "427", "partition": "test", "intent": "iot_hue_lightoff", "utt": "குளியலறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "428", "partition": "test", "intent": "iot_hue_lightoff", "utt": "குளியலறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "429", "partition": "train", "intent": "iot_hue_lightoff", "utt": "குளியலறையின் விளக்குகளை அணை"}
+{"id": "431", "partition": "dev", "intent": "weather_query", "utt": "வெள்ளிக்கிழமை வானிலை எப்படி இருக்கும்"}
+{"id": "436", "partition": "train", "intent": "play_music", "utt": "கெட்ட மதம் கோப்புறையை விளையாடு"}
+{"id": "446", "partition": "train", "intent": "play_music", "utt": "ஏ. ஆர். ரஹ்மான் பாடல் போடு"}
+{"id": "447", "partition": "train", "intent": "play_music", "utt": "பிடித்த எண்பதுகளின் பாடல்களை இசை"}
+{"id": "461", "partition": "train", "intent": "play_music", "utt": "நான் பாரம்பரிய இசையைக் கேட்க விரும்புகிறேன்"}
+{"id": "462", "partition": "train", "intent": "play_music", "utt": "நான் ஜாஸ் கேட்க விரும்புகிறேன்"}
+{"id": "469", "partition": "train", "intent": "iot_hue_lightoff", "utt": "ஒளியை அணைக்கவும்"}
+{"id": "470", "partition": "train", "intent": "iot_hue_lightoff", "utt": "அணை விளக்கு"}
+{"id": "529", "partition": "train", "intent": "iot_hue_lightoff", "utt": "அணைப்பதன் மூலம்"}
+{"id": "530", "partition": "train", "intent": "iot_hue_lightoff", "utt": "ரிமோட் சென்சார் மூலம் அணைக்கவும்"}
+{"id": "533", "partition": "test", "intent": "alarm_set", "utt": "காலை ஒன்பது மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "534", "partition": "dev", "intent": "alarm_set", "utt": "காலை பத்து மணிக்கு ஒரு வேக் அப் கால் அமைக்கவும்"}
+{"id": "535", "partition": "train", "intent": "alarm_set", "utt": "எனக்கு ஒரு மணிக்கு நினைவூட்டும் அலாரம் தேவைபடுகிறது"}
+{"id": "536", "partition": "dev", "intent": "alarm_set", "utt": "மாலை மூன்று மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "537", "partition": "train", "intent": "alarm_set", "utt": "காலை ஒன்பது மணிக்கு அலாரத்தை இயக்கவும்"}
+{"id": "538", "partition": "dev", "intent": "alarm_set", "utt": "மதியம் ஒரு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "553", "partition": "train", "intent": "iot_hue_lightoff", "utt": "வாழ்க்கை அறையில் விளக்குகளை திரும்ப அணைக்கவும்"}
+{"id": "554", "partition": "train", "intent": "iot_hue_lightoff", "utt": "தயவுசெய்து வாழ்க்கை அறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "579", "partition": "train", "intent": "iot_hue_lightoff", "utt": "தாழ்வாரத்தில் ஒரு விளக்கை அணைக்கவும்"}
+{"id": "580", "partition": "train", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "581", "partition": "train", "intent": "iot_hue_lightoff", "utt": "விளக்கை திரும்ப அணைக்கவும்"}
+{"id": "601", "partition": "dev", "intent": "alarm_set", "utt": "அலாரம் தொடங்கவும்"}
+{"id": "602", "partition": "train", "intent": "alarm_set", "utt": "தொடங்குவதற்கு அலாரத்தை அமைக்கவும்"}
+{"id": "603", "partition": "train", "intent": "alarm_set", "utt": "அலாரத்தை மாற்றி நள்ளிரவில் தொடங்கவும்"}
+{"id": "610", "partition": "dev", "intent": "alarm_set", "utt": "நான் நாளை காலை ஆறு மணிக்கு எழுந்திருக்க விரும்புகிறேன்"}
+{"id": "611", "partition": "train", "intent": "alarm_set", "utt": "நாளை காலை ஏழு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "612", "partition": "test", "intent": "alarm_set", "utt": "அடுத்த சனிக்கிழமை காலை எட்டு மணிக்கு எழுந்தருளும் அலாரத்தை அடிக்கவும்"}
+{"id": "651", "partition": "test", "intent": "iot_hue_lightoff", "utt": "அறை விளக்குகளை அணைக்கவும்"}
+{"id": "652", "partition": "train", "intent": "iot_hue_lightoff", "utt": "அறை விளக்குகள் அணைக்க"}
+{"id": "721", "partition": "train", "intent": "alarm_set", "utt": "நாளை காலை நான்கு மணிக்கு அலாரம் அமைக்கவும்"}
+{"id": "722", "partition": "train", "intent": "alarm_set", "utt": "ஐந்து மணி நேரம் கழித்து என்னை எழுப்ப அலாரம் வையுங்கள்"}
+{"id": "723", "partition": "train", "intent": "alarm_set", "utt": "மூன்று மணி நேரம் கழித்து என்னை எழுப்ப அலாரத்தை திட்டமிடுங்கள்"}
+{"id": "730", "partition": "test", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "872", "partition": "train", "intent": "iot_hue_lightoff", "utt": "படுக்கையறையில் ஒளியை அணைக்கவும்"}
+{"id": "873", "partition": "train", "intent": "iot_hue_lightoff", "utt": "சமையலறையில் அணைப்பு விளக்கு"}
+{"id": "874", "partition": "train", "intent": "iot_hue_lightoff", "utt": "படுக்கையறையில் விளக்கை அணை"}
+{"id": "884", "partition": "test", "intent": "alarm_set", "utt": "காலை எட்டு மணி க்கு அலாரம் அமைக்கவும்"}
+{"id": "885", "partition": "dev", "intent": "alarm_set", "utt": "காலை எட்டு மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "914", "partition": "test", "intent": "iot_hue_lightoff", "utt": "தயவுசெய்து விளக்குகளை அணைக்கவும்"}
+{"id": "915", "partition": "train", "intent": "iot_hue_lightoff", "utt": "என் அறையின் விளக்குகளை அணைத்துவிடுங்கள்"}
+{"id": "939", "partition": "test", "intent": "alarm_set", "utt": "காலை ஏழு மணிக்கு என் அலாரத்தை அமைத்தேன்"}
+{"id": "940", "partition": "test", "intent": "alarm_set", "utt": "என்னுடைய காலை அலாரத்தை ஆன் செய்யவும்"}
+{"id": "941", "partition": "train", "intent": "alarm_set", "utt": "தயவுசெய்து என் அலாரத்தை அமைக்கவும்"}
+{"id": "955", "partition": "train", "intent": "alarm_set", "utt": "காலை ஐந்து மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "956", "partition": "train", "intent": "alarm_set", "utt": "நாளை காலை ஆறு முப்பது மணிக்கு என் அலாரத்தை அமைக்கவும்"}
+{"id": "957", "partition": "train", "intent": "alarm_set", "utt": "நான் ஆறு மணிக்கு அலாரம் அமைக்க வேண்டும்"}
+{"id": "977", "partition": "train", "intent": "iot_hue_lightoff", "utt": "இந்த அறையில் விளக்குகளை அணைக்க முடியுமா"}
+{"id": "978", "partition": "train", "intent": "iot_hue_lightoff", "utt": "தயவுசெய்து விளக்குகளை மூடு"}
+{"id": "997", "partition": "test", "intent": "iot_hue_lightoff", "utt": "கூடத்தின் விளக்கை அணை"}
+{"id": "998", "partition": "train", "intent": "iot_hue_lightoff", "utt": "இந்த அறையை ஒளி அணைக்கவும்"}
+{"id": "1132", "partition": "train", "intent": "alarm_set", "utt": "அலாரம் வைக்கவும்"}
+{"id": "1133", "partition": "train", "intent": "alarm_set", "utt": "காலை ஐந்து முப்பது மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "1134", "partition": "train", "intent": "alarm_set", "utt": "காலை ஐந்து மணிக்கு அலாரத்தை அமைக்கவும்"}
+{"id": "1154", "partition": "train", "intent": "iot_hue_lightoff", "utt": "சமையலறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "1155", "partition": "train", "intent": "iot_hue_lightoff", "utt": "படுக்கையறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "1376", "partition": "train", "intent": "iot_hue_lightoff", "utt": "குளியல் அறை விளக்குகளை அணைக்கவும்"}
+{"id": "1624", "partition": "train", "intent": "alarm_set", "utt": "நேரம் அமைக்கவும்"}
+{"id": "1626", "partition": "train", "intent": "alarm_set", "utt": "அலாரட் டோனை அமைக்கவும்"}
+{"id": "1719", "partition": "test", "intent": "alarm_set", "utt": "திங்கட்கிழமை காலை ஆறு மணிக்கு மட்டுமே அலாரம் அமைக்கவும்"}
+{"id": "1720", "partition": "train", "intent": "alarm_set", "utt": "மார்ச் மாதத்தின் ஒவ்வொரு செவ்வாய்க் கிழமையும் காலை எட்டு மணிக்கு அலாரம் அமைக்கவும்"}
+{"id": "1945", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "ஒளியை அனைத்து விடு"}
+{"id": "2187", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "தயவுசெய்து என்னுடைய படுக்கையறை விளக்கை அணைக்க முடியுமா"}
+{"id": "2246", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "அலமாரியின் விளக்கை அணைக்கவும்"}
+{"id": "2464", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "2600", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "தயவுசெய்து என் படுக்கை விளக்கை அணைக்கவும்"}
+{"id": "2710", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "கரண்ட் ஆஃப் பண்ணு"}
+{"id": "3094", "partition": "dev", "intent": "iot_hue_lightoff", "utt": "விளக்குகளை அணைக்கவும்"}
+{"id": "3201", "partition": "train", "intent": "calendar_set", "utt": "வேறு ஏதாவது நடந்தால் எனக்கு நினைவூட்டு"}
+{"id": "3212", "partition": "test", "intent": "calendar_set", "utt": "பிறகு ஏதாவது செய்ய நினைவூட்டவும்"}
+{"id": "3600", "partition": "test", "intent": "calendar_set", "utt": "பத்து நிமிடங்களுக்குப் பிறகு எனக்கு நினைவூட்டு"}
+{"id": "3601", "partition": "train", "intent": "calendar_set", "utt": "பிற்பகல் ஒரு மணிக்கு எனக்கு நினைவூட்டவும்"}
+{"id": "4539", "partition": "train", "intent": "email_sendemail", "utt": "நீங்கள் அந்த உரையை அனுப்புவதை நான் விரும்பவில்லை இன்னும் நான் அனுப்பும் வரை காத்திருக்கவும்"}
+{"id": "4589", "partition": "test", "intent": "calendar_set", "utt": "விளையாட்ற்கான அறிவிப்பை அமைக்கவும்"}
+{"id": "4890", "partition": "test", "intent": "calendar_set", "utt": "ஆஃப்ரிக்கா தற்போதைய வானிலை பேரழிவுகள் குறித்த அறிவிப்புகளை அமைக்கவும்"}
+{"id": "5945", "partition": "train", "intent": "calendar_set", "utt": "நாளை பணி நியமனம் என்னுடைய நண்பன் பெறுவதற்கு நினைவூட்டுங்கள்"}
+{"id": "6418", "partition": "train", "intent": "calendar_set", "utt": "எனது சந்திப்பைப் பற்றிய குறிப்பைத் மெமோ திறக்கவும்"}
+{"id": "6511", "partition": "train", "intent": "calendar_set", "utt": "நினைவூட்டல்கள்"}
+{"id": "6539", "partition": "test", "intent": "calendar_set", "utt": "இன்று எனது உணவின் தொடக்கமாகக் குறிக்கவும்"}
+{"id": "6540", "partition": "dev", "intent": "calendar_set", "utt": "இன்று எனது ஏமாற்று நாளாகக் குறிக்கப்பட வேண்டும்"}
+{"id": "6725", "partition": "test", "intent": "calendar_set", "utt": "மதியத்திற்கான எனது அட்டவணையை எனக்கு நினைவூட்டு"}
+{"id": "6730", "partition": "train", "intent": "calendar_set", "utt": "வியாழக்கிழமை மதியம் ராஜாவுடன் ஒரு அரட்டையை திட்டமிடுங்கள்"}
+{"id": "6732", "partition": "test", "intent": "calendar_set", "utt": "ஞாயிற்றுக்கிழமை எனது மாமியாருடன் சந்திப்பு நினைவூட்டலைச் சேர்க்கவும்"}
+{"id": "6741", "partition": "dev", "intent": "calendar_set", "utt": "தயவு செய்து எனது நாட்காட்டியில் தினமும் காலை பத்து மணி வரை நிற்கவும்"}
+{"id": "6742", "partition": "train", "intent": "calendar_set", "utt": "வழக்கமான இருவார கூட்டத்தை வெள்ளிக்கிழமைகளில் பிற்பகல் மூன்று மணிக்கு அமைக்கவும்"}
+{"id": "6743", "partition": "train", "intent": "calendar_set", "utt": "காலண்டரில் வாரந்தோறும் பிற்பகல் ஒருமணிக்கு அழைப்பைச் சேர்க்கவும்"}
+{"id": "6744", "partition": "test", "intent": "calendar_set", "utt": "நாளை காலை பத்து மணிக்கு ராஜா உடன் சந்திப்பு போடுங்கள்"}
+{"id": "6745", "partition": "train", "intent": "calendar_set", "utt": "தினமும் மாலை ஐந்து மணிக்கு அழை என் காலண்டரில் சேர்"}
+{"id": "6756", "partition": "train", "intent": "calendar_set", "utt": "அடுத்த வாரம் புத்தகம் படிக்க நினைவூட்டு"}
+{"id": "6757", "partition": "train", "intent": "calendar_set", "utt": "நாளை ராஜாவை அழைக்க ராஜாவை அமைக்கவும்"}
+{"id": "6758", "partition": "train", "intent": "calendar_set", "utt": "இன்று இரவு ஒன்பது மணிக்கு புதிய திரைப்படத்தைப் பார்க்க எனது நினைவூட்டல்களைச் சேர்க்கவும்"}
+{"id": "6763", "partition": "train", "intent": "calendar_set", "utt": "அந்த மின்னஞ்சலை பின்னர் அனுப்ப நினைவூட்டு"}
+{"id": "6765", "partition": "train", "intent": "calendar_set", "utt": "விலைப்பட்டியல் தாக்கல் செய்த பிறகு சொல்லுங்கள்"}
+{"id": "6766", "partition": "train", "intent": "calendar_set", "utt": "ஒவ்வொரு திங்கட்கிழமை மற்றும் செவ்வாய்க்கிழமைகளில் உடற்பயிச்சி கூடத்திற்குச் செல்ல எனக்கு நினைவூட்டுங்கள்"}
+{"id": "6767", "partition": "train", "intent": "calendar_set", "utt": "ஒவ்வொரு வாரமும் ஷாப்பிங் செல்ல எனக்கு நினைவூட்டு"}
+{"id": "6768", "partition": "train", "intent": "calendar_set", "utt": "ஒவ்வொரு மாதமும் வாடகை செலுத்த எனக்கு நினைவூட்டு"}
+{"id": "6770", "partition": "train", "intent": "calendar_set", "utt": "ரக்ஷன்னுடன் ஒரு சந்திப்பை அமைக்கவும்"}
+{"id": "6771", "partition": "dev", "intent": "calendar_set", "utt": "சுபத்ராவுடன் ஒரு சந்திப்பை பதிவு செய்யுங்கள்"}
+{"id": "6772", "partition": "train", "intent": "calendar_set", "utt": "எனது காலெண்டரில் ஒரு நிகழ்வைச் சேர்க்கவும்"}
+{"id": "6773", "partition": "train", "intent": "calendar_set", "utt": "எனது காலெண்டரில் ஒரு புதிய நிகழ்வைச் சேர்க்கவும்"}
+{"id": "6787", "partition": "train", "intent": "calendar_set", "utt": "நாளை மாலை ஆறு மணிக்கு பார்த்திபன் உடன் சந்திப்பை உருவாக்குங்கள்"}
+{"id": "6788", "partition": "train", "intent": "calendar_set", "utt": "பாலா உடன் இந்த மாலை சந்திப்பிற்கான நிகழ்வைச் சேர்க்கவும்"}
+{"id": "6803", "partition": "train", "intent": "calendar_set", "utt": "இந்த ஞாயிற்றுக்கிழமை என் பாட்டியை அழைக்க எனக்கு நினைவூட்டு"}
+{"id": "6804", "partition": "train", "intent": "calendar_set", "utt": "தினமும் அதிகாலை ஒரு மணி நேரத்திற்கு முன் படுக்கைக்குச் செல்ல எனக்கு நினைவூட்டு"}
+{"id": "6809", "partition": "train", "intent": "calendar_set", "utt": "நான் என் காதலனுடன் அடுத்த வாரம் லில்லியின் திருமணத்தில் கலந்துகொள்வேன் தயவுசெய்து அதை எனது காலெண்டரில் சேர்க்கவும்"}
+{"id": "6810", "partition": "train", "intent": "calendar_set", "utt": "இரண்டு மணி நேரத்தில் உடற்பயிற்சி வகுப்பைப் பற்றி எனக்கு நினைவூட்ட முடியுமா"}
+{"id": "6811", "partition": "train", "intent": "calendar_set", "utt": "ஒல்லி இரண்டு மணி நேரத்தில் ஜிம் வகுப்பைப் பற்றி எனக்கு நினைவூட்ட முடியுமா"}
+{"id": "6812", "partition": "train", "intent": "calendar_set", "utt": "முப்பது நிமிடங்களில் தோசையைப் பாருங்கள் என நினைவூட்டு"}
+{"id": "6813", "partition": "train", "intent": "calendar_set", "utt": "வியாழன் அன்று பிக் டே வெளியே எடுக்க நினைவூட்ட முடியுமா"}
+{"id": "6814", "partition": "train", "intent": "calendar_set", "utt": "ஓலி ஒரு வாரத்திற்கு முன்பு என் அம்மாவின் பிறந்தநாளை எனக்கு நினைவூட்டு"}
+{"id": "6821", "partition": "dev", "intent": "calendar_set", "utt": "ஒல்லி ராஜாஜி பூங்காவில் பிக்னிக் பற்றி எனக்கு நினைவூட்டுகிறேன்"}
+{"id": "6823", "partition": "dev", "intent": "calendar_set", "utt": "ஒல்லி நான் இந்த வார இறுதியில் வெளிப்புற திரைப்படத் திரையிடலுக்குச் செல்ல விரும்புகிறேன் எனக்கு நினைவூட்டுகிறேன்"}
+{"id": "6858", "partition": "dev", "intent": "calendar_set", "utt": "பின்வரும் நபர்களுடன் காலண்டரில் பின்வரும் நிகழ்வை அமைக்கவும்"}
+{"id": "6908", "partition": "dev", "intent": "calendar_set", "utt": "எனக்கு ஒவ்வொரு நாளும் காலை ஒன்பது மணிக்கு ஒரு நினைவூட்டல் தேவை"}
+{"id": "6914", "partition": "dev", "intent": "calendar_set", "utt": "ஒவ்வொரு திங்கட்கிழமையும் நாட்காட்டியில் திங்கள் கூட்டத்தை வைக்கவும்"}
+{"id": "7177", "partition": "train", "intent": "email_sendemail", "utt": "திரு ரிச்சர்ட் ஒரு மின்னஞ்சல் அனுப்பவும் பிப்ரவரி இருபத்தி பதினேழாம் தேதி மாலை ஐந்து மணிக்கு இந்த அலுவலகத்தில் நான் அவரைச் சந்திக்கப் போகிறேன் என்று கூறினார்"}
+{"id": "7178", "partition": "train", "intent": "email_sendemail", "utt": "பிப்ரவரி இருபத்தி பதினேழு முதல் தேதி மாலை ஐந்து மணிக்கு அவரைச் சந்திப்பதைப் பற்றி திரு.அகிலன் அலுவலகத்திற்கு குரல் அஞ்சல் அனுப்பவும்"}
+{"id": "7793", "partition": "train", "intent": "email_sendemail", "utt": "இன்று பிரன்ச் பற்றி சாராவுக்கு ஒரு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "8100", "partition": "test", "intent": "email_sendemail", "utt": "எனது சந்திப்புகளை மீண்டும் திட்டமிடுவதற்கு மின்னஞ்சல் அனுப்பு"}
+{"id": "8101", "partition": "dev", "intent": "email_sendemail", "utt": "எனது சந்திப்புகளை மீண்டும் திட்டமிடுவதற்கு மின்னஞ்சல் அனுப்புங்கள்"}
+{"id": "13024", "partition": "dev", "intent": "email_sendemail", "utt": "மின்னஞ்சல் நண்பர்"}
+{"id": "15748", "partition": "train", "intent": "email_sendemail", "utt": "நேற்று மாலை காட்டுத்தனமாக இருந்தது என்று மார்த்தாவுக்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15749", "partition": "train", "intent": "email_sendemail", "utt": "நான் வந்து கொண்டிருக்கிறேன் என்று அகிலனுக்கு பதில் அனுப்பு"}
+{"id": "15750", "partition": "train", "intent": "email_sendemail", "utt": "ஜான் எழுத ஒரு செய்தியை கைவிட நான் தாமதமாக இருக்கும்"}
+{"id": "15755", "partition": "train", "intent": "email_sendemail", "utt": "என் சகோதரனுக்கு மின்னஞ்சல் அனுப்பு"}
+{"id": "15756", "partition": "test", "intent": "email_sendemail", "utt": "தயவுசெய்து என் குழுவிற்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15758", "partition": "train", "intent": "email_sendemail", "utt": "நமது சந்திப்பு குறித்து தரணிக்கு மின்னஞ்சல் அனுப்பு"}
+{"id": "15759", "partition": "train", "intent": "email_sendemail", "utt": "நினைவூட்டலுடன் பவலுக்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15760", "partition": "train", "intent": "email_sendemail", "utt": "சமீபத்திய செய்திகள் தொடர்பாக பாவல்க்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15764", "partition": "train", "intent": "email_sendemail", "utt": "ஏய் கடைசி பாவெல் மின்னஞ்சல் பதில் தயவு செய்து"}
+{"id": "15765", "partition": "test", "intent": "email_sendemail", "utt": "ஆதித்யா மின்னஞ்சல் பதில்"}
+{"id": "15766", "partition": "train", "intent": "email_sendemail", "utt": "இந்த பதிலை அகிலனுக்கு திருப்பி அனுப்ப முடியுமா"}
+{"id": "15768", "partition": "train", "intent": "email_sendemail", "utt": "டோபிடுடே டாட் காமில் டோபிக்கு ஒரு மின்னஞ்சலைப் உருவாக்கவும்"}
+{"id": "15778", "partition": "dev", "intent": "email_sendemail", "utt": "எமிலியாவுக்கு மின்னஞ்சல் அனுப்புங்கள் நான் கூரியதாகா தாமதமாக இருப்பேன் தயவுசெய்து இரவு உணவுடன் காத்திருக்க வேண்டாம்"}
+{"id": "15779", "partition": "train", "intent": "email_sendemail", "utt": "உள்ளடக்கத் திட்டம் முடிந்ததும் மேத்யூவுக்கு மின்னஞ்சல் அனுப்புங்கள் தயவுசெய்து எனக்கு விலைப்பட்டியல் அனுப்பவும்"}
+{"id": "15780", "partition": "train", "intent": "email_sendemail", "utt": "அகிலாக்கு மின்னஞ்சல் அனுப்புங்கள் நீங்கள் எப்படி இருக்கிறீர்கள் கடைசி திட்டமான சியர்ஸ் டோமாஸ் பற்றிய புதுப்பிப்புகளை எனக்கு அனுப்பலாம்"}
+{"id": "15781", "partition": "train", "intent": "email_sendemail", "utt": "ஹேய் கரோலினுக்கு கூகுள் ஈமெயில் எப்படி இருக்கிறீர்கள் நீங்கள் எனக்கு கடைசி ப்ராஜெக்ட் சியர்ஸ் டோமாஸ் பற்றிய புதுப்பிப்புகளை அனுப்பலாம்"}
+{"id": "15795", "partition": "dev", "intent": "email_sendemail", "utt": "செல்சியாவுக்கு மின்னஞ்சல் அனுப்ப முடியுமா"}
+{"id": "15796", "partition": "test", "intent": "email_sendemail", "utt": "மின்னஞ்சல் செல்சியா"}
+{"id": "15802", "partition": "test", "intent": "email_sendemail", "utt": "நான் இன்றிரவு வரமாட்டேன் என்று கோபால்க்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15803", "partition": "train", "intent": "email_sendemail", "utt": "அம்மாவின் பிறந்தநாள் பற்றி என் சகோதரிக்கு மின்னஞ்சல் அனுப்பு ஜனனி நாம் விருந்து ஏற்பாடு பற்றி யோசிக்க வேண்டும்"}
+{"id": "15804", "partition": "train", "intent": "email_sendemail", "utt": "சாப்ட்பால் கேம் அருணை பற்றி மின்னஞ்சல் அருண் நாம் செல்வதற்கு முன் சில சிற்றுண்டிகளைப் பெற வேண்டும்"}
+{"id": "15805", "partition": "dev", "intent": "email_sendemail", "utt": "டேவிட் நாளை மீட்டிங் பற்றி மின்னஞ்சல் டேவிட் மதியம் மீட்டிங் நடத்தலாமா"}
+{"id": "15825", "partition": "test", "intent": "email_sendemail", "utt": "அப்பாவுக்கு பதில் எழுத நான் தாமதமாக வருவேன்"}
+{"id": "15826", "partition": "train", "intent": "email_sendemail", "utt": "நான் செல்லும் அனைத்துக்கும் பதிலளிக்கவும்"}
+{"id": "15827", "partition": "train", "intent": "email_sendemail", "utt": "தொடர்புகளுக்குச் சென்று பட்டியலில் புதிய மின்னஞ்சலைச் சேர்க்கவும்"}
+{"id": "15828", "partition": "test", "intent": "email_sendemail", "utt": "தொடர்புகளில் சேர்க்க வேண்டிய ஒரு புதிய மின்னஞ்சல் முகவரி இதோ"}
+{"id": "15829", "partition": "test", "intent": "email_sendemail", "utt": "தொடர்புகள் சென்று புதிய மின்னஞ்சல் முகவரியை உள்ளிடவும்"}
+{"id": "15830", "partition": "train", "intent": "email_sendemail", "utt": "அதை அனுப்பு"}
+{"id": "15831", "partition": "train", "intent": "email_sendemail", "utt": "ஒரு புதிய மின்னஞ்சலை தொடங்கவும்"}
+{"id": "15832", "partition": "train", "intent": "email_sendemail", "utt": "தொடர்புக்கு பின்வருமாறு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15833", "partition": "train", "intent": "email_sendemail", "utt": "மின்னஞ்சல் சென்று செய்தி அனுப்ப"}
+{"id": "15835", "partition": "train", "intent": "email_sendemail", "utt": "எனது சமீபத்திய மின்னஞ்சலுக்கு தயவுசெய்து பதிலளிக்கவும்"}
+{"id": "15836", "partition": "dev", "intent": "email_sendemail", "utt": "எனது மிக சமீபத்திய மின்னஞ்சலைப் திறந்து பதில்"}
+{"id": "15840", "partition": "train", "intent": "email_sendemail", "utt": "ரேக்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15842", "partition": "train", "intent": "email_sendemail", "utt": "மின்னஞ்சல் பெறுநரின் கதிரை எழுதவும்"}
+{"id": "15846", "partition": "train", "intent": "email_sendemail", "utt": "அது நமக்கு எப்படி வந்தது"}
+{"id": "15848", "partition": "train", "intent": "email_sendemail", "utt": "என் அம்மாவுக்கு மின்னஞ்சல் அனுப்பவும்"}
+{"id": "15858", "partition": "dev", "intent": "email_sendemail", "utt": "இந்த உள்ளடக்கத்தை மின்னஞ்சல் மூலம் அனுப்பவும்"}
+{"id": "15861", "partition": "dev", "intent": "email_sendemail", "utt": "இந்த வாரம் வானிலை எப்படி இருக்கிறது என்பதை அம்மாவிற்கு மின்னஞ்சல் அனுப்புங்கள்"}
