@@ -1,0 +1,55 @@
+# Runs the real experiment on GitHub's free CPU runners, one job per model.
+#   dev:  embed, tune, and score the served settings on dev
+#   test: the single scoring of the test split; needs the tuning results committed first
+# Download the artifacts into results/ and commit them.
+name: Experiment
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        options: [dev, test]
+        required: true
+      models:
+        description: JSON list of models
+        default: '["majority", "tfidf", "tfidf-folded", "minilm", "e5-small", "labse"]'
+
+permissions:
+  contents: read
+
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ${{ fromJSON(inputs.models) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: 0.13.13
+      - run: uv sync --locked --no-dev
+      - uses: actions/cache@v5
+        with:
+          path: data/cache/embeddings
+          key: embeddings-${{ matrix.model }}-${{ hashFiles('src/bhasha/encode.py', 'src/bhasha/data.py') }}
+      - run: lscpu | tee "results/cpu-${{ matrix.model }}.txt"
+      - run: uv run --no-dev bhasha embed --model ${{ matrix.model }}
+      - run: uv run --no-dev bhasha tune --model ${{ matrix.model }}
+      - run: uv run --no-dev bhasha run --split ${{ inputs.stage }} --model ${{ matrix.model }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ inputs.stage }}-${{ matrix.model }}
+          path: |
+            results/tuning/${{ matrix.model }}.json
+            results/${{ inputs.stage }}/predictions
+            results/test_ledger.jsonl
+            results/cpu-*.txt
+      - if: inputs.stage == 'dev'
+        uses: actions/upload-artifact@v7
+        with:
+          name: vectors-${{ matrix.model }}
+          path: data/cache/embeddings
+          if-no-files-found: ignore

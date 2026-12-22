@@ -15,3 +15,4 @@
 | 11 | LaBSE's final dense layer is applied from the original repository | Use the ONNX output as is | The export stops at the transformer, so its first token is not yet the LaBSE sentence vector. |
 | 12 | Encoding runs many single-threaded batches side by side | One multi-threaded batch | About twice as fast on a CPU with performance and efficiency cores. |
 | 13 | Demo sentences were picked before any model was scored on them | Pick after seeing predictions | Avoids showing only successes. |
+| 14 | The full experiment runs on GitHub's free CPU runners, one job per model | Run everything on the laptop | The laptop had under 1 GB of free memory and fits failed to allocate. Same code and commands; latency is still measured on the laptop, and vectors from both machines are compared. |
