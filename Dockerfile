@@ -16,11 +16,12 @@ COPY pyproject.toml uv.lock README.md ./
 RUN uv sync --frozen --no-dev --no-install-project --no-cache
 COPY src ./src
 COPY artifacts ./artifacts
-RUN uv sync --frozen --no-dev --no-cache \
-    && python -c "from bhasha.service import Classifier; from bhasha.paths import ARTIFACTS; Classifier.load(ARTIFACTS)"
+RUN uv sync --frozen --no-dev --no-cache
 COPY --from=web /app/web/dist ./web/dist
-RUN useradd --no-create-home app
+RUN useradd --create-home app && install -d -o app data/cache
+# Downloaded as the user that serves it, because Hugging Face takes a lock beside the files on load.
 USER app
+RUN python -c "from bhasha.service import Classifier; from bhasha.paths import ARTIFACTS; Classifier.load(ARTIFACTS)"
 ENV HF_HUB_OFFLINE=1
 EXPOSE 8000
 HEALTHCHECK --interval=30s --start-period=60s CMD python -c "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/health')"
