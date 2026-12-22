@@ -1,0 +1,126 @@
+language,id,group,native_check,note
+ta,58,meaning_changed_in_translation,yes,"Now asks where a parcel of Chettinad food is sold, so locations is a fair answer."
+ta,251,meaning_changed_in_translation,yes,"""olly"" (the assistant) became the word for thin, and metal became the material."
+ta,682,single_word_dominates,no,"""Mail"" in a news story."
+ta,1234,meaning_changed_in_translation,yes,"Reads roughly ""India Madurai afternoon twelve hours""; the conversion is gone."
+ta,2946,close_intents,no,
+ta,4941,no_clear_cause,no,
+ta,5100,close_intents,no,
+ta,5541,close_intents,no,
+ta,6699,too_little_context,no,
+ta,8899,too_little_context,no,
+ta,8903,questionable_label,no,"""Latest events"" is labelled calendar_query; news is at least as good."
+ta,9673,close_intents,no,
+ta,9849,meaning_changed_in_translation,yes,The Tamil asks for the song Jai Ho.
+ta,10496,single_word_dominates,no,
+ta,10988,single_word_dominates,no,
+ta,11182,too_little_context,no,
+ta,11385,meaning_changed_in_translation,yes,"Reads ""my music list""; the request to play is gone."
+ta,11899,too_little_context,no,
+ta,12895,questionable_label,no,
+ta,13645,questionable_label,no,
+ta,14007,questionable_label,no,"""What is a ..."" is labelled factoid here and definition elsewhere."
+ta,14062,close_intents,no,
+ta,15134,meaning_changed_in_translation,yes,The word for share also means role or part.
+ta,15475,questionable_label,no,
+ta,16288,meaning_changed_in_translation,yes,"Reads as asking whom to email, not who sent one."
+te,2483,close_intents,no,
+te,5581,single_word_dominates,no,
+te,6367,too_little_context,yes,
+te,6422,too_little_context,no,
+te,6522,too_little_context,no,
+te,7223,no_clear_cause,no,
+te,7867,no_clear_cause,no,
+te,8803,no_clear_cause,yes,
+te,9606,meaning_changed_in_translation,yes,
+te,10152,no_clear_cause,no,
+te,10242,no_clear_cause,no,
+te,11047,questionable_label,no,
+te,11693,no_clear_cause,no,
+te,11785,too_little_context,no,
+te,12125,no_clear_cause,no,
+te,12550,meaning_changed_in_translation,yes,The word for directions can also mean instructions.
+te,12978,questionable_label,no,"""Browsing centers"" labelled qa_maths."
+te,13462,no_clear_cause,no,
+te,14007,questionable_label,no,Same id as the Tamil fjord sentence: factoid against definition.
+te,14205,questionable_label,no,
+te,14479,no_clear_cause,no,
+te,15588,meaning_changed_in_translation,yes,"""Gallery"" became a room for showing toys."
+te,16176,meaning_changed_in_translation,yes,
+te,16423,no_clear_cause,no,
+te,16493,meaning_changed_in_translation,yes,The question became a statement.
+bn,1085,questionable_label,no,
+bn,1179,meaning_changed_in_translation,yes,
+bn,1569,no_clear_cause,no,
+bn,2665,questionable_label,no,
+bn,4622,close_intents,no,
+bn,4728,questionable_label,no,
+bn,5744,close_intents,no,
+bn,6071,close_intents,no,
+bn,6381,questionable_label,no,
+bn,6603,questionable_label,no,
+bn,7239,close_intents,no,
+bn,8089,questionable_label,no,"""When is my meeting"" labelled calendar_set."
+bn,10351,too_little_context,no,
+bn,10449,questionable_label,no,
+bn,11712,close_intents,no,
+bn,12107,questionable_label,no,
+bn,13113,questionable_label,no,
+bn,13139,single_word_dominates,no,"""Hurricane"" pulls it to weather."
+bn,13227,meaning_changed_in_translation,yes,Ends in what looks like a line of verse.
+bn,13462,no_clear_cause,no,
+bn,13522,questionable_label,no,
+bn,14227,close_intents,no,
+bn,14230,questionable_label,no,
+bn,14737,questionable_label,no,"""Easiest way to cook"" labelled cooking_query, not recipe."
+bn,17140,meaning_changed_in_translation,yes,
+kn,188,no_clear_cause,no,
+kn,711,single_word_dominates,no,
+kn,1189,close_intents,no,
+kn,2932,meaning_changed_in_translation,yes,
+kn,3926,no_clear_cause,no,
+kn,4786,too_little_context,no,
+kn,5636,single_word_dominates,no,
+kn,6420,meaning_changed_in_translation,yes,"""Trivia"" became the adjective trivial."
+kn,6522,too_little_context,no,
+kn,6570,questionable_label,no,
+kn,6599,too_little_context,no,
+kn,7255,close_intents,no,
+kn,8057,questionable_label,no,
+kn,8253,close_intents,no,
+kn,8953,questionable_label,no,
+kn,10020,no_clear_cause,no,
+kn,10255,no_clear_cause,no,
+kn,12149,single_word_dominates,no,
+kn,12352,close_intents,no,
+kn,12978,questionable_label,no,"""Browsing centers"" labelled qa_maths."
+kn,13510,meaning_changed_in_translation,yes,"""Times"" was rendered as occasions, not multiplication."
+kn,15043,meaning_changed_in_translation,yes,Apple became the fruit.
+kn,15157,questionable_label,no,
+kn,16160,meaning_changed_in_translation,yes,"""Open"" became an adjective."
+kn,16176,meaning_changed_in_translation,yes,
+ml,626,meaning_changed_in_translation,yes,A song title was translated word for word.
+ml,2478,no_clear_cause,no,
+ml,2625,questionable_label,no,
+ml,3134,meaning_changed_in_translation,yes,
+ml,3968,too_little_context,no,
+ml,4008,no_clear_cause,yes,
+ml,4674,single_word_dominates,no,
+ml,5386,no_clear_cause,no,
+ml,5867,close_intents,no,
+ml,6131,single_word_dominates,no,"""Playlist"" pulls it to lists."
+ml,6655,questionable_label,no,
+ml,7016,single_word_dominates,no,
+ml,7688,meaning_changed_in_translation,yes,
+ml,8848,single_word_dominates,no,Rain gear and heat pull it to weather.
+ml,11047,questionable_label,no,
+ml,12108,too_little_context,no,
+ml,12977,questionable_label,no,"""Google"" labelled qa_maths."
+ml,13490,questionable_label,no,
+ml,13576,too_little_context,no,
+ml,13756,meaning_changed_in_translation,yes,
+ml,14393,questionable_label,no,
+ml,14645,too_little_context,no,
+ml,15065,questionable_label,no,
+ml,15265,close_intents,no,
+ml,15805,single_word_dominates,no,"""Meeting"" outweighs ""email""."

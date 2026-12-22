@@ -236,6 +236,60 @@
    ]
   }
  },
+ "notes": {
+  "read": 125,
+  "groups": {
+   "questionable_label": 33,
+   "meaning_changed_in_translation": 25,
+   "no_clear_cause": 20,
+   "close_intents": 18,
+   "too_little_context": 16,
+   "single_word_dominates": 13
+  },
+  "groups_by_language": {
+   "ta": {
+    "meaning_changed_in_translation": 7,
+    "close_intents": 5,
+    "questionable_label": 5,
+    "too_little_context": 4,
+    "single_word_dominates": 3,
+    "no_clear_cause": 1
+   },
+   "te": {
+    "no_clear_cause": 10,
+    "meaning_changed_in_translation": 5,
+    "too_little_context": 4,
+    "questionable_label": 4,
+    "close_intents": 1,
+    "single_word_dominates": 1
+   },
+   "bn": {
+    "questionable_label": 12,
+    "close_intents": 6,
+    "meaning_changed_in_translation": 3,
+    "no_clear_cause": 2,
+    "too_little_context": 1,
+    "single_word_dominates": 1
+   },
+   "kn": {
+    "meaning_changed_in_translation": 6,
+    "questionable_label": 5,
+    "no_clear_cause": 4,
+    "close_intents": 4,
+    "single_word_dominates": 3,
+    "too_little_context": 3
+   },
+   "ml": {
+    "questionable_label": 7,
+    "single_word_dominates": 5,
+    "meaning_changed_in_translation": 4,
+    "too_little_context": 4,
+    "no_clear_cause": 3,
+    "close_intents": 2
+   }
+  },
+  "needs_native_check": 28
+ },
  "sample": [
   {
    "id": 58,
