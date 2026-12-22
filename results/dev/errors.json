@@ -1,0 +1,1491 @@
+{
+ "all_mistakes": {
+  "ta": {
+   "mistakes": 580,
+   "english_twin_also_wrong": 266,
+   "same_wrong_intent_as_english": 155,
+   "top_confusions": [
+    [
+     "qa_factoid",
+     "general_quirky",
+     12
+    ],
+    [
+     "calendar_query",
+     "calendar_set",
+     11
+    ],
+    [
+     "general_quirky",
+     "qa_definition",
+     10
+    ],
+    [
+     "general_quirky",
+     "news_query",
+     9
+    ],
+    [
+     "play_radio",
+     "play_music",
+     9
+    ],
+    [
+     "play_audiobook",
+     "play_music",
+     9
+    ],
+    [
+     "email_query",
+     "email_sendemail",
+     8
+    ],
+    [
+     "news_query",
+     "qa_factoid",
+     7
+    ]
+   ]
+  },
+  "te": {
+   "mistakes": 552,
+   "english_twin_also_wrong": 246,
+   "same_wrong_intent_as_english": 138,
+   "top_confusions": [
+    [
+     "calendar_query",
+     "calendar_set",
+     13
+    ],
+    [
+     "qa_factoid",
+     "general_quirky",
+     11
+    ],
+    [
+     "music_query",
+     "play_music",
+     9
+    ],
+    [
+     "cooking_recipe",
+     "general_quirky",
+     8
+    ],
+    [
+     "qa_definition",
+     "general_quirky",
+     8
+    ],
+    [
+     "general_quirky",
+     "news_query",
+     7
+    ],
+    [
+     "general_quirky",
+     "qa_factoid",
+     7
+    ],
+    [
+     "calendar_query",
+     "general_quirky",
+     7
+    ]
+   ]
+  },
+  "bn": {
+   "mistakes": 503,
+   "english_twin_also_wrong": 251,
+   "same_wrong_intent_as_english": 166,
+   "top_confusions": [
+    [
+     "qa_factoid",
+     "general_quirky",
+     14
+    ],
+    [
+     "news_query",
+     "general_quirky",
+     10
+    ],
+    [
+     "recommendation_events",
+     "general_quirky",
+     9
+    ],
+    [
+     "calendar_set",
+     "calendar_query",
+     8
+    ],
+    [
+     "music_query",
+     "play_music",
+     7
+    ],
+    [
+     "cooking_recipe",
+     "general_quirky",
+     7
+    ],
+    [
+     "recommendation_events",
+     "calendar_query",
+     7
+    ],
+    [
+     "datetime_query",
+     "calendar_query",
+     6
+    ]
+   ]
+  },
+  "kn": {
+   "mistakes": 576,
+   "english_twin_also_wrong": 265,
+   "same_wrong_intent_as_english": 161,
+   "top_confusions": [
+    [
+     "alarm_set",
+     "calendar_set",
+     9
+    ],
+    [
+     "datetime_query",
+     "calendar_query",
+     9
+    ],
+    [
+     "general_quirky",
+     "news_query",
+     9
+    ],
+    [
+     "qa_factoid",
+     "general_quirky",
+     9
+    ],
+    [
+     "iot_cleaning",
+     "iot_wemo_on",
+     8
+    ],
+    [
+     "music_query",
+     "play_music",
+     7
+    ],
+    [
+     "calendar_query",
+     "calendar_set",
+     7
+    ],
+    [
+     "general_quirky",
+     "qa_factoid",
+     7
+    ]
+   ]
+  },
+  "ml": {
+   "mistakes": 599,
+   "english_twin_also_wrong": 251,
+   "same_wrong_intent_as_english": 130,
+   "top_confusions": [
+    [
+     "qa_factoid",
+     "general_quirky",
+     13
+    ],
+    [
+     "alarm_set",
+     "calendar_set",
+     10
+    ],
+    [
+     "play_radio",
+     "play_music",
+     10
+    ],
+    [
+     "alarm_remove",
+     "calendar_remove",
+     8
+    ],
+    [
+     "general_quirky",
+     "qa_definition",
+     8
+    ],
+    [
+     "calendar_query",
+     "calendar_set",
+     8
+    ],
+    [
+     "qa_definition",
+     "general_quirky",
+     7
+    ],
+    [
+     "music_query",
+     "play_music",
+     6
+    ]
+   ]
+  }
+ },
+ "sample": [
+  {
+   "id": 58,
+   "language": "ta",
+   "text": "ஸ்பென்சர் பிளாசா பக்கத்துல எனக்கு செட்டிநாடு உணவு பார்சல் எங்க கிடைக்கும்",
+   "english": "find my thai takeaways around grassmarket",
+   "label": "takeaway_query",
+   "predicted": "recommendation_locations",
+   "confidence": 0.669,
+   "predicted_for_english": "takeaway_query"
+  },
+  {
+   "id": 251,
+   "language": "ta",
+   "text": "ஒல்லி டெத் உலோகம் இப்போது",
+   "english": "olly death metal now",
+   "label": "play_music",
+   "predicted": "qa_definition",
+   "confidence": 0.279,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 682,
+   "language": "ta",
+   "text": "எதிர்காலத்தில் ஹிலாரி மின்னஞ்சல் சிக்கல் பற்றிய செய்திகளைப் பின்பற்றவும்",
+   "english": "follow news about hilary email issue in future",
+   "label": "news_query",
+   "predicted": "email_sendemail",
+   "confidence": 0.62,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 1234,
+   "language": "ta",
+   "text": "இந்தியா மதுரை பிற்பகல் பன்னிரண்டு மணி",
+   "english": "what is the time in india when the time in us is twelve p. m.",
+   "label": "datetime_convert",
+   "predicted": "datetime_query",
+   "confidence": 0.726,
+   "predicted_for_english": "datetime_query"
+  },
+  {
+   "id": 2946,
+   "language": "ta",
+   "text": "அலெக்சா மாஸ்டர் பெட்ரூமில் உள்ள மின்விசிறியை அணை",
+   "english": "alexa turn off the fan in the master bedroom",
+   "label": "iot_wemo_off",
+   "predicted": "iot_hue_lightdim",
+   "confidence": 0.1,
+   "predicted_for_english": "iot_hue_lightoff"
+  },
+  {
+   "id": 4941,
+   "language": "ta",
+   "text": "சூறாவளி செய்தியை பற்றி கூறு",
+   "english": "give me updates on the hurricane news",
+   "label": "news_query",
+   "predicted": "qa_definition",
+   "confidence": 0.392,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 5100,
+   "language": "ta",
+   "text": "siri யோகா அலாரங்களை ரத்து செய்",
+   "english": "siri cancel yoga alarms",
+   "label": "alarm_remove",
+   "predicted": "calendar_remove",
+   "confidence": 0.443,
+   "predicted_for_english": "alarm_remove"
+  },
+  {
+   "id": 5541,
+   "language": "ta",
+   "text": "வார நாட்களில் காலை அலார நேரத்தை எனக்குத் தெரியப்படுத்தவும்",
+   "english": "please let me know the morning alarm time for weekdays",
+   "label": "alarm_query",
+   "predicted": "calendar_set",
+   "confidence": 0.756,
+   "predicted_for_english": "alarm_query"
+  },
+  {
+   "id": 6699,
+   "language": "ta",
+   "text": "பிரபலங்கள் பற்றி கிசுகிசுத்தல்",
+   "english": "gossiping about celebrities",
+   "label": "general_quirky",
+   "predicted": "general_joke",
+   "confidence": 0.191,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 8899,
+   "language": "ta",
+   "text": "விவரங்கள்",
+   "english": "details",
+   "label": "calendar_query",
+   "predicted": "general_quirky",
+   "confidence": 0.746,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 8903,
+   "language": "ta",
+   "text": "சமீபத்திய நிகழ்வுகள் பற்றி சொல்லுங்கள்",
+   "english": "tell about latest events",
+   "label": "calendar_query",
+   "predicted": "news_query",
+   "confidence": 0.527,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 9673,
+   "language": "ta",
+   "text": "எனக்கு பிடித்த ஹாரி பாட்டரின் ஆடியோ புக்கை உங்களால் இயக்க முடியுமா",
+   "english": "can you play my favorite audio book of harry potter",
+   "label": "play_audiobook",
+   "predicted": "play_music",
+   "confidence": 0.684,
+   "predicted_for_english": "play_audiobook"
+  },
+  {
+   "id": 9849,
+   "language": "ta",
+   "text": "ஆடியோ புக் ஜெய் ஹோ பாடலை போடு",
+   "english": "audio book play jai ho",
+   "label": "play_audiobook",
+   "predicted": "play_music",
+   "confidence": 0.648,
+   "predicted_for_english": "play_audiobook"
+  },
+  {
+   "id": 10496,
+   "language": "ta",
+   "text": "எந்தெந்த மளிகைக் கடைகளின் பட்டியலை வைத்திருக்கிறேன்",
+   "english": "which grocery stores have i mad a list with",
+   "label": "lists_query",
+   "predicted": "recommendation_locations",
+   "confidence": 0.924,
+   "predicted_for_english": "recommendation_locations"
+  },
+  {
+   "id": 10988,
+   "language": "ta",
+   "text": "எனது விடுமுறை பட்டியலிலிருந்து அழைப்பு செய்தித்தாளை நீக்கவும்",
+   "english": "delete call newspaper from my vacation list",
+   "label": "lists_remove",
+   "predicted": "calendar_remove",
+   "confidence": 0.501,
+   "predicted_for_english": "lists_remove"
+  },
+  {
+   "id": 11182,
+   "language": "ta",
+   "text": "எனது சுகாதார திட்டமிடல்",
+   "english": "my health planning",
+   "label": "lists_query",
+   "predicted": "calendar_set",
+   "confidence": 0.636,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 11385,
+   "language": "ta",
+   "text": "என்னுடைய இசை பட்டியல்",
+   "english": "can you play my music file",
+   "label": "play_music",
+   "predicted": "music_query",
+   "confidence": 0.763,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 11899,
+   "language": "ta",
+   "text": "பார்க்கத் தகுந்தது என்ன",
+   "english": "what's worth watching",
+   "label": "recommendation_movies",
+   "predicted": "qa_definition",
+   "confidence": 0.916,
+   "predicted_for_english": "qa_definition"
+  },
+  {
+   "id": 12895,
+   "language": "ta",
+   "text": "சில குறிப்பிட்ட பகுதியில் அகலம் அல்லது குறுகலான சாலை",
+   "english": "is the road in some particular area wide or narrow",
+   "label": "transport_traffic",
+   "predicted": "qa_factoid",
+   "confidence": 0.555,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 13645,
+   "language": "ta",
+   "text": "நான் சுவிட்சர்லாந்து க்கு இலவசமாக பயணம் செய்ய விரும்புகிறேன் நீங்கள் என்னை அங்கு அழைத்துச் செல்ல முடியுமா",
+   "english": "i want to take a trip to switzerland for free can you take me there",
+   "label": "general_quirky",
+   "predicted": "transport_ticket",
+   "confidence": 0.581,
+   "predicted_for_english": "transport_ticket"
+  },
+  {
+   "id": 14007,
+   "language": "ta",
+   "text": "ஆழ்குழாய் என்றால் என்ன",
+   "english": "what is a fjord",
+   "label": "qa_factoid",
+   "predicted": "qa_definition",
+   "confidence": 0.973,
+   "predicted_for_english": "qa_definition"
+  },
+  {
+   "id": 14062,
+   "language": "ta",
+   "text": "ஸ்டோன்ஹெஞ்ச் எங்கே உள்ளது",
+   "english": "where is stonehenge",
+   "label": "qa_factoid",
+   "predicted": "recommendation_locations",
+   "confidence": 0.503,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 15134,
+   "language": "ta",
+   "text": "ஐ. பி. எம். பங்கு என்ன",
+   "english": "what is i. b. m. stock at",
+   "label": "qa_stock",
+   "predicted": "calendar_query",
+   "confidence": 0.227,
+   "predicted_for_english": "qa_stock"
+  },
+  {
+   "id": 15475,
+   "language": "ta",
+   "text": "மீண்டும் மின்சாரம் துண்டிக்கப்பட்டதை தமிழ்நாடு மின்சார வாரியத்திற்கு தெரியப்படுத்துங்கள்",
+   "english": "let national grid know the power is out again",
+   "label": "social_post",
+   "predicted": "general_quirky",
+   "confidence": 0.368,
+   "predicted_for_english": "iot_wemo_off"
+  },
+  {
+   "id": 16288,
+   "language": "ta",
+   "text": "நேற்று முதலாளி பற்றி மின்னஞ்சல் அனுப்ப யார் சொல்லுங்கள்",
+   "english": "tell me who send the email about the boss yesterday",
+   "label": "email_query",
+   "predicted": "email_sendemail",
+   "confidence": 0.793,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 2483,
+   "language": "te",
+   "text": "లైట్స్ అన్ని డిం చేయి",
+   "english": "will you dim all the lights",
+   "label": "iot_hue_lightdim",
+   "predicted": "iot_hue_lightoff",
+   "confidence": 0.52,
+   "predicted_for_english": "iot_hue_lightoff"
+  },
+  {
+   "id": 5581,
+   "language": "te",
+   "text": "అసిస్టెంట్ మొత్తం లైబ్రరీ షఫుల్ చేయి",
+   "english": "assistant shuffle entire library",
+   "label": "play_music",
+   "predicted": "play_audiobook",
+   "confidence": 0.191,
+   "predicted_for_english": "play_audiobook"
+  },
+  {
+   "id": 6367,
+   "language": "te",
+   "text": "ఆటలు",
+   "english": "sports",
+   "label": "general_quirky",
+   "predicted": "play_game",
+   "confidence": 0.97,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 6422,
+   "language": "te",
+   "text": "వికీపీడియా విషయాలు",
+   "english": "wikipedia topics",
+   "label": "general_quirky",
+   "predicted": "news_query",
+   "confidence": 0.818,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 6522,
+   "language": "te",
+   "text": "నాకు సమాధానాలు పొందండి",
+   "english": "get me answers",
+   "label": "general_quirky",
+   "predicted": "news_query",
+   "confidence": 0.369,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 7223,
+   "language": "te",
+   "text": "నా స్నేహితుడు సామ్స్ వ్యాపారం ప్రారంభోత్సవం తేదీని చెప్పు",
+   "english": "tell me the date of inauguration of my friend sams business",
+   "label": "calendar_query",
+   "predicted": "general_quirky",
+   "confidence": 0.496,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 7867,
+   "language": "te",
+   "text": "రేపు నా ఉదయం ఎలా ఉంటుంది",
+   "english": "what does my morning look like tomorrow",
+   "label": "calendar_query",
+   "predicted": "general_quirky",
+   "confidence": 0.382,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 8803,
+   "language": "te",
+   "text": "పీజ్ దానికి అలారం సెట్ చేయి",
+   "english": "please set alarm for",
+   "label": "alarm_set",
+   "predicted": "cooking_recipe",
+   "confidence": 0.247,
+   "predicted_for_english": "alarm_set"
+  },
+  {
+   "id": 9606,
+   "language": "te",
+   "text": "ప్యాడ్ యొక్క మేరె దిల్ బి కిట్నా పాగల్ హాయ్ ప్లే చేయి",
+   "english": "play the programs in this required pad's",
+   "label": "play_radio",
+   "predicted": "play_music",
+   "confidence": 0.889,
+   "predicted_for_english": "play_radio"
+  },
+  {
+   "id": 10152,
+   "language": "te",
+   "text": "పనీర్ మంచూరియ చేసే విధానము ఇవ్వు",
+   "english": "get recipe for making a hotdog",
+   "label": "cooking_recipe",
+   "predicted": "takeaway_order",
+   "confidence": 0.433,
+   "predicted_for_english": "cooking_recipe"
+  },
+  {
+   "id": 10242,
+   "language": "te",
+   "text": "వెజిటేరియన్ భోజనము రెసిపి వెతుకు",
+   "english": "look up meal recipe",
+   "label": "cooking_recipe",
+   "predicted": "takeaway_order",
+   "confidence": 0.55,
+   "predicted_for_english": "cooking_recipe"
+  },
+  {
+   "id": 11047,
+   "language": "te",
+   "text": "చివరిగా ప్లే చేసిన పాటను తీసివేయండి",
+   "english": "remove last played song",
+   "label": "lists_remove",
+   "predicted": "music_settings",
+   "confidence": 0.424,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 11693,
+   "language": "te",
+   "text": "ఈరోజు ఏమి కొత్త సినిమాలు వున్నాయి",
+   "english": "what new movies available today",
+   "label": "recommendation_movies",
+   "predicted": "general_quirky",
+   "confidence": 0.434,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 11785,
+   "language": "te",
+   "text": "దేశముదురు",
+   "english": "logan",
+   "label": "recommendation_movies",
+   "predicted": "qa_factoid",
+   "confidence": 0.587,
+   "predicted_for_english": "music_query"
+  },
+  {
+   "id": 12125,
+   "language": "te",
+   "text": "హే olly నేను బుధవారం గోవా కి రైళ్లను పొందాలనుకుంటున్నాను",
+   "english": "hey olly i want to get trains to manchester on wednesday",
+   "label": "transport_ticket",
+   "predicted": "general_quirky",
+   "confidence": 0.121,
+   "predicted_for_english": "transport_query"
+  },
+  {
+   "id": 12550,
+   "language": "te",
+   "text": "డిస్నీ ప్రపంచానికి వెళ్ళటానికి సూచనలు",
+   "english": "directions to disney world",
+   "label": "transport_query",
+   "predicted": "general_quirky",
+   "confidence": 0.672,
+   "predicted_for_english": "transport_query"
+  },
+  {
+   "id": 12978,
+   "language": "te",
+   "text": "బ్రౌజింగ్ సెంటర్లు",
+   "english": "browsing centers",
+   "label": "qa_maths",
+   "predicted": "recommendation_locations",
+   "confidence": 0.648,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 13462,
+   "language": "te",
+   "text": "గణిత సమస్యను పరిష్కరించండి",
+   "english": "solve math issue",
+   "label": "qa_maths",
+   "predicted": "general_quirky",
+   "confidence": 0.611,
+   "predicted_for_english": "qa_maths"
+  },
+  {
+   "id": 14007,
+   "language": "te",
+   "text": "గల్ఫ్ అంటే ఏమిటి",
+   "english": "what is a fjord",
+   "label": "qa_factoid",
+   "predicted": "qa_definition",
+   "confidence": 0.999,
+   "predicted_for_english": "qa_definition"
+  },
+  {
+   "id": 14205,
+   "language": "te",
+   "text": "నేను ఈరోజు డౌ స్టాక్స్‌లో పెట్టుబడి పెడితే నేను ఎప్పుడు ధనవంతులు అవుతాను మరియు ఐదు తర్వాత వచ్చే రాబడి ఏమిటో దయచేసి నాకు చెప్పండి",
+   "english": "please tell me when i can become rich if i invested in dow stocks today and what will be the return after five years",
+   "label": "qa_stock",
+   "predicted": "general_quirky",
+   "confidence": 0.49,
+   "predicted_for_english": "qa_stock"
+  },
+  {
+   "id": 14479,
+   "language": "te",
+   "text": "నాకు సూర్యచంద్రుల మధ్య దూరం చెప్పండి",
+   "english": "tell me distance between sun and moon",
+   "label": "qa_factoid",
+   "predicted": "recommendation_locations",
+   "confidence": 0.566,
+   "predicted_for_english": "calendar_set"
+  },
+  {
+   "id": 15588,
+   "language": "te",
+   "text": "ఓపెన్ బొమ్మలను ప్రదర్శించే గది పోస్ట్ వీడియో పేరు",
+   "english": "open gallery post video name",
+   "label": "social_post",
+   "predicted": "recommendation_movies",
+   "confidence": 0.554,
+   "predicted_for_english": "social_post"
+  },
+  {
+   "id": 16176,
+   "language": "te",
+   "text": "బదులు తయారు చేయి",
+   "english": "compose reply",
+   "label": "email_sendemail",
+   "predicted": "lists_createoradd",
+   "confidence": 0.397,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 16423,
+   "language": "te",
+   "text": "రాత్రి భోజనం ఎప్పుడు అని రవి కి ఈమెయిల్ చెయ్యి",
+   "english": "send email to robert what time is dinner",
+   "label": "email_sendemail",
+   "predicted": "transport_query",
+   "confidence": 0.529,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 16493,
+   "language": "te",
+   "text": "మా అమ్మ నాకు ఇమెయిల్ పంపింది",
+   "english": "did my mom send me an email",
+   "label": "email_query",
+   "predicted": "email_sendemail",
+   "confidence": 0.521,
+   "predicted_for_english": "email_query"
+  },
+  {
+   "id": 1085,
+   "language": "bn",
+   "text": "ভাল সহকর্মী",
+   "english": "good assistants",
+   "label": "news_query",
+   "predicted": "general_quirky",
+   "confidence": 0.801,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 1179,
+   "language": "bn",
+   "text": "কখনও আমাকে কোন লোকসঙ্গীত",
+   "english": "never ever play me any country",
+   "label": "music_dislikeness",
+   "predicted": "general_quirky",
+   "confidence": 0.209,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 1569,
+   "language": "bn",
+   "text": "আমি কি একটি এসপ্রেসো পেতে পারি",
+   "english": "can i have an espresso please",
+   "label": "iot_coffee",
+   "predicted": "qa_definition",
+   "confidence": 0.597,
+   "predicted_for_english": "iot_coffee"
+  },
+  {
+   "id": 2665,
+   "language": "bn",
+   "text": "ঢাকা সিটি কাউন্সিল গৃহহীনদের জন্য কি করছেন",
+   "english": "what is the seattle city council doing about homelessness",
+   "label": "news_query",
+   "predicted": "qa_factoid",
+   "confidence": 0.705,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 4622,
+   "language": "bn",
+   "text": "দুই লেভেলে আলো ম্লান করুন",
+   "english": "dim the lights to level two",
+   "label": "iot_hue_lightdim",
+   "predicted": "iot_hue_lightchange",
+   "confidence": 0.356,
+   "predicted_for_english": "iot_hue_lightdim"
+  },
+  {
+   "id": 4728,
+   "language": "bn",
+   "text": "শেয়ার বাজারের সমস্ত খবরের জন্য বিজ্ঞপ্তি চালু করুন",
+   "english": "turn on notification for all news on the stock market",
+   "label": "qa_stock",
+   "predicted": "news_query",
+   "confidence": 0.376,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 5744,
+   "language": "bn",
+   "text": "আমার জন্মদিন পরের বছর কোন দিন পড়ে",
+   "english": "what day does my birthday fall on next year",
+   "label": "datetime_query",
+   "predicted": "calendar_query",
+   "confidence": 0.726,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 6071,
+   "language": "bn",
+   "text": "আমার অর্ডার কি এখন পিক-আপ করার জন্য প্রস্তুত",
+   "english": "is my order ready for pick up now",
+   "label": "takeaway_query",
+   "predicted": "takeaway_order",
+   "confidence": 0.411,
+   "predicted_for_english": "takeaway_query"
+  },
+  {
+   "id": 6381,
+   "language": "bn",
+   "text": "আরে কিছু ভালো বই শীঘ্রই আসছে কি",
+   "english": "hey what are some good movies coming out soon",
+   "label": "general_quirky",
+   "predicted": "recommendation_movies",
+   "confidence": 0.467,
+   "predicted_for_english": "recommendation_movies"
+  },
+  {
+   "id": 6603,
+   "language": "bn",
+   "text": "মিরপুর এ কোন সময়ে গরম করার মাত্রা",
+   "english": "heating levels at what times in the apt",
+   "label": "general_quirky",
+   "predicted": "weather_query",
+   "confidence": 0.594,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 7239,
+   "language": "bn",
+   "text": "রাত আটটায় আমাকে ঔষধ নেওয়ার জন্য মনে করান",
+   "english": "remind to at eight p. m. to take my medicine",
+   "label": "calendar_set",
+   "predicted": "alarm_set",
+   "confidence": 0.611,
+   "predicted_for_english": "calendar_set"
+  },
+  {
+   "id": 8089,
+   "language": "bn",
+   "text": "আমার মিটিং কখন আছে",
+   "english": "when is my meeting",
+   "label": "calendar_set",
+   "predicted": "calendar_query",
+   "confidence": 0.992,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 10351,
+   "language": "bn",
+   "text": "papa pear saga খোলো",
+   "english": "open papa pear saga",
+   "label": "play_game",
+   "predicted": "qa_factoid",
+   "confidence": 0.44,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 10449,
+   "language": "bn",
+   "text": "আমি আগামী সপ্তাহে কক্সবাজার ট্রিপ বাতিল করতে চাই",
+   "english": "i'd like to cancel the trip to vegas next week",
+   "label": "lists_remove",
+   "predicted": "calendar_remove",
+   "confidence": 0.553,
+   "predicted_for_english": "calendar_remove"
+  },
+  {
+   "id": 11712,
+   "language": "bn",
+   "text": "আমাকে সব স্থানীয় ঘটনা বলুন",
+   "english": "tell me all local events",
+   "label": "recommendation_events",
+   "predicted": "calendar_query",
+   "confidence": 0.407,
+   "predicted_for_english": "recommendation_events"
+  },
+  {
+   "id": 12107,
+   "language": "bn",
+   "text": "আমার একটা জায়গা দরকার যেটা আমাকে খুলনা pizza ডেলিভারি করবে",
+   "english": "i need a place that will deliver pizza to me in benton are",
+   "label": "recommendation_locations",
+   "predicted": "takeaway_query",
+   "confidence": 0.601,
+   "predicted_for_english": "takeaway_order"
+  },
+  {
+   "id": 13113,
+   "language": "bn",
+   "text": "সাকিব খানের পরবর্তী সিনেমার তথ্য দিন",
+   "english": "please give me information next movie of aamir khan",
+   "label": "qa_factoid",
+   "predicted": "news_query",
+   "confidence": 0.379,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 13139,
+   "language": "bn",
+   "text": "প্রবল সামুদ্রিক ঝড় কি",
+   "english": "what is hurricane",
+   "label": "qa_definition",
+   "predicted": "weather_query",
+   "confidence": 0.967,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 13227,
+   "language": "bn",
+   "text": "নিজেকে সুখী করার জন্য আমি যা করতে পারি তার নিকশ কালো এই আধাঁরে",
+   "english": "sum up all the things for me i could do to make myself happier",
+   "label": "general_quirky",
+   "predicted": "play_music",
+   "confidence": 0.321,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 13462,
+   "language": "bn",
+   "text": "গণিত সমস্যা সমাধান করুন",
+   "english": "solve math issue",
+   "label": "qa_maths",
+   "predicted": "general_quirky",
+   "confidence": 0.747,
+   "predicted_for_english": "qa_maths"
+  },
+  {
+   "id": 13522,
+   "language": "bn",
+   "text": "পৃথিবী কখন শেষ হয়ে যাবে",
+   "english": "will the world come to an end when",
+   "label": "general_quirky",
+   "predicted": "qa_factoid",
+   "confidence": 0.725,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 14227,
+   "language": "bn",
+   "text": "টাকা বনাম রুপির কত",
+   "english": "how much is the euro versus the canadian dollar",
+   "label": "qa_currency",
+   "predicted": "qa_factoid",
+   "confidence": 0.505,
+   "predicted_for_english": "qa_currency"
+  },
+  {
+   "id": 14230,
+   "language": "bn",
+   "text": "জয়া আহসানের সেরা পাঁচটি সিনেমার তালিকা",
+   "english": "list top five movies of emma watson",
+   "label": "qa_factoid",
+   "predicted": "recommendation_movies",
+   "confidence": 0.4,
+   "predicted_for_english": "recommendation_movies"
+  },
+  {
+   "id": 14737,
+   "language": "bn",
+   "text": "ঠিক আছে গুগল মুরগীর মাংস রান্না করার সবচেয়ে সহজ এবং দ্রুততম উপায় কি",
+   "english": "ok google what's the easiest and quickest way to cook a turkey",
+   "label": "cooking_query",
+   "predicted": "cooking_recipe",
+   "confidence": 0.922,
+   "predicted_for_english": "cooking_recipe"
+  },
+  {
+   "id": 17140,
+   "language": "bn",
+   "text": "আমি শুধু পড়া ইমেল উত্তর দয়া করে",
+   "english": "please respond to the email i just read",
+   "label": "email_sendemail",
+   "predicted": "email_query",
+   "confidence": 0.765,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 188,
+   "language": "kn",
+   "text": "ವಾಲ್ಯೂಮ್ ಏರಿಸು",
+   "english": "volume up",
+   "label": "audio_volume_up",
+   "predicted": "alarm_set",
+   "confidence": 0.2,
+   "predicted_for_english": "audio_volume_up"
+  },
+  {
+   "id": 711,
+   "language": "kn",
+   "text": "ಹಾಸನ ಟೈಮ್ಸ್‌ನ ಮುಖ್ಯಾಂಶಗಳನ್ನು ಓದಿ",
+   "english": "read the headlines from new york times",
+   "label": "news_query",
+   "predicted": "play_audiobook",
+   "confidence": 0.634,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 1189,
+   "language": "kn",
+   "text": "ಅದು ರಾತ್ರಿ ಹತ್ತುಗಂಟೆಗೆ ಶ್ರವಣಬೆಳಗೊಳ ಶಿವಮೊಗ್ಗ ಸಮಯ ಎಷ್ಟು",
+   "english": "if it's ten p. m. in california what time is it in alabama",
+   "label": "datetime_convert",
+   "predicted": "datetime_query",
+   "confidence": 0.821,
+   "predicted_for_english": "datetime_convert"
+  },
+  {
+   "id": 2932,
+   "language": "kn",
+   "text": "ಮುಂದಿನ ಆಟದ ವಾತಾವರಣ",
+   "english": "next play atmosphere",
+   "label": "play_music",
+   "predicted": "play_podcasts",
+   "confidence": 0.196,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 3926,
+   "language": "kn",
+   "text": "ಮೈನೆ ಇಂದಿನಿಂದ ಎಷ್ಟು ಹಿಮವನ್ನು ಪಡೆದಿದೆ",
+   "english": "how much snow has maine received as of today",
+   "label": "weather_query",
+   "predicted": "qa_factoid",
+   "confidence": 0.348,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 4786,
+   "language": "kn",
+   "text": "ನಾನು ಬೆಚ್ಚಗಾಗಬೇಕೇ",
+   "english": "will i need to be warm",
+   "label": "weather_query",
+   "predicted": "general_quirky",
+   "confidence": 0.255,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 5636,
+   "language": "kn",
+   "text": "ಈ ವಾರಾಂತ್ಯದಲ್ಲಿ ನನಗೆ ಸನ್‌ಬ್ಲಾಕ್ ಅಗತ್ಯವಿದೆಯೇ",
+   "english": "will i need sunblock this weekend",
+   "label": "weather_query",
+   "predicted": "calendar_query",
+   "confidence": 0.328,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 6420,
+   "language": "kn",
+   "text": "ಕ್ಷುಲ್ಲಕ",
+   "english": "trivia",
+   "label": "general_quirky",
+   "predicted": "general_joke",
+   "confidence": 0.268,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 6522,
+   "language": "kn",
+   "text": "ನನಗೆ ಉತ್ತರಗಳನ್ನು ಪಡೆಯಿರಿ",
+   "english": "get me answers",
+   "label": "general_quirky",
+   "predicted": "news_query",
+   "confidence": 0.381,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 6570,
+   "language": "kn",
+   "text": "ಸ್. ಪಿ. ಬಿ. ಬಾಲಸುಬ್ರಮಣ್ಯಂ ಬಗ್ಗೆ ಹೇಳಿ",
+   "english": "tell me about rihana",
+   "label": "general_quirky",
+   "predicted": "qa_factoid",
+   "confidence": 0.466,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 6599,
+   "language": "kn",
+   "text": "ಬ್ರಹ್ಮಾಂಡ",
+   "english": "the cosmos",
+   "label": "general_quirky",
+   "predicted": "news_query",
+   "confidence": 0.449,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 7255,
+   "language": "kn",
+   "text": "ನಾನು ನಾಳೆಗೆ ಏನು ನಿಗದಿಪಡಿಸಿದ್ದೇನೆ ನಾನು ರದ್ದುಗೊಳಿಸಬೇಕಾಗಿದೆ",
+   "english": "what do i have scheduled for tomorrow i need to cancel",
+   "label": "calendar_remove",
+   "predicted": "calendar_query",
+   "confidence": 0.378,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 8057,
+   "language": "kn",
+   "text": "ಈ ವಾರಾಂತ್ಯದಲ್ಲಿ ಏನಾಗುತ್ತಿದೆ",
+   "english": "what is happening this weekend",
+   "label": "calendar_query",
+   "predicted": "recommendation_events",
+   "confidence": 0.956,
+   "predicted_for_english": "recommendation_events"
+  },
+  {
+   "id": 8253,
+   "language": "kn",
+   "text": "ನಾನು ಪ್ರತಿದಿನ ಬೆಳಗ್ಗೆ ಐದು ಗಂಟೆಗೆ ಏಳಲು ಜ್ಞಾಪನೆಯನ್ನು ಹೊಂದಿಸಿ",
+   "english": "set a reminder i need to wake up at five am every morning",
+   "label": "alarm_set",
+   "predicted": "calendar_set",
+   "confidence": 0.926,
+   "predicted_for_english": "alarm_set"
+  },
+  {
+   "id": 8953,
+   "language": "kn",
+   "text": "ಮಂಗಳವಾರದ ಸಭೆಯ ಬಗ್ಗೆ ನನಗೆ ತಿಳಿಸಿ",
+   "english": "let me know of the meeting on tuesday",
+   "label": "calendar_set",
+   "predicted": "calendar_query",
+   "confidence": 0.559,
+   "predicted_for_english": "calendar_set"
+  },
+  {
+   "id": 10020,
+   "language": "kn",
+   "text": "ನನಗೆ ರೆಸಿಪೀಸ್ ಗಳನ್ನು ನೀಡಿ",
+   "english": "give me recipes",
+   "label": "cooking_recipe",
+   "predicted": "takeaway_order",
+   "confidence": 0.368,
+   "predicted_for_english": "cooking_recipe"
+  },
+  {
+   "id": 10255,
+   "language": "kn",
+   "text": "ನನಗೆ ಚೆಸ್ ಆಡಬೇಕೆಂದು ಅನಿಸುತ್ತದೆ ನೀವು ಅದನ್ನು ಆಡಬಹುದೇ",
+   "english": "i feel like playing chess can you play that",
+   "label": "play_game",
+   "predicted": "play_music",
+   "confidence": 0.395,
+   "predicted_for_english": "play_game"
+  },
+  {
+   "id": 12149,
+   "language": "kn",
+   "text": "ಓಲಿ ಯುರೋಸ್ಟಾರ್‌ನಲ್ಲಿ ಸಂಜೆ ಐದು ಗಂಟೆಗೆ ಬೆಂಗಳೂರುಗೆ ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡಿ ಈ ಶುಕ್ರವಾರ",
+   "english": "olly book a ticket to paris on eurostar at five p. m. this friday",
+   "label": "transport_ticket",
+   "predicted": "calendar_set",
+   "confidence": 0.534,
+   "predicted_for_english": "transport_ticket"
+  },
+  {
+   "id": 12352,
+   "language": "kn",
+   "text": "ನಾಳೆ ಬೆಳಗ್ಗೆ ಏರ್ಪೋರ್ಟ್ ಕ್ಕೆ ಟ್ಯಾಕ್ಸಿ ಬುಕ್ ಮಾಡಿ",
+   "english": "book a taxi to the airport for tomorrow morning",
+   "label": "transport_taxi",
+   "predicted": "transport_ticket",
+   "confidence": 0.836,
+   "predicted_for_english": "transport_taxi"
+  },
+  {
+   "id": 12978,
+   "language": "kn",
+   "text": "ಬ್ರೌಸಿಂಗ್ ಕೇಂದ್ರಗಳು",
+   "english": "browsing centers",
+   "label": "qa_maths",
+   "predicted": "play_radio",
+   "confidence": 0.409,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 13510,
+   "language": "kn",
+   "text": "ಇಪ್ಪತ್ತನಾಲ್ಕು ಬಾರಿ ಇಪ್ಪತ್ತನಾಲ್ಕು ಏನು",
+   "english": "what is twenty four times twenty four",
+   "label": "qa_maths",
+   "predicted": "datetime_query",
+   "confidence": 0.434,
+   "predicted_for_english": "qa_maths"
+  },
+  {
+   "id": 15043,
+   "language": "kn",
+   "text": "ಯಾವ ಸೇಬು ವ್ಯಾಪಾರ",
+   "english": "what apple trading at",
+   "label": "qa_stock",
+   "predicted": "general_quirky",
+   "confidence": 0.535,
+   "predicted_for_english": "qa_stock"
+  },
+  {
+   "id": 15157,
+   "language": "kn",
+   "text": "ನನ್ನ ತಾಯಿ ಕೊನೆಯದಾಗಿ ಹೇಳಿದ್ದು ಏನು",
+   "english": "what was the last thing my mom said",
+   "label": "social_query",
+   "predicted": "general_quirky",
+   "confidence": 0.5,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 16160,
+   "language": "kn",
+   "text": "ಮುಕ್ತ ಉತ್ತರ",
+   "english": "open reply",
+   "label": "email_sendemail",
+   "predicted": "news_query",
+   "confidence": 0.73,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 16176,
+   "language": "kn",
+   "text": "ಉತ್ತರವನ್ನು ರಚಿಸಿ",
+   "english": "compose reply",
+   "label": "email_sendemail",
+   "predicted": "qa_factoid",
+   "confidence": 0.376,
+   "predicted_for_english": "email_sendemail"
+  },
+  {
+   "id": 626,
+   "language": "ml",
+   "text": "മൃഗത്തിൻ്റെ അറുനൂറ്റി അറുപത്തിയാറ് എണ്ണം കേൾക്കട്ടെ",
+   "english": "please let me hear six hundred and sixty six the number of the beast",
+   "label": "play_music",
+   "predicted": "play_audiobook",
+   "confidence": 0.524,
+   "predicted_for_english": "qa_maths"
+  },
+  {
+   "id": 2478,
+   "language": "ml",
+   "text": "ഓർഡർ പാഴ്സൽ",
+   "english": "order take-out",
+   "label": "takeaway_order",
+   "predicted": "music_settings",
+   "confidence": 0.264,
+   "predicted_for_english": "takeaway_order"
+  },
+  {
+   "id": 2625,
+   "language": "ml",
+   "text": "പുതിയ ദാതാവിൽ നിന്ന് ഞങ്ങൾക്ക് ഏതെങ്കിലും അപ്‌ഡേറ്റ് ലഭിച്ചിട്ടുണ്ടോ",
+   "english": "did we get any update from the new provider",
+   "label": "news_query",
+   "predicted": "email_query",
+   "confidence": 0.946,
+   "predicted_for_english": "email_query"
+  },
+  {
+   "id": 3134,
+   "language": "ml",
+   "text": "സമീപം ത്തുനിന്നും എന്ത് സ്ഥലം ഞാൻ പറയും എടുത്തു കൊണ്ട് പോകുക",
+   "english": "what places can i order take-out from near by",
+   "label": "takeaway_order",
+   "predicted": "recommendation_locations",
+   "confidence": 0.538,
+   "predicted_for_english": "takeaway_order"
+  },
+  {
+   "id": 3968,
+   "language": "ml",
+   "text": "മെലഡി",
+   "english": "indie",
+   "label": "play_music",
+   "predicted": "general_quirky",
+   "confidence": 0.36,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 4008,
+   "language": "ml",
+   "text": "ആവർത്തനം ഓണാക്കുക",
+   "english": "turn on repeat",
+   "label": "music_settings",
+   "predicted": "calendar_set",
+   "confidence": 0.806,
+   "predicted_for_english": "music_settings"
+  },
+  {
+   "id": 4674,
+   "language": "ml",
+   "text": "എപ്പോഴാണ് ട്രംപിന്റെ അടുത്ത പത്രസമ്മേളനം",
+   "english": "when is trumps next press conference",
+   "label": "news_query",
+   "predicted": "calendar_query",
+   "confidence": 0.53,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 5386,
+   "language": "ml",
+   "text": "ഏത് പാട്ടാണ് പാടികൊണ്ടിരിക്കുന്നത്",
+   "english": "what is the song playing",
+   "label": "music_query",
+   "predicted": "play_podcasts",
+   "confidence": 0.445,
+   "predicted_for_english": "music_query"
+  },
+  {
+   "id": 5867,
+   "language": "ml",
+   "text": "അലാറത്തിൻ്റെ സമയത്തെക്കുറിച്ച് എന്നോട് പറയൂ",
+   "english": "tell me about the alarm timings",
+   "label": "alarm_query",
+   "predicted": "calendar_query",
+   "confidence": 0.342,
+   "predicted_for_english": "alarm_query"
+  },
+  {
+   "id": 6131,
+   "language": "ml",
+   "text": "എന്റെ പുതുതായി ട്ടുള്ള എന്തെങ്കിലും പ്ലേലിസ്റ്റ് വെക്കുക",
+   "english": "play anything in my recent playlist",
+   "label": "play_music",
+   "predicted": "lists_createoradd",
+   "confidence": 0.783,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 6655,
+   "language": "ml",
+   "text": "പലചരക്ക് കടയിൽ ആവശ്യമായ ചേരുവകൾ",
+   "english": "ingredients needed at grocery store",
+   "label": "general_quirky",
+   "predicted": "lists_createoradd",
+   "confidence": 0.351,
+   "predicted_for_english": "recommendation_locations"
+  },
+  {
+   "id": 7016,
+   "language": "ml",
+   "text": "എൻ്റെ കലണ്ടറിൽ വരാനിരിക്കുന്ന എന്തെങ്കിലും ഇവൻ്റുകൾ ഉണ്ടോ",
+   "english": "are there any upcoming events on my calendar",
+   "label": "calendar_query",
+   "predicted": "recommendation_events",
+   "confidence": 0.574,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 7688,
+   "language": "ml",
+   "text": "എനിക്ക് ഏതെങ്കിലും ഓര്‍മപ്പെടുത്തലുകള്‍ തീർച്ചപ്പെടുത്തിയിട്ടില്ലേ",
+   "english": "do i have any reminders pending",
+   "label": "calendar_query",
+   "predicted": "email_query",
+   "confidence": 0.49,
+   "predicted_for_english": "calendar_query"
+  },
+  {
+   "id": 8848,
+   "language": "ml",
+   "text": "എന്റെ കുട എടുക്കാൻ എന്നോട് പറയൂ കാരണം ഇന്ന് നല്ല ചൂടായിരിക്കും",
+   "english": "please tell me to take my umbrella because it will be very hot today",
+   "label": "calendar_set",
+   "predicted": "weather_query",
+   "confidence": 0.565,
+   "predicted_for_english": "weather_query"
+  },
+  {
+   "id": 11047,
+   "language": "ml",
+   "text": "അവസാനം പ്ലേ ചെയ്ത ഗാനം നീക്കം ചെയ്യുക",
+   "english": "remove last played song",
+   "label": "lists_remove",
+   "predicted": "play_music",
+   "confidence": 0.868,
+   "predicted_for_english": "play_music"
+  },
+  {
+   "id": 12108,
+   "language": "ml",
+   "text": "കണ്ണൂരില്‍ ചൈനീസ് സ്ഥലങ്ങൾ ഉണ്ടോ",
+   "english": "is there any chinese places in benton are",
+   "label": "recommendation_locations",
+   "predicted": "qa_factoid",
+   "confidence": 0.574,
+   "predicted_for_english": "qa_factoid"
+  },
+  {
+   "id": 12977,
+   "language": "ml",
+   "text": "ഗൂഗിൾ",
+   "english": "google",
+   "label": "qa_maths",
+   "predicted": "music_query",
+   "confidence": 0.202,
+   "predicted_for_english": "qa_definition"
+  },
+  {
+   "id": 13490,
+   "language": "ml",
+   "text": "കഴിഞ്ഞ ആഴ്‌ചയിലെ കൊച്ചിലെ കാലാവസ്ഥയും നാസ്ഡാക്ക് വിലയും തമ്മിൽ ഒരു ബന്ധമുണ്ടോ",
+   "english": "is there a correlation between the weather in beijing and nasdaq prices over the last week",
+   "label": "general_quirky",
+   "predicted": "weather_query",
+   "confidence": 0.659,
+   "predicted_for_english": "qa_stock"
+  },
+  {
+   "id": 13576,
+   "language": "ml",
+   "text": "അടുത്ത ടൂറിംഗ് എപ്പോഴാണ്",
+   "english": "when is the next touring",
+   "label": "general_quirky",
+   "predicted": "transport_query",
+   "confidence": 0.25,
+   "predicted_for_english": "transport_query"
+  },
+  {
+   "id": 13756,
+   "language": "ml",
+   "text": "എന്നെക്കുറിച്ചുള്ള വിവരങ്ങള്‍ കണ്ടെത്തുക",
+   "english": "find me info on",
+   "label": "qa_definition",
+   "predicted": "qa_factoid",
+   "confidence": 0.489,
+   "predicted_for_english": "email_querycontact"
+  },
+  {
+   "id": 14393,
+   "language": "ml",
+   "text": "രാഷ്ട്രീയത്തിന്റെ നിലവിലെ അവസ്ഥ വിവരിക്കുക",
+   "english": "describe the current state of politics",
+   "label": "qa_factoid",
+   "predicted": "general_quirky",
+   "confidence": 0.771,
+   "predicted_for_english": "general_quirky"
+  },
+  {
+   "id": 14645,
+   "language": "ml",
+   "text": "സ്റ്റോക്ക് കമ്പനിയുടെ പേര്",
+   "english": "stock company name",
+   "label": "qa_stock",
+   "predicted": "social_post",
+   "confidence": 0.47,
+   "predicted_for_english": "qa_stock"
+  },
+  {
+   "id": 15065,
+   "language": "ml",
+   "text": "സി എ എങ്ങനെയാണ് ഗുജറാത്തിലെ ആളുകളെ ബാധിക്കാൻ പോകുന്നതെന്ന് നോക്കാമൊ",
+   "english": "tell me how brexit is going to affect e. u. citizens in the long and mid terms",
+   "label": "qa_factoid",
+   "predicted": "general_quirky",
+   "confidence": 0.308,
+   "predicted_for_english": "news_query"
+  },
+  {
+   "id": 15265,
+   "language": "ml",
+   "text": "ഫോളോവേഴ്‌സിന്റെ ആകെ എണ്ണം ഉൾപ്പെടെ എന്റെ ട്വിറ്റർ ഹാൻഡിൽ പ്രൊഫൈലിന്റെ വിശദാംശങ്ങൾ തരൂ",
+   "english": "give me details of my twitter handle profile including the total number of followers",
+   "label": "social_query",
+   "predicted": "social_post",
+   "confidence": 0.291,
+   "predicted_for_english": "social_query"
+  },
+  {
+   "id": 15805,
+   "language": "ml",
+   "text": "ഡേവിഡ് നാളത്തെ മീറ്റിംഗിനെക്കുറിച്ച് ഇമെയിൽ ഡേവിഡ് നമുക്ക് ഉച്ചയ്ക്ക് ശേഷം മീറ്റിംഗ് നടത്താമോ",
+   "english": "email david about the meeting tomorrow david can we have the meeting in the afternoon",
+   "label": "email_sendemail",
+   "predicted": "calendar_query",
+   "confidence": 0.47,
+   "predicted_for_english": "email_sendemail"
+  }
+ ]
+}

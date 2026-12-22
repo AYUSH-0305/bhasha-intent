@@ -1,0 +1,129 @@
+{
+ "model": "e5-small",
+ "c": 0.1,
+ "weight": {
+  "50": 5.0,
+  "100": 1.0,
+  "500": 1.0,
+  "1000": 1.0
+ },
+ "rehearsal_macro_f1": 0.6178085457192224,
+ "trials": [
+  {
+   "step": "c",
+   "c": 0.001,
+   "en_hi_dev_macro_f1": 0.7566976218876278
+  },
+  {
+   "step": "c",
+   "c": 0.01,
+   "en_hi_dev_macro_f1": 0.8221080916605961
+  },
+  {
+   "step": "c",
+   "c": 0.1,
+   "en_hi_dev_macro_f1": 0.831195678184177
+  },
+  {
+   "step": "c",
+   "c": 1.0,
+   "en_hi_dev_macro_f1": 0.8162428308994605
+  },
+  {
+   "step": "weight",
+   "n": 50.0,
+   "weight": 1.0,
+   "hi_dev_macro_f1": 0.6710273663629298
+  },
+  {
+   "step": "weight",
+   "n": 50.0,
+   "weight": 5.0,
+   "hi_dev_macro_f1": 0.6733516353139659
+  },
+  {
+   "step": "weight",
+   "n": 50.0,
+   "weight": 25.0,
+   "hi_dev_macro_f1": 0.668398111247086
+  },
+  {
+   "step": "weight",
+   "n": 50.0,
+   "weight": 100.0,
+   "hi_dev_macro_f1": 0.6431189665379322
+  },
+  {
+   "step": "weight",
+   "n": 100.0,
+   "weight": 1.0,
+   "hi_dev_macro_f1": 0.6861153999988736
+  },
+  {
+   "step": "weight",
+   "n": 100.0,
+   "weight": 5.0,
+   "hi_dev_macro_f1": 0.6761088839721627
+  },
+  {
+   "step": "weight",
+   "n": 100.0,
+   "weight": 25.0,
+   "hi_dev_macro_f1": 0.6594716766439905
+  },
+  {
+   "step": "weight",
+   "n": 100.0,
+   "weight": 100.0,
+   "hi_dev_macro_f1": 0.6405382520339079
+  },
+  {
+   "step": "weight",
+   "n": 500.0,
+   "weight": 1.0,
+   "hi_dev_macro_f1": 0.7116339518690775
+  },
+  {
+   "step": "weight",
+   "n": 500.0,
+   "weight": 5.0,
+   "hi_dev_macro_f1": 0.7109135545423437
+  },
+  {
+   "step": "weight",
+   "n": 500.0,
+   "weight": 25.0,
+   "hi_dev_macro_f1": 0.7023701465892773
+  },
+  {
+   "step": "weight",
+   "n": 500.0,
+   "weight": 100.0,
+   "hi_dev_macro_f1": 0.6856776671241053
+  },
+  {
+   "step": "weight",
+   "n": 1000.0,
+   "weight": 1.0,
+   "hi_dev_macro_f1": 0.7455363209470418
+  },
+  {
+   "step": "weight",
+   "n": 1000.0,
+   "weight": 5.0,
+   "hi_dev_macro_f1": 0.7349461722754169
+  },
+  {
+   "step": "weight",
+   "n": 1000.0,
+   "weight": 25.0,
+   "hi_dev_macro_f1": 0.7327620378983363
+  },
+  {
+   "step": "weight",
+   "n": 1000.0,
+   "weight": 100.0,
+   "hi_dev_macro_f1": 0.7179013304414352
+  }
+ ]
+}
