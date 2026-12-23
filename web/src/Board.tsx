@@ -12,6 +12,13 @@ const HEADS: { value: Head; label: string }[] = [
 
 const percent = (value: number) => `${Math.round(value * 100)}%`
 
+/** Confidence in words. A rounded 100% or 0% would claim a certainty the model does not have. */
+function confidenceText(value: number) {
+  if (value > 0.99) return 'over 99%'
+  if (value < 0.01) return 'under 1%'
+  return percent(value)
+}
+
 export function Board() {
   const [exampleIndex, setExampleIndex] = useState(0)
   const [language, setLanguage] = useState<Language | null>('ta')
@@ -162,8 +169,8 @@ function Answer({ prediction, stale }: { prediction: Prediction; stale: boolean 
       <p className="verdict">{abstained ? 'Not sure' : intentLabel(top.intent)}</p>
       <p className="verdict-note">
         {abstained
-          ? `The closest guess has ${percent(top.confidence)} confidence. This model answers from ${percent(threshold)}.`
-          : `${percent(top.confidence)} confidence. This model answers from ${percent(threshold)}.`}
+          ? `The closest guess has ${confidenceText(top.confidence)} confidence. This model answers from ${percent(threshold)}.`
+          : `Confidence ${confidenceText(top.confidence)}. This model answers from ${percent(threshold)}.`}
       </p>
       <ol className={abstained ? 'guesses unsure' : 'guesses'}>
         {prediction.intents.map(({ intent, confidence }) => (
@@ -173,7 +180,7 @@ function Answer({ prediction, stale }: { prediction: Prediction; stale: boolean 
               <span style={{ inlineSize: percent(confidence) }} />
               <i style={{ insetInlineStart: percent(threshold) }} />
             </span>
-            <span className="guess-value">{percent(confidence)}</span>
+            <span className="guess-value">{confidenceText(confidence)}</span>
           </li>
         ))}
       </ol>
@@ -198,7 +205,7 @@ function LineResult({
       {outcome === 'unsure' ? 'Not sure' : intentLabel(top.intent)}
       <small>
         {outcome === 'wrong' && 'wrong, '}
-        {percent(top.confidence)}
+        {confidenceText(top.confidence)}
       </small>
     </span>
   )

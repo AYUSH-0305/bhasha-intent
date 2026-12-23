@@ -185,7 +185,7 @@ class Summary:
         correct = (self.predictions(group) == self.truth).ravel()
         return {
             "language": group[3],
-            "curve": [asdict(p) for p in coverage_curve(conf, correct, GRID[::5])],
+            "curve": [asdict(p) for p in coverage_curve(conf, correct, GRID)],
             "at_threshold": asdict(coverage_curve(conf, correct, np.array([threshold]))[0]),
             "reliability": [asdict(b) for b in reliability(conf, correct)],
         }

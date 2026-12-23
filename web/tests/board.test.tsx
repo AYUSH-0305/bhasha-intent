@@ -39,8 +39,23 @@ const answerArea = () => document.querySelector('.answer') as HTMLElement
 test('shows the intent for the picked sentence in all seven languages', async () => {
   serve(() => sure)
   render(<Board />)
-  expect(await within(answerArea()).findByText('91% confidence.', { exact: false })).toBeTruthy()
+  expect(await within(answerArea()).findByText('Confidence 91%.', { exact: false })).toBeTruthy()
   expect(document.querySelectorAll('.versions li')).toHaveLength(7)
+})
+
+test('extreme confidence is not rounded to certainty', async () => {
+  serve(() => ({
+    ...sure,
+    intents: [
+      { intent: 'play_music', confidence: 0.998 },
+      { intent: 'play_radio', confidence: 0.001 },
+    ],
+  }))
+  render(<Board />)
+  expect(
+    await within(answerArea()).findByText('Confidence over 99%.', { exact: false }),
+  ).toBeTruthy()
+  expect(within(answerArea()).getByText('under 1%')).toBeTruthy()
 })
 
 test('an unsure model never presents its guess as the answer', async () => {
@@ -88,7 +103,7 @@ test('explains how to start the service when it is down, and retries', async () 
   expect(await screen.findByText('The model is not running')).toBeTruthy()
   serve(() => sure)
   await userEvent.click(screen.getByText('Try again'))
-  expect(await within(answerArea()).findByText(/91% confidence/)).toBeTruthy()
+  expect(await within(answerArea()).findByText(/Confidence 91%/)).toBeTruthy()
 })
 
 test('lines that disagree with the MASSIVE label are marked in words', async () => {

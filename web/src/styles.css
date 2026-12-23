@@ -120,6 +120,7 @@ fieldset label {
 input[type="radio"] {
   inline-size: 1.1rem;
   block-size: 1.1rem;
+  flex-shrink: 0;
   margin: 0;
   accent-color: var(--ink);
 }
@@ -156,6 +157,7 @@ input[type="radio"] {
 .field textarea {
   inline-size: 100%;
   min-block-size: 1.9em;
+  max-block-size: 7em;
   padding: 0.25rem 0;
   font-size: clamp(1.5rem, 3.4vw, 2.5rem);
   font-weight: 600;

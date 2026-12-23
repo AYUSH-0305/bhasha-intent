@@ -1,0 +1,17 @@
+{
+ "cpu": "Intel(R) Xeon(R) 6973P-C",
+ "logical_cpus": 4,
+ "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+ "inference_threads": 4,
+ "encoder": "labse",
+ "single": {
+  "requests": 500,
+  "p50_ms": 29.7,
+  "p95_ms": 46.1
+ },
+ "batch_of_32": {
+  "requests": 40,
+  "p50_ms": 196.5,
+  "p95_ms": 234.8
+ }
+}
