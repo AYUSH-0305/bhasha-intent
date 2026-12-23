@@ -17,3 +17,7 @@
 | 13 | Demo sentences were picked before any model was scored on them | Pick after seeing predictions | Avoids showing only successes. |
 | 14 | The full experiment runs on GitHub's free CPU runners, one job per model | Run everything on the laptop | The laptop had under 1 GB of free memory and fits failed to allocate. Same code and commands; latency is still measured on the laptop, and vectors from both machines are compared. |
 | 15 | Widened the tuning grids once (C up to 1, target weight up to 100) before any test scoring | Keep the first grids | In the first dev run E5-small chose the largest C and TF-IDF the largest weight, so the best value could have been outside. |
+| 16 | Keep LaBSE as the served encoder although E5-small is better on Malayalam | Switch, or choose per language | The switch would be chosen on test results. The rehearsal is what a team without target labels could do. |
+| 17 | Latency and screenshots come from a GitHub runner (`capture.yml`) | Measure on the laptop | The laptop was at 100% CPU and out of memory from other programs, so its timings would mean nothing. |
+| 18 | The page never shows 100% or 0% confidence | Plain rounding | 0.998 is not certainty. |
+| 19 | The bootstrap uses dense matrix products and caches each setting's resamples | Sparse products | The report took minutes; it now takes about one. The dev summary was identical before and after. |

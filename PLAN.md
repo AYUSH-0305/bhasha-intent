@@ -45,6 +45,20 @@ public hosting, collecting new data.
 - E7. 1,000 target examples close most of the gap for the embedding models.
 - E8. Models are over-confident on unseen languages when calibrated on English+Hindi.
 
+## What happened to the expectations
+Added after the single test run. Numbers are test macro-F1 from `results/test/tables.md`, LaBSE unless stated.
+
+| | Outcome | Evidence |
+|---|---|---|
+| E1 | Held | TF-IDF zero-shot accuracy 0.061 to 0.077; the majority class gets 0.070 |
+| E2 | Held | Bengali gains most, 0.034 to 0.231; Tamil least, 0.013 to 0.044 |
+| E3 | Partly | LaBSE leads on four languages; E5-small leads on Malayalam, 0.689 to 0.642 |
+| E4 | Held | MiniLM 0.224 to 0.263 |
+| E5 | Unclear | Bengali has LaBSE's best score, 0.701, but its interval overlaps the others; with E5-small, Malayalam is best |
+| E6 | Held | +0.027 to +0.045; no interval includes zero |
+| E7 | Wrong | 1,000 examples close 24% to 45% of the gap |
+| E8 | Mostly wrong | Calibration error 0.017 to 0.032 on targets, 0.023 on English; accuracy above the threshold still misses its 95% goal, at 90.7% to 93.2% |
+
 ## Architecture
 ```
 download -> data.py -> encode.py (cached embeddings) -> experiment.py -> results/<split>/*.npz
